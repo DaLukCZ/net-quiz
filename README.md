@@ -1,101 +1,82 @@
 # NetQuiz
 
-- Kvízová appka na opakování látky - počítačové sítě a webové technologie.
-- na fixy kdyžtak pište, nebo můžu dát collaboratora
+Appka na přípravu na zkoušky na UTB. Otázky si můžeš procházet, učit se je nebo si dát test nanečisto, který vypadá jako v Moodlu.
+
+| Předmět | Otázek | Z testu |
+| --- | --- | --- |
+| **AP4PS** - Počítačové sítě | 800 | 197 leaknutých |
+| **AP4TW** - Technologie www | 76 | všechny |
+| **AP5PW** - Pokročilé webové technologie | 146 | 40 zapamatovaných po testu |
+
+Našel jsi chybu nebo máš nové otázky? Napiš mi nebo založ [issue](https://github.com/DaLukCZ/net-quiz/issues). Když budeš chtít přispívat víc, přidám tě jako collaboratora.
+
+<img src="./screenshots/home.jpg" width="100%">
+
 ---
 
-## Důležité
+# Spuštění
 
-- Sítě otázky nemusí být vždy správně - část vznikla pomocí AI analýzy z prezentací
-- Učitel může otázky kdykoliv změnit, přidat nebo odebrat
-- Hodně otázek v appce má záměrně jasnou odpověď - jsou na naučení látky, ne na trénink zkoušky. Na přesnější simulaci zkoušky (1:1 odpovědi) je lepší projít tahak
-- DNS učitel řadí do 5. (relační) vrstvy, i když správně patří do aplikační - u zkoušky napiš relační (Internet ti řekne, že patří do aplikační)
+1. Nainstaluj [Python](https://www.python.org/downloads/) a při instalaci zaškrtni `Add Python to PATH`
+2. Stáhni si projekt (**Code → Download ZIP**) a rozbal ho
+3. Spusť `start.py` (dvojklikem, nebo `python start.py`)
+
+Appka se otevře sama. Když ne, otevři http://localhost:8000/net-quiz/
+
+**Nefunguje to?**
+
+- Zkontroluj, že `start.py` běží a že ho nemáš spuštěný dvakrát
+- Zkus http://127.0.0.1:8000/net-quiz/ místo `localhost`
+
+Výsledky, pokrok v učení a tvoje úpravy otázek jsou uložené v prohlížeči. Když smažeš data stránek, přijdeš o ně.
+
+---
+
+# Co appka umí
+
+- **Procházení** - otázky po tématech, řešení hned
+- **Adaptivní učení** - častěji se vrací to, co ti nejde
+- **Trénink** - test s řešením po každé otázce
+- **Zkouška** - test na čas, řešení až na konci, u AP4PS a AP5PW se nastaví stejně jako ta skutečná
+- **Studijní materiály** - taháky v PDF přímo v appce
+
 ---
 
 # Jak se připravit
 
+- Učitel může otázky kdykoliv změnit, přidat nebo odebrat
+- Část otázek vznikla pomocí AI, takže nemusí být vždy správně
+- Hodně otázek má záměrně jasnou odpověď - jsou na naučení látky, v testu to bude těžší
+
 ## AP4PS - Počítačové sítě
 
-### 1. Projít `Sítě_2026_tahák.pdf`
+**Zkouška:** 25 otázek, 30 minut. Povolená je tužka s papírem na převody, adresy, ...
 
-Leaknuté otázky - ale nemusí být všechny správně nebo aktuální.
+1. Projdi `Sítě_2026_tahák.pdf` - leaknuté otázky, ale nemusí být všechny správně nebo aktuální
+2. Projdi otázky v appce, ideálně přes **Procházení**. Když nemáš čas, zapni **Jen leaknuté** a zůstane 197 otázek bez těch vygenerovaných od AI
+3. Dej si pár testů v režimu **Zkouška**
 
-### 2. Projít všechny otázky v appce
+> DNS učitel řadí do 5. (relační) vrstvy, i když správně patří do aplikační. U zkoušky napiš relační.
 
-Ideálně přes **Procházení**, ať si projdeš i otázky, které by se v testech mohly objevit.
-
-V appce jde zapnout **Jen leaknuté** (v kvízu, procházení i adaptivním učení) - zůstane 197 otázek, které opravdu byly v testu, bez vygenerovaných od AI.
-
-### 3. Udělat pár zkušebních testů
-
-U skutečné zkoušky je 25 otázek a 30 minut času. V **Nastavit kvíz → Zkouška** se to nastaví samo
-
----
-
-Na zkoušku je povolená tužka s papírem - na převody, adresy, ...
-
-Kurz na Moodlu:  
-- https://moodle.utb.cz/course/view.php?id=16491
-
-Heslo (asi):
-- site
-
----
+Kurz na Moodlu: https://moodle.utb.cz/course/view.php?id=16491 (heslo asi `site`)
 
 ## AP4TW - Technologie www
 
-> **Všech 76 otázek je 1:1 z testu**
-
----
+Všech 76 otázek je 1:1 z testu, takže stačí projít je. V PDF jsou v `www_76_otazek.pdf`.
 
 ## AP5PW - Pokročilé webové technologie
 
-> Dřív AP4PW. Ostrá sada otázek neunikla - jsou to otázky, které si lidi zapamatovali po testu, a látka z přednášek
+**Zkouška:** 20 otázek, 15 minut, ABCD a občas víc správných. Minimum je 10,1 bodu, body z projektu se přičtou až po jeho splnění.
 
-### 1. Projít `AP5PW_tahák.pdf`
+1. Projdi `AP5PW_tahák.pdf` (předmět se dřív jmenoval AP4PW)
+2. Projdi otázky v appce, začni tématem **Padlo v testu**. Ostrá sada neunikla, tohle si lidi zapamatovali po testu. Špatné odpovědi jsou vymyšlené, v testu můžou být jiné
+3. Dej si pár testů v režimu **Zkouška**
 
-### 2. Projít otázky v appce
-
-146 otázek, začni kategorií **Padlo v testu** (40 otázek). Špatné odpovědi jsou vymyšlené, v testu můžou být jiné.
-
-### 3. Pozor na chytáky
+Pozor na chytáky:
 
 - Routa je v pořadí `controller/action/id` - v testu bývá prohozená
 - Singleton / Scoped / Transient - stejná otázka, jen jinak napsaná
 - View vs ViewModel
 - Many-to-many: podle starých slidů ho EF nepodporuje, ve skutečnosti ho EF Core 5+ podporuje
-
-U zkoušky je 20 otázek na 15 minut (ABCD, občas víc správných), minimum je 10,1 bodu. Body z projektu se přičtou až po splnění minima. Režim **Zkouška** má stejný čas i minimum.
-
---- 
-
-# Spuštění
-
-1. Nainstaluj Python  
-   *(a při instalaci zaškrtni `Add Python to PATH`)*
-
-2. Ve složce `net-quiz` spusť:
-
-```py
-start.py
-```
-
-3. Jestli se neotevřelo autmaticky, tak otevři:
-
-```txt
-http://localhost:8000/net-quiz/
-```
-
----
-
-# Nefunguje to?
-
-Zkus:
-
-- zkontrolovat, že běží server (`start.py`) a že ho nemáš spuštěný dvakrát
-- použít `http://127.0.0.1:8000/net-quiz/` místo `localhost`
-
-Výsledky, pokrok v učení a tvoje úpravy otázek jsou uložené v prohlížeči. Když smažeš data stránek, přijdeš o ně.
 
 ---
 
@@ -153,6 +134,16 @@ node --test
 
 ---
 
+# Ukázky
+
+<img src="./screenshots/quiz.jpg" width="100%">
+
+<img src="./screenshots/dashboard.jpg" width="100%">
+
+<img src="./screenshots/browse-questions.jpg" width="100%">
+
+---
+
 # Podpora
 
 Pokud ti appka pomohla, můžeš poslat pár korun na podporu projektu xdd
@@ -160,21 +151,3 @@ Pokud ti appka pomohla, můžeš poslat pár korun na podporu projektu xdd
 ```txt
 2081256014/3030
 ```
-
-# Ukázky
-
-## Moje předměty
-
-<img src="./screenshots/home.jpg" width="100%">
-
-## Přehled předmětu
-
-<img src="./screenshots/dashboard.jpg" width="100%">
-
-## Test
-
-<img src="./screenshots/quiz.jpg" width="100%">
-
-## Procházet otázky
-
-<img src="./screenshots/browse-questions.jpg" width="100%">
