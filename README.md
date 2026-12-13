@@ -6,7 +6,7 @@ Appka na přípravu na zkoušky na UTB. Otázky si můžeš procházet, učit se
 | --- | --- | --- |
 | **AP4PS** - Počítačové sítě | 800 | 197 leaknutých |
 | **AP4TW** - Technologie www | 76 | všechny |
-| **AP5PW** - Pokročilé webové technologie | 146 | 40 zapamatovaných po testu |
+| **AP5PW** - Pokročilé webové technologie | 225 | 40 zapamatovaných po testu |
 
 Našel jsi chybu nebo máš nové otázky? Napiš mi nebo založ [issue](https://github.com/DaLukCZ/net-quiz/issues). Když budeš chtít přispívat víc, přidám tě jako collaboratora.
 
@@ -68,7 +68,7 @@ Všech 76 otázek je 1:1 z testu, takže stačí projít je. V PDF jsou v `www_7
 **Zkouška:** 20 otázek, 15 minut, ABCD a občas víc správných. Minimum je 10,1 bodu, body z projektu se přičtou až po jeho splnění.
 
 1. Projdi `AP5PW_tahák.pdf` (předmět se dřív jmenoval AP4PW)
-2. Projdi otázky v appce, začni tématem **Padlo v testu**. Ostrá sada neunikla, tohle si lidi zapamatovali po testu. Špatné odpovědi jsou vymyšlené, v testu můžou být jiné
+2. Projdi otázky v appce, začni tématem **Padlo v testu**. Ostrá sada neunikla, tohle si lidi zapamatovali po testu. Špatné odpovědi jsou vymyšlené, v testu můžou být jiné. Ostatní témata jsou z taháku a přednášek
 3. Dej si pár testů v režimu **Zkouška**
 
 Pozor na chytáky:
@@ -77,6 +77,7 @@ Pozor na chytáky:
 - Singleton / Scoped / Transient - stejná otázka, jen jinak napsaná
 - View vs ViewModel
 - Many-to-many: podle starých slidů ho EF nepodporuje, ve skutečnosti ho EF Core 5+ podporuje
+- Liskov: v taháku je příklad s 2D a 3D deskou obráceně. Podle přednášky smí 3D deska dědit z 2D, opačně se princip porušuje
 
 ---
 

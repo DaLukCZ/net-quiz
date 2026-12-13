@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "AP5PW - Pokročilé webové technologie",
-    "version": 1,
-    "questionCount": 146,
+    "version": 2,
+    "questionCount": 225,
     "order": 3,
     "exam": { "questions": 20, "minutes": 15, "minPoints": 10.1 },
     "materials": ["AP5PW_tahák.pdf"]
@@ -45,6 +45,10 @@
       "label": "Prostředí, chyby & logování"
     },
     {
+      "id": "api",
+      "label": "Web API & DTO"
+    },
+    {
       "id": "auth",
       "label": "Autentizace & autorizace"
     },
@@ -55,6 +59,10 @@
     {
       "id": "cloud",
       "label": "Cloud & responzivita"
+    },
+    {
+      "id": "deploy",
+      "label": "Nasazení"
     }
   ],
   "questions": [
@@ -2827,7 +2835,7 @@
           "correct": false
         }
       ],
-      "explanation": "Potomek smí rodiče rozšiřovat, ne omezovat. Příklad ze slidů: ThreeDBoard : TwoDBoard.",
+      "explanation": "Potomek smí rodiče rozšiřovat, ne omezovat. Příklad ze slidů: 3D deska smí dědit z 2D desky, obráceně to princip porušuje.",
       "id": "pw_00098"
     },
     {
@@ -4163,6 +4171,2276 @@
       ],
       "explanation": "Vertikální scroll je v pořádku.",
       "id": "pw_00146"
+    },
+    {
+      "type": "single",
+      "category": "api",
+      "question": "Co je REST?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Architektonický styl pro webové služby",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Databázový jazyk pro API",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Šifrovací protokol nad HTTP",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Knihovna pro vykreslování View",
+          "correct": false
+        }
+      ],
+      "explanation": "REST = REpresentational State Transfer. Je jednodušší a rychlejší na vývoj než SOAP.",
+      "id": "pw_00147"
+    },
+    {
+      "type": "single",
+      "category": "api",
+      "question": "Která HTTP metoda v REST API aktualizuje celý prvek?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "POST",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "GET",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "PATCH",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "PUT",
+          "correct": true
+        }
+      ],
+      "explanation": "PUT = úplná aktualizace, PATCH = částečná.",
+      "id": "pw_00148"
+    },
+    {
+      "type": "single",
+      "category": "api",
+      "question": "Která HTTP metoda v REST API aktualizuje jen část dat prvku?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "PUT",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "POST",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "DELETE",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "PATCH",
+          "correct": true
+        }
+      ],
+      "explanation": "PATCH = částečná aktualizace, PUT = úplná.",
+      "id": "pw_00149"
+    },
+    {
+      "type": "single",
+      "category": "api",
+      "question": "Která HTTP metoda v REST API vytváří nový prvek?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "PUT",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "POST",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "GET",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "PATCH",
+          "correct": false
+        }
+      ],
+      "explanation": "POST /controller vytvoří nový prvek, GET čte, DELETE maže.",
+      "id": "pw_00150"
+    },
+    {
+      "type": "single",
+      "category": "api",
+      "question": "V jakém formátu vrací Web API v ASP.NET Core data ve výchozím stavu?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "XML",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "JSON",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "HTML",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "CSV",
+          "correct": false
+        }
+      ],
+      "explanation": "Vrácený objekt se automaticky převede na JSON.",
+      "id": "pw_00151"
+    },
+    {
+      "type": "single",
+      "category": "api",
+      "question": "Čím se liší ControllerBase od třídy Controller?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Funguje jen s databází",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Neumí používat Dependency Injection",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Nemá funkce související s View",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Neumí přijímat HTTP požadavky",
+          "correct": false
+        }
+      ],
+      "explanation": "Web API žádná View nemá, proto jeho controllery dědí z ControllerBase.",
+      "id": "pw_00152"
+    },
+    {
+      "type": "multi",
+      "category": "api",
+      "question": "Co přináší atribut [ApiController]?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Určení zdroje dat, např. [FromBody]",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Routování pomocí atributů",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Automatické odpovědi HTTP 400",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Automatické vytváření View",
+          "correct": false
+        }
+      ],
+      "explanation": "Dále doplňuje detaily k chybovým status kódům a umí zpracovat multipart/form-data.",
+      "id": "pw_00153"
+    },
+    {
+      "type": "multi",
+      "category": "api",
+      "question": "Čím lze testovat Web API?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Swagger",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "AutoMapper",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Postman",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Bootstrap",
+          "correct": false
+        }
+      ],
+      "explanation": "Swagger Tools se podle slidů do projektu Web API vloží automaticky.",
+      "id": "pw_00154"
+    },
+    {
+      "type": "single",
+      "category": "api",
+      "question": "Co je DTO?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Objekt pro přenos dat",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Typ migrace v EF Core",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Služba pro odesílání e-mailů",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Tabulka v databázi",
+          "correct": false
+        }
+      ],
+      "explanation": "Data Transfer Object je jen kontejner na data, nemá žádné metody.",
+      "id": "pw_00155"
+    },
+    {
+      "type": "single",
+      "category": "api",
+      "question": "Jaký je rozdíl mezi DTO a ViewModelem?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Není mezi nimi žádný rozdíl",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "DTO obsahuje metody, ViewModel jen vlastnosti",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "DTO odděluje klienta a model, ViewModel odděluje View a Model",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "DTO odděluje View a Model, ViewModel odděluje klienta a model",
+          "correct": false
+        }
+      ],
+      "explanation": "Všechna data v DTO se pošlou klientovi, data ve ViewModelu se poslat nemusí.",
+      "id": "pw_00156"
+    },
+    {
+      "type": "multi",
+      "category": "api",
+      "question": "Jaké jsou výhody DTO?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Zmenší množství přenášených dat",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Pomáhá proti over-postingu",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Zrychlí databázový server",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Skryje data, která klient nemá vidět",
+          "correct": true
+        }
+      ],
+      "explanation": "Over-posting = klient pošle i změnu dat, která měnit nesmí. DTO také odstraní cyklické reference.",
+      "id": "pw_00157"
+    },
+    {
+      "type": "single",
+      "category": "api",
+      "question": "K čemu slouží AutoMapper?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "K mapování entit na tabulky",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "K vytváření mocků v testech",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "K převodu mezi entitou a DTO",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "K mapování URL na controller",
+          "correct": false
+        }
+      ],
+      "explanation": "V profilu se zapíše CreateMap<User, UserDTO>() a pak se volá _mapper.Map<UserDTO>(user).",
+      "id": "pw_00158"
+    },
+    {
+      "type": "single",
+      "category": "ef",
+      "question": "Při kterém načítání se související data načtou rovnou jako součást dotazu?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Lazy loading",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Late loading",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Eager loading",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Explicit loading",
+          "correct": false
+        }
+      ],
+      "explanation": "Používá se metoda Include().",
+      "id": "pw_00159"
+    },
+    {
+      "type": "single",
+      "category": "ef",
+      "question": "Při kterém načítání se související data načtou až při přístupu k navigační vlastnosti?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Early loading",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Lazy loading",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Explicit loading",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Eager loading",
+          "correct": false
+        }
+      ],
+      "explanation": "Lazy loading jako jediný vyžaduje další nastavení kontextu.",
+      "id": "pw_00160"
+    },
+    {
+      "type": "single",
+      "category": "ef",
+      "question": "Kterou metodou načteš v EF Core související data přímo v dotazu?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Attach()",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Include()",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Load()",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "AsNoTracking()",
+          "correct": false
+        }
+      ],
+      "explanation": "context.Carts.Include(e => e.Products).ToList() je eager loading. Load() patří k explicit loadingu.",
+      "id": "pw_00161"
+    },
+    {
+      "type": "single",
+      "category": "ef",
+      "question": "K čemu slouží AsNoTracking()?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Vypne logování dotazů",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Vypne sledování změn entit",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Uloží změny bez transakce",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Smaže historii migrací",
+          "correct": false
+        }
+      ],
+      "explanation": "Hodí se pro dotazy jen pro čtení, jsou pak rychlejší. Ve výchozím stavu jsou všechny entity trackované.",
+      "id": "pw_00162"
+    },
+    {
+      "type": "single",
+      "category": "ef",
+      "question": "Kterou metodou se změny trackovaných entit zapíšou do databáze?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "ToList()",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "SaveChanges()",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "OnModelCreating()",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Update-Database",
+          "correct": false
+        }
+      ],
+      "explanation": "Update-Database aplikuje migrace, ne změny dat v entitách.",
+      "id": "pw_00163"
+    },
+    {
+      "type": "single",
+      "category": "ef",
+      "question": "Kterým atributem zabráníš mapování vlastnosti do databáze?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "[Key]",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "[NotMapped]",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "[Required]",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "[Ignore]",
+          "correct": false
+        }
+      ],
+      "explanation": "Ve Fluent API se celý typ vynechá přes modelBuilder.Ignore<TEntity>().",
+      "id": "pw_00164"
+    },
+    {
+      "type": "single",
+      "category": "ef",
+      "question": "Cart má vlastnost IList<Product> Products. Co to je?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Navigační property typu reference",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Cizí klíč",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Navigační property typu kolekce",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Primární klíč",
+          "correct": false
+        }
+      ],
+      "explanation": "Product.Cart je navigační property typu reference, Product.CartId je cizí klíč.",
+      "id": "pw_00165"
+    },
+    {
+      "type": "single",
+      "category": "ef",
+      "question": "Která entita ve vazbě obsahuje cizí klíč?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Závislá (child)",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Žádná, klíč je jen v DbContextu",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Primární (parent)",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Obě zároveň",
+          "correct": false
+        }
+      ],
+      "explanation": "Primární entita (parent) obsahuje primární nebo alternativní klíč.",
+      "id": "pw_00166"
+    },
+    {
+      "type": "single",
+      "category": "ef",
+      "question": "Kterou metodou se v EF Core zadávají počáteční data (seeding)?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Include()",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "HasKey()",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "HasData()",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "ToTable()",
+          "correct": false
+        }
+      ],
+      "explanation": "modelBuilder.Entity<Product>().HasData(...) - vložení dat pak obstará migrace.",
+      "id": "pw_00167"
+    },
+    {
+      "type": "single",
+      "category": "ef",
+      "question": "Co udělá příkaz Remove-Migration?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Smaže celou databázi",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Smaže poslední neaplikovanou migraci",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Smaže všechny migrace",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Vrátí data v tabulkách do původního stavu",
+          "correct": false
+        }
+      ],
+      "explanation": "Migraci už aplikovanou v databázi takto smazat nejde. Celou databázi maže Drop-Database.",
+      "id": "pw_00168"
+    },
+    {
+      "type": "single",
+      "category": "validation",
+      "question": "Kde v controlleru zjistíš, jestli model prošel validací?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "HttpContext.IsValid",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "DbContext.IsValid",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "ViewData.IsValid",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "ModelState.IsValid",
+          "correct": true
+        }
+      ],
+      "explanation": "ModelState obsahuje chyby bindingu (špatný datový typ) i chyby validace.",
+      "id": "pw_00169"
+    },
+    {
+      "type": "single",
+      "category": "validation",
+      "question": "Kdy proběhne validace modelu na serveru?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Při startu aplikace",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Před spuštěním akční metody",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Po vykreslení View",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Při volání SaveChanges()",
+          "correct": false
+        }
+      ],
+      "explanation": "Ručně ji zopakuješ metodou TryValidateModel(model).",
+      "id": "pw_00170"
+    },
+    {
+      "type": "single",
+      "category": "validation",
+      "question": "Který validační atribut porovná hodnotu s jinou property?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "[Compare]",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "[Remote]",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "[Range]",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "[RegularExpression]",
+          "correct": false
+        }
+      ],
+      "explanation": "Typicky pole Heslo a Heslo znovu.",
+      "id": "pw_00171"
+    },
+    {
+      "type": "single",
+      "category": "validation",
+      "question": "Který validační atribut kontroluje, že hodnota leží v zadaném rozsahu?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "[Compare]",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "[Required]",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "[StringLength]",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "[Range]",
+          "correct": true
+        }
+      ],
+      "explanation": "Například [Range(1, int.MaxValue)]. [StringLength] hlídá délku textu.",
+      "id": "pw_00172"
+    },
+    {
+      "type": "single",
+      "category": "validation",
+      "question": "Který validační atribut ověří vstup voláním akční metody na serveru?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "[Url]",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "[Remote]",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "[HttpPost]",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "[Compare]",
+          "correct": false
+        }
+      ],
+      "explanation": "Hodí se třeba pro kontrolu, jestli už uživatelské jméno existuje.",
+      "id": "pw_00173"
+    },
+    {
+      "type": "single",
+      "category": "validation",
+      "question": "Z čeho dědí vlastní validační atribut?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "ModelState",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "IValidatableObject",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "AbstractValidator<T>",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "ValidationAttribute",
+          "correct": true
+        }
+      ],
+      "explanation": "Přepisuje se metoda IsValid. Druhá možnost je implementovat v modelu rozhraní IValidatableObject.",
+      "id": "pw_00174"
+    },
+    {
+      "type": "single",
+      "category": "validation",
+      "question": "Z čeho dědí validátor v knihovně FluentValidation?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "AbstractValidator<T>",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "ValidationAttribute",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "IClientModelValidator",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "ControllerBase",
+          "correct": false
+        }
+      ],
+      "explanation": "Pravidla se zapisují přes RuleFor(e => e.Name).NotEmpty()...",
+      "id": "pw_00175"
+    },
+    {
+      "type": "single",
+      "category": "validation",
+      "question": "Která knihovna převede validační atributy modelu na klientskou validaci?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Swagger",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "jQuery Unobtrusive Validation",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Bootstrap",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "AutoMapper",
+          "correct": false
+        }
+      ],
+      "explanation": "Do stránky je potřeba vložit jquery.validate.js a jquery.validate.unobtrusive.js.",
+      "id": "pw_00176"
+    },
+    {
+      "type": "single",
+      "category": "db",
+      "question": "Co je trigger?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Vazba mezi dvěma tabulkami",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Procedura spuštěná změnou dat",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Index pro rychlejší vyhledávání",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Příkaz pro potvrzení transakce",
+          "correct": false
+        }
+      ],
+      "explanation": "Reaguje na INSERT, UPDATE a DELETE.",
+      "id": "pw_00177"
+    },
+    {
+      "type": "single",
+      "category": "db",
+      "question": "Který typ triggeru se v MS SQL provede místo původní operace?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "AFTER",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "FOR",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "INSTEAD OF",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "ON",
+          "correct": false
+        }
+      ],
+      "explanation": "AFTER/FOR se spustí až po operaci. V MySQL se podle slidů používá BEFORE.",
+      "id": "pw_00178"
+    },
+    {
+      "type": "single",
+      "category": "db",
+      "question": "Co je uložená procedura?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Uložený kód v databázi, který lze opakovaně volat",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Kód, který se spouští jen při DELETE",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Migrace z EF Core",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Záloha tabulky",
+          "correct": false
+        }
+      ],
+      "explanation": "Může mít vstupní parametry a lokální proměnné a jde volat z aplikace.",
+      "id": "pw_00179"
+    },
+    {
+      "type": "single",
+      "category": "db",
+      "question": "Kterým příkazem potvrdíš změny v transakci?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "COMMIT",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "GRANT",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "ALTER",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "ROLLBACK",
+          "correct": false
+        }
+      ],
+      "explanation": "ROLLBACK změny vrátí zpět.",
+      "id": "pw_00180"
+    },
+    {
+      "type": "single",
+      "category": "db",
+      "question": "Co platí pro delegát Predicate<T>?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Vrací vždy int",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Může mít libovolný počet parametrů",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Nic nevrací",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Má právě jeden parametr a vrací bool",
+          "correct": true
+        }
+      ],
+      "explanation": "Používá ho například metoda List<T>.FindAll().",
+      "id": "pw_00181"
+    },
+    {
+      "type": "single",
+      "category": "db",
+      "question": "Na co se LINQ dotaz převádí?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Na uložené procedury",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Na triggery",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Na lambda výrazy",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Na atributy",
+          "correct": false
+        }
+      ],
+      "explanation": "Zápis from x in ... where ... odpovídá volání metod jako Where(x => ...).",
+      "id": "pw_00182"
+    },
+    {
+      "type": "single",
+      "category": "db",
+      "question": "Z jaké třídy dědí vlastní atribut v C#?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Attribute",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "DbContext",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Controller",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Object<T>",
+          "correct": false
+        }
+      ],
+      "explanation": "Atributy se zapisují před prvek v hranatých závorkách a přidávají k němu doplňující informace.",
+      "id": "pw_00183"
+    },
+    {
+      "type": "single",
+      "category": "db",
+      "question": "Který z delegátů se předává metodě OrderBy(x => x.Vek)?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Action",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Predicate",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Func",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "EventHandler",
+          "correct": false
+        }
+      ],
+      "explanation": "Func vrací výsledek, tady hodnotu, podle které se řadí.",
+      "id": "pw_00184"
+    },
+    {
+      "type": "single",
+      "category": "razor",
+      "question": "Co v _Layout.cshtml dělá @RenderBody()?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Odešle formulář na server",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Vloží hlavičku s CSS",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Vykreslí všechny Partial View",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Vloží obsah konkrétního View",
+          "correct": true
+        }
+      ],
+      "explanation": "Sekce se vkládají zvlášť přes @RenderSection().",
+      "id": "pw_00185"
+    },
+    {
+      "type": "single",
+      "category": "razor",
+      "question": "Jak z View vložíš CSS do sekce Styles v layoutu?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "@RenderBody(\"Styles\")",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "@RenderSection(\"Styles\")",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "@{ Styles }",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "@section Styles { ... }",
+          "correct": true
+        }
+      ],
+      "explanation": "@RenderSection(\"Styles\", required: false) je v layoutu, @section Styles ve View.",
+      "id": "pw_00186"
+    },
+    {
+      "type": "single",
+      "category": "razor",
+      "question": "Co způsobí required: false v @RenderSection(\"Styles\", required: false)?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "View nemusí sekci definovat",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "CSS se načte až po kliknutí",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Sekce se nikdy nevykreslí",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Sekce se vykreslí jen při vývoji",
+          "correct": false
+        }
+      ],
+      "explanation": "Povinnou sekci musí definovat každé View, které layout používá.",
+      "id": "pw_00187"
+    },
+    {
+      "type": "single",
+      "category": "razor",
+      "question": "K čemu slouží Html.Raw()?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Vytvoří prázdný formulář",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Zobrazí zdrojový kód stránky",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Vypíše řetězec jako HTML bez zakódování",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Odstraní z textu všechny HTML tagy",
+          "correct": false
+        }
+      ],
+      "explanation": "Běžné výrazy Razor automaticky kóduje. Raw nepoužívej na cizí vstup, může obsahovat škodlivý JavaScript.",
+      "id": "pw_00188"
+    },
+    {
+      "type": "single",
+      "category": "razor",
+      "question": "Co vypíše @Html.DisplayNameFor(m => m.Name)?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Vstupní pole pro vlastnost",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Název vlastnosti",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Hodnotu vlastnosti",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Název controlleru",
+          "correct": false
+        }
+      ],
+      "explanation": "DisplayNameFor = název, DisplayFor = konkrétní hodnota.",
+      "id": "pw_00189"
+    },
+    {
+      "type": "single",
+      "category": "razor",
+      "question": "Jak uvnitř bloku kódu v Razoru vypíšeš čistý text bez HTML tagu?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "<p hidden>...</p>",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "<text>...</text>",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "@* ... *@",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "<raw>...</raw>",
+          "correct": false
+        }
+      ],
+      "explanation": "Tag <text> se do výsledného HTML nedostane.",
+      "id": "pw_00190"
+    },
+    {
+      "type": "multi",
+      "category": "razor",
+      "question": "Jak lze do View vložit Partial View?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "@await Html.PartialAsync(\"_Menu\")",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "@RenderBody(\"_Menu\")",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "<partial name=\"_Menu\" />",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "@section _Menu { }",
+          "correct": false
+        }
+      ],
+      "explanation": "Buď Tag Helperem, nebo HTML Helperem.",
+      "id": "pw_00191"
+    },
+    {
+      "type": "single",
+      "category": "razor",
+      "question": "Co nemůže obsahovat implicitní Razor výraz (např. @Metoda())?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Přístup k vlastnosti",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Generiku, např. @Metoda<int>()",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Volání metody",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Název proměnné",
+          "correct": false
+        }
+      ],
+      "explanation": "Znak < by Razor bral jako začátek HTML tagu. Pomůže explicitní výraz @(Metoda<int>()).",
+      "id": "pw_00192"
+    },
+    {
+      "type": "single",
+      "category": "runtime",
+      "question": "Co vrátí UseStatusCodePagesWithRedirects při chybě 404?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Kód 500 a výpis chyby",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Kód 200 a prázdnou stránku",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Původní kód 404 a chybovou stránku",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Kód 302 a přesměrování na chybovou stránku",
+          "correct": true
+        }
+      ],
+      "explanation": "Prohlížeč pak pošle druhý request. Kvůli tomu jsou problémy se SEO.",
+      "id": "pw_00193"
+    },
+    {
+      "type": "single",
+      "category": "runtime",
+      "question": "Která metoda zobrazí vlastní chybovou stránku a zachová původní status kód?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "UseDeveloperExceptionPage",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "UseStatusCodePagesWithReExecute",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "UseStaticFiles",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "UseStatusCodePagesWithRedirects",
+          "correct": false
+        }
+      ],
+      "explanation": "Re-execute vloží chybovou stránku rovnou do odpovědi, bez dalšího requestu.",
+      "id": "pw_00194"
+    },
+    {
+      "type": "single",
+      "category": "runtime",
+      "question": "Přes co se v chybové stránce dostaneš k výjimce a cestě, kde nastala?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "IExceptionHandlerPathFeature",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "ILogger",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "IHttpContextAccessor",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "ModelState",
+          "correct": false
+        }
+      ],
+      "explanation": "HttpContext.Features.Get<IExceptionHandlerPathFeature>() - vlastnosti Error a Path.",
+      "id": "pw_00195"
+    },
+    {
+      "type": "single",
+      "category": "runtime",
+      "question": "Přes co získáš HttpContext ve vlastní třídě mimo Controller a View?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "IHttpContextAccessor",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "IActionResult",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "IUnitOfWork",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "IExceptionHandlerPathFeature",
+          "correct": false
+        }
+      ],
+      "explanation": "Registruje se přes AddHttpContextAccessor().",
+      "id": "pw_00196"
+    },
+    {
+      "type": "multi",
+      "category": "runtime",
+      "question": "Co je potřeba pro používání Session v ASP.NET Core?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "UseSession()",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "AddDistributedMemoryCache()",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "AddSession()",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "AddRazorPages()",
+          "correct": false
+        }
+      ],
+      "explanation": "První dvě se volají na services, UseSession() na app. Bez registrace přístup k Session skončí výjimkou.",
+      "id": "pw_00197"
+    },
+    {
+      "type": "single",
+      "category": "runtime",
+      "question": "Která proměnná určuje prostředí aplikace v ASP.NET Core?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "APP_MODE",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "DOTNET_STAGE",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "ASPNETCORE_URLS",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "ASPNETCORE_ENVIRONMENT",
+          "correct": true
+        }
+      ],
+      "explanation": "Pro lokální spuštění se nastavuje v souboru launchSettings.json.",
+      "id": "pw_00198"
+    },
+    {
+      "type": "single",
+      "category": "runtime",
+      "question": "Jak se do controlleru typicky dostane ILogger?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Načte se z appsettings.json",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Přes Dependency Injection v konstruktoru",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Vytvoří se přes new ILogger()",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Předá ho View",
+          "correct": false
+        }
+      ],
+      "explanation": "public HomeController(ILogger<HomeController> logger)",
+      "id": "pw_00199"
+    },
+    {
+      "type": "single",
+      "category": "auth",
+      "question": "Kdo se dostane k akci s [Authorize(Roles = \"Manager, Admin\")]?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Jen Admin",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Každý přihlášený",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Jen ten, kdo má obě role",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Manager nebo Admin",
+          "correct": true
+        }
+      ],
+      "explanation": "Čárka znamená NEBO. Dva atributy pod sebou znamenají A ZÁROVEŇ.",
+      "id": "pw_00200"
+    },
+    {
+      "type": "single",
+      "category": "auth",
+      "question": "Akce má dva atributy: [Authorize(Roles = \"Manager\")] a [Authorize(Roles = \"Admin\")]. Kdo se k ní dostane?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Nikdo",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Manager nebo Admin",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Jen ten, kdo má obě role",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Každý přihlášený",
+          "correct": false
+        }
+      ],
+      "explanation": "Více atributů se vyhodnocuje jako A ZÁROVEŇ, role s čárkou v jednom atributu jako NEBO.",
+      "id": "pw_00201"
+    },
+    {
+      "type": "single",
+      "category": "auth",
+      "question": "Kterou metodou zaregistruješ Identity?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "AddControllersWithViews()",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "UseAuthorization()",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "AddSession()",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "AddIdentity<User, Role>()",
+          "correct": true
+        }
+      ],
+      "explanation": "Doplňuje se AddEntityFrameworkStores<DatabaseContext>() a AddDefaultTokenProviders().",
+      "id": "pw_00202"
+    },
+    {
+      "type": "multi",
+      "category": "auth",
+      "question": "Které metody zapnou autentizaci a autorizaci v aplikaci?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "app.UseAuthentication()",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "app.UseRouting()",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "app.UseAuthorization()",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "app.UseSession()",
+          "correct": false
+        }
+      ],
+      "explanation": "Autentizace se volá před autorizací.",
+      "id": "pw_00203"
+    },
+    {
+      "type": "single",
+      "category": "auth",
+      "question": "Kterou třídou se nastavují pravidla pro heslo a uzamčení účtu?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "CookieOptions",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "IdentityOptions",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "IdentityRole",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "SignInManager",
+          "correct": false
+        }
+      ],
+      "explanation": "Například options.Password.RequiredLength a options.Lockout.MaxFailedAccessAttempts.",
+      "id": "pw_00204"
+    },
+    {
+      "type": "single",
+      "category": "auth",
+      "question": "Entita User z Identity je v Infrastructure. Jak na ni odkáže entita z Domain?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Vazba se udělá až ve View",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "User se zkopíruje do obou vrstev",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Domain bude záviset na Infrastructure",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Přes rozhraní IUser definované v Domain",
+          "correct": true
+        }
+      ],
+      "explanation": "Domain nemá záviset na jiných vrstvách. Rozhraní pak implementuje User v Infrastructure.",
+      "id": "pw_00205"
+    },
+    {
+      "type": "single",
+      "category": "testing",
+      "question": "Čím se začíná v Test-Driven Development?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Napsáním testu",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Napsáním produkčního kódu",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Opravou chyb",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Refactoringem",
+          "correct": false
+        }
+      ],
+      "explanation": "Nejdřív test, pak kód, aby test prošel, nakonec případný refactoring.",
+      "id": "pw_00206"
+    },
+    {
+      "type": "single",
+      "category": "testing",
+      "question": "V jakém pořadí jsou části unit testu?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Arrange - Act - Assert",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Assert - Act - Arrange",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Act - Arrange - Assert",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Arrange - Assert - Act",
+          "correct": false
+        }
+      ],
+      "explanation": "Příprava, provedení, ověření výsledku.",
+      "id": "pw_00207"
+    },
+    {
+      "type": "single",
+      "category": "testing",
+      "question": "Co je příklad nefunkčního testu?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Výkonové testování",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Test přihlášení uživatele",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Unit test metody",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Ověření, že jde vytvořit objednávka",
+          "correct": false
+        }
+      ],
+      "explanation": "Nefunkční testy ověřují vlastnosti systému, ne jeho jednotlivé funkce.",
+      "id": "pw_00208"
+    },
+    {
+      "type": "single",
+      "category": "testing",
+      "question": "Kterým atributem se v xUnit označí testovací metoda?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "[HttpGet]",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "[Fact]",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "[Required]",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "[Key]",
+          "correct": false
+        }
+      ],
+      "explanation": "Výsledek se ověřuje přes třídu Assert, například Assert.Equal().",
+      "id": "pw_00209"
+    },
+    {
+      "type": "single",
+      "category": "testing",
+      "question": "Kvůli jedné změně musíš udělat mnoho malých úprav v mnoha třídách. Jak se tento problém jmenuje?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Shotgun Surgery",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Over-posting",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Dependency Injection",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Lazy loading",
+          "correct": false
+        }
+      ],
+      "explanation": "Odpovědnost jedné třídy je rozdělená mezi více tříd.",
+      "id": "pw_00210"
+    },
+    {
+      "type": "single",
+      "category": "testing",
+      "question": "K čemu slouží minifikace JS a CSS?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Zašifruje zdrojový kód",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Zmenší soubory beze změny funkčnosti",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Najde chyby v kódu",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Převede JavaScript na C#",
+          "correct": false
+        }
+      ],
+      "explanation": "Odstraní mezery a řádky, zkrátí názvy. Soubory .min.js a .min.css se používají v produkci.",
+      "id": "pw_00211"
+    },
+    {
+      "type": "single",
+      "category": "platform",
+      "question": "O co se v .NET stará CLR?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "O běh kódu, správu paměti a chyby",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "O vykreslování HTML",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "O migrace databáze",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "O verzování zdrojového kódu",
+          "correct": false
+        }
+      ],
+      "explanation": "Common Language Runtime. Kód, který pod ním běží, se nazývá managed code.",
+      "id": "pw_00212"
+    },
+    {
+      "type": "single",
+      "category": "mvc",
+      "question": "Na které vrstvě má v ideálním případě záviset Domain Layer?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Na Infrastructure",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Na žádné",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Na Presentation",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Na Application",
+          "correct": false
+        }
+      ],
+      "explanation": "Application závisí na Domain i Infrastructure, Infrastructure závisí na Domain.",
+      "id": "pw_00213"
+    },
+    {
+      "type": "single",
+      "category": "mvc",
+      "question": "V jakém pořadí se registrují routy, když aplikace používá Areas?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Na pořadí nezáleží",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Nejdřív default, potom areas",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Nejdřív areas, potom default",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Areas routu nepotřebují",
+          "correct": false
+        }
+      ],
+      "explanation": "Vzor pro areas: {area:exists}/{controller=Home}/{action=Index}/{id?}",
+      "id": "pw_00214"
+    },
+    {
+      "type": "single",
+      "category": "mvc",
+      "question": "Co se stane v Unit of Work, když jedna z operací selže?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Všechny změny se vrátí zpět (rollback)",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Uloží se jen úspěšné změny",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Smaže se databáze",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Operace se přeskočí",
+          "correct": false
+        }
+      ],
+      "explanation": "Jinak by byl obsah databáze nekonzistentní.",
+      "id": "pw_00215"
+    },
+    {
+      "type": "multi",
+      "category": "solid",
+      "question": "Jaké typy Dependency Injection existují?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Method Injection",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Property Injection",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Database Injection",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Constructor Injection",
+          "correct": true
+        }
+      ],
+      "explanation": "V ASP.NET Core se nejčastěji používá injektování přes konstruktor.",
+      "id": "pw_00216"
+    },
+    {
+      "type": "single",
+      "category": "cloud",
+      "question": "Co platí pro serverless (bezserverovou) architekturu?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Aplikace běží úplně bez serverů",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Kód se spouští v reakci na události",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Aplikace běží jen v prohlížeči",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Server si musíš koupit sám",
+          "correct": false
+        }
+      ],
+      "explanation": "Servery přitom nespravuješ. Podmnožina serverless je FaaS - funkce jako služba.",
+      "id": "pw_00217"
+    },
+    {
+      "type": "single",
+      "category": "cloud",
+      "question": "Kdo se u IaaS stará o operační systém?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Výrobce hardwaru",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Zákazník",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Nikdo, IaaS nemá operační systém",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Poskytovatel cloudu",
+          "correct": false
+        }
+      ],
+      "explanation": "Poskytovatel spravuje virtualizaci, servery, úložiště a síť. U PaaS spravuje i operační systém.",
+      "id": "pw_00218"
+    },
+    {
+      "type": "single",
+      "category": "cloud",
+      "question": "Co dělá health check?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Zálohuje databázi",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Měří rychlost připojení uživatele",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Rozděluje zátěž mezi servery",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Ověřuje, jestli instance odpovídá",
+          "correct": true
+        }
+      ],
+      "explanation": "Posílá HTTP požadavek na danou URL. Instance, která neodpovídá, je unhealthy a automaticky se vypne.",
+      "id": "pw_00219"
+    },
+    {
+      "type": "single",
+      "category": "cloud",
+      "question": "K čemu slouží kontejner (např. Docker)?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Šifruje komunikaci",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Nahrazuje zdrojový kód",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Odděluje aplikaci od prostředí, ve kterém běží",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Ukládá zálohy databáze",
+          "correct": false
+        }
+      ],
+      "explanation": "Díky tomu je nasazení jednodušší a všude stejné.",
+      "id": "pw_00220"
+    },
+    {
+      "type": "single",
+      "category": "deploy",
+      "question": "Který webový server pro ASP.NET Core je multiplatformní a výchozí?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "MySQL",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Swagger",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "IIS",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Kestrel",
+          "correct": true
+        }
+      ],
+      "explanation": "IIS funguje jen na Windows.",
+      "id": "pw_00221"
+    },
+    {
+      "type": "single",
+      "category": "deploy",
+      "question": "K čemu slouží Nginx při nasazení ASP.NET Core aplikace?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "Jako databázový server",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Jako runtime pro .NET",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Jako reverse proxy před Kestrelem",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Jako nástroj pro migrace",
+          "correct": false
+        }
+      ],
+      "explanation": "Přijímá HTTPS požadavky zvenku a předává je aplikaci, např. na http://127.0.0.1:5000.",
+      "id": "pw_00222"
+    },
+    {
+      "type": "single",
+      "category": "deploy",
+      "question": "Kterým příkazem připravíš aplikaci k nasazení?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "dotnet publish -c Release",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "dotnet ef database update",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "dotnet test",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "dotnet new mvc",
+          "correct": false
+        }
+      ],
+      "explanation": "Parametrem -o se určí výstupní složka.",
+      "id": "pw_00223"
+    },
+    {
+      "type": "single",
+      "category": "deploy",
+      "question": "Která možnost získání HTTPS certifikátu vyžaduje veřejně dostupnou doménu?",
+      "answers": [
+        {
+          "id": "a",
+          "text": "mkcert",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Let's Encrypt",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Vlastní CA přes openssl",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Žádná",
+          "correct": false
+        }
+      ],
+      "explanation": "mkcert a self-signed certifikáty jsou důvěryhodné jen tam, kde je nainstalovaná jejich CA.",
+      "id": "pw_00224"
+    },
+    {
+      "type": "boolean",
+      "category": "deploy",
+      "question": "Na počítače klientů se kopíruje i privátní klíč certifikační autority (CA).",
+      "correct": false,
+      "explanation": "Kopíruje se jen veřejný certifikát CA. Privátní klíč se nikdy nerozdává.",
+      "id": "pw_00225"
     }
   ]
 }
