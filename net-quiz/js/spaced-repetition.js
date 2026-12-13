@@ -1,6 +1,5 @@
-// Spaced Repetition System — SM-2 inspirovaný algoritmus pro adaptivní učení
-// O(1) lookups přes Map, žádná reaktivita, žádné deep watchery.
-// Persistenci zajišťuje db.js (Supabase) — zde jen in-memory cache.
+// Opakování v intervalech (algoritmus podle SM-2) pro adaptivní učení.
+// Stav je jen v paměti, trvale ho ukládá App.DB.
 window.App = window.App || {};
 
 App.SRS = (() => {
@@ -13,17 +12,12 @@ App.SRS = (() => {
   let _states = new Map(); // Map<questionId, LearningState>
 
   // Načti pole stavů (vrácených z App.DB.loadSRSStates) do in-memory mapy.
-  // Voláno jednou po výběru předmětu, dříve než se zobrazí první otázka.
+  // Volá se při každém přepnutí předmětu.
   function loadStates(statesArray) {
     _states = new Map();
     for (const s of statesArray) {
       _states.set(s.questionId, s);
     }
-  }
-
-  // Vymaž cache (při odhlášení nebo přepnutí předmětu).
-  function reset() {
-    _states = new Map();
   }
 
   function getState(id) {
@@ -152,7 +146,7 @@ App.SRS = (() => {
     const now = Date.now();
     let newCount = 0, seen = 0, mastered = 0, struggling = 0, dueNow = 0;
     for (const id of questionIds) {
-      const s = getState(typeof id === 'string' ? id : id.id);
+      const s = getState(id);
       if (s.timesSeen === 0) { newCount++; continue; }
       seen++;
       if (s.streak >= 4 && s.confidenceLevel >= 4) mastered++;
@@ -183,7 +177,7 @@ App.SRS = (() => {
   }
 
   return {
-    loadStates, reset,
+    loadStates,
     getState, updateAfterRating,
     computePriority, selectNext,
     getStats, previewNextInterval,

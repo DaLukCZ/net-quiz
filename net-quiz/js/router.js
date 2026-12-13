@@ -1,70 +1,72 @@
-// Navigace mezi views — přepíná viditelnost sekcí, zvýrazňuje sidebar
+// Navigace mezi pohledy a rozesílání klávesových zkratek aktivnímu pohledu.
 window.App = window.App || {};
 
 App.Router = (() => {
   const VIEWS = {
-    dashboard:    { label: 'Dashboard',       section: 'view-dashboard',   noSidebar: false },
-    'quiz-setup': { label: 'Nastavit kvíz',   section: 'view-quiz-setup',  noSidebar: false },
-    quiz:         { label: 'Kvíz',            section: 'view-quiz',        noSidebar: false },
-    results:      { label: 'Výsledky',        section: 'view-results',     noSidebar: false },
-    adaptive:     { label: 'Adaptivní učení', section: 'view-adaptive',    noSidebar: false },
-    editor:       { label: 'Správa otázek',   section: 'view-editor',      noSidebar: false },
-    stats:        { label: 'Statistiky',      section: 'view-stats',       noSidebar: false },
-    'json-editor':{ label: 'JSON Editor',     section: 'view-json-editor', noSidebar: false },
-    settings:     { label: 'Nastavení',       section: 'view-settings',    noSidebar: false },
-    materials:    { label: 'Studijní materiály', section: 'view-materials', noSidebar: false },
-    browse:       { label: 'Procházet otázky',  section: 'view-browse',    noSidebar: false },
-    subjects:     { label: 'Výběr předmětu',   section: 'view-subjects',  noSidebar: false },
+    dashboard: 'Přehled předmětu',
+    'quiz-setup': 'Nastavit kvíz',
+    quiz: 'Kvíz',
+    results: 'Výsledky',
+    adaptive: 'Adaptivní učení',
+    browse: 'Procházet otázky',
+    stats: 'Statistiky',
+    materials: 'Studijní materiály',
+    editor: 'Správa otázek',
+    'json-editor': 'JSON editor',
+    settings: 'Nastavení',
+    subjects: 'Moje předměty',
   };
 
+  const NAV_ACTIVE = ['bg-orange-50', 'dark:bg-orange-900/20', 'text-orange-700', 'dark:text-orange-300'];
+  const NAV_IDLE = ['text-slate-700', 'dark:text-slate-300'];
+
+  const _handlers = {};
   let _current = null;
-  let _hooks   = {};
 
-  function onEnter(viewId, fn) {
-    _hooks[viewId] = fn;
-  }
+  // handler: { enter(params), key(event) → true, když klávesu zpracoval }
+  function register(view, handler) { _handlers[view] = handler; }
 
-  function navigate(viewId, params, force) {
-    const view = VIEWS[viewId];
-    if (!view) { console.warn('Unknown view:', viewId); return; }
-    if (_current === viewId && !force) return;
+  function navigate(view, params) {
+    if (!VIEWS[view]) { console.warn('Neznámý pohled:', view); return; }
+    _current = view;
 
-    document.querySelectorAll('.view-section').forEach(s => s.classList.add('hidden'));
-
-    const section = document.getElementById(view.section);
-    if (section) {
-      section.classList.remove('hidden');
-      section.classList.add('animate-fade-in');
-    }
-
-    const bc = document.getElementById('breadcrumb');
-    if (bc) bc.textContent = view.label;
-
+    document.querySelectorAll('.view-section').forEach(s => s.classList.toggle('hidden', s.id !== `view-${view}`));
+    App.Utils.setText('breadcrumb', VIEWS[view]);
     document.querySelectorAll('.nav-item').forEach(btn => {
-      const active = btn.dataset.view === viewId;
-      btn.classList.toggle('bg-orange-50',           active);
-      btn.classList.toggle('dark:bg-orange-900/20',  active);
-      btn.classList.toggle('text-orange-700',         active);
-      btn.classList.toggle('dark:text-orange-300',    active);
-      btn.classList.toggle('text-slate-700',          !active);
-      btn.classList.toggle('dark:text-slate-300',     !active);
-      const icon = btn.querySelector('svg');
-      if (icon) icon.classList.toggle('text-orange-500', active);
+      const active = btn.dataset.view === view;
+      NAV_ACTIVE.forEach(c => btn.classList.toggle(c, active));
+      NAV_IDLE.forEach(c => btn.classList.toggle(c, !active));
+      btn.querySelector('svg')?.classList.toggle('text-orange-500', active);
+      if (active) btn.setAttribute('aria-current', 'page'); else btn.removeAttribute('aria-current');
     });
+    window.scrollTo(0, 0);
 
-    _current = viewId;
-
-    if (_hooks[viewId]) _hooks[viewId](params);
+    _handlers[view]?.enter?.(params);
   }
 
-  function getCurrent() { return _current; }
+  function _isTyping(target) {
+    return target.matches('textarea, select, [contenteditable]')
+      || (target.matches('input') && !['radio', 'checkbox'].includes(target.type));
+  }
+
+  function _onKeydown(e) {
+    if (e.ctrlKey || e.altKey || e.metaKey || e.repeat) return;
+    if (_isTyping(e.target)) return;
+    if (document.querySelector('[role="dialog"]:not(.hidden)')) return;
+    // Tlačítko vybrané klávesnicí se má zmáčknout samo, zkratka by akci spustila podruhé.
+    if (e.key === 'Enter' && e.target.closest('button, a')) return;
+    if (_handlers[_current]?.key?.(e)) e.preventDefault();
+  }
 
   function init() {
     document.addEventListener('click', e => {
-      const btn = e.target.closest('[data-view]');
-      if (btn) { e.preventDefault(); navigate(btn.dataset.view); }
+      const link = e.target.closest('[data-view]');
+      if (link) { e.preventDefault(); navigate(link.dataset.view); }
+      // Po kliknutí myší tlačítko nedrží fokus, aby další Enter patřil zkratkám.
+      if (e.detail > 0) e.target.closest('button')?.blur();
     });
+    document.addEventListener('keydown', _onKeydown);
   }
 
-  return { init, navigate, onEnter, getCurrent, VIEWS };
+  return { init, register, navigate, getCurrent: () => _current };
 })();

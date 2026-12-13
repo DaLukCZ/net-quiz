@@ -1,0 +1,340 @@
+/* Vzhled NetQuizu. Obecné rozvržení řeší Tailwind přímo v HTML, tady je to,
+   co má vlastní podobu: úloha jako v Moodlu, navigace testem, tabulka výsledků. */
+
+:root {
+  color-scheme: light;
+  --line: #dee2e6;
+  --surface: #fff;
+  --surface-2: #f8f9fa;
+  --text: #1d2125;
+  --muted: #5f6870;
+  --accent: #d9480f;
+  --accent-soft: #fff1e8;
+
+  --que-bg: #e7f3f5;
+  --que-line: #cbe3e8;
+  --que-text: #00262e;
+  --que-hover: #d7eaee;
+  --outcome-bg: #fcefdc;
+  --outcome-line: #f3dfc0;
+  --outcome-text: #6b4a17;
+
+  --ok: #2b6e33;
+  --ok-bg: #d8eeda;
+  --bad: #b3261e;
+  --bad-bg: #f8dcda;
+  --partial: #8a5300;
+  --partial-bg: #ffecb8;
+}
+
+.dark {
+  color-scheme: dark;
+  --line: #374151;
+  --surface: #111827;
+  --surface-2: #1b2433;
+  --text: #f1f5f9;
+  --muted: #a3afbf;
+  --accent: #ff8a4c;
+  --accent-soft: #3a2116;
+
+  --que-bg: #14282d;
+  --que-line: #24434a;
+  --que-text: #dcedf0;
+  --que-hover: #1b353b;
+  --outcome-bg: #2f2616;
+  --outcome-line: #4a3c22;
+  --outcome-text: #f0dcb6;
+
+  --ok: #7fd08a;
+  --ok-bg: #17351c;
+  --bad: #ff9a92;
+  --bad-bg: #43201d;
+  --partial: #f5c451;
+  --partial-bg: #3d300f;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ── Úloha ─────────────────────────────────────────────────── */
+
+.que {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.que + .que { margin-top: 1.75rem; }
+
+.que-info {
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.375rem;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+.que-info > * + * { margin-top: 0.5rem; }
+
+.que-number { color: var(--text); font-size: 0.8125rem; }
+.que-number strong { font-size: 1.25rem; line-height: 1; font-variant-numeric: tabular-nums; }
+
+.que-state.is-ok { color: var(--ok); font-weight: 600; }
+.que-state.is-bad { color: var(--bad); font-weight: 600; }
+.que-state.is-partial { color: var(--partial); font-weight: 600; }
+
+.que-flag { display: block; text-align: left; color: var(--muted); }
+.que-flag:hover { color: var(--text); text-decoration: underline; }
+.que-flag.is-on { color: var(--bad); font-weight: 600; }
+
+.que-formulation {
+  padding: 1rem 1.25rem 1.25rem;
+  border: 1px solid var(--que-line);
+  border-radius: 0.375rem;
+  background: var(--que-bg);
+  color: var(--que-text);
+}
+
+.que-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.625rem;
+  font-size: 0.75rem;
+}
+
+.que-category { font-weight: 600; opacity: 0.75; }
+.que-badges { display: flex; align-items: center; gap: 0.375rem; }
+
+.que-leaked {
+  padding: 0.125rem 0.5rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.dark .que-leaked { color: #2a1206; }
+
+.que-text { font-size: 1.0625rem; font-weight: 600; line-height: 1.5; overflow-wrap: anywhere; }
+.que-hint { margin: 1rem 0 0.375rem; font-size: 0.8125rem; opacity: 0.8; }
+
+.que-image {
+  max-width: 100%;
+  max-height: 18rem;
+  margin-top: 0.875rem;
+  border: 1px solid var(--que-line);
+  border-radius: 0.25rem;
+  background: #fff;
+  cursor: zoom-in;
+}
+
+.que-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 0.125rem -0.5rem;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.que-option:has(input:not(:disabled)):hover { background: var(--que-hover); }
+.que-option:has(input:disabled) { cursor: default; }
+.que-option:has(:focus-visible) { outline: 2px solid var(--accent); }
+
+.que-option input {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  margin-top: 0.25rem;
+  accent-color: var(--accent);
+}
+
+.que-letter { flex: none; }
+.que-letter:empty { display: none; }
+.que-option-text { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.que-mark { flex: none; font-weight: 700; }
+
+.que-option.is-selected { background: var(--que-hover); }
+.que-option.is-correct { background: var(--ok-bg); color: var(--ok); font-weight: 600; }
+.que-option.is-wrong { background: var(--bad-bg); color: var(--bad); }
+/* Správná odpověď, kterou uživatel nevybral. */
+.que-option.is-missed { box-shadow: inset 0 0 0 1px var(--ok); color: var(--ok); font-weight: 600; }
+
+.que-field { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; font-size: 0.9375rem; }
+.que-field .que-input { width: min(100%, 18rem); }
+
+.que-input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #8f959e;
+  border-radius: 0.25rem;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.9375rem;
+}
+
+.que-input:disabled { opacity: 0.75; }
+.que-solution { margin-top: 0.75rem; font-size: 0.875rem; }
+.que-solution ul { margin-top: 0.25rem; padding-left: 1.25rem; list-style: disc; }
+
+.que-outcome {
+  margin-top: 0.75rem;
+  padding: 0.875rem 1.25rem;
+  border: 1px solid var(--outcome-line);
+  border-radius: 0.375rem;
+  background: var(--outcome-bg);
+  color: var(--outcome-text);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.que-outcome-title { font-weight: 600; }
+.que-outcome-title.is-ok { color: var(--ok); }
+.que-outcome-title.is-bad { color: var(--bad); }
+.que-outcome-title.is-partial { color: var(--partial); }
+.que-outcome p + p { margin-top: 0.25rem; }
+
+.que-rating { display: flex; flex-wrap: wrap; align-items: center; gap: 0.375rem; margin-top: 0.75rem; font-size: 0.8125rem; color: var(--muted); }
+.que-rating button { min-width: 2.5rem; padding: 0.25rem 0.5rem; border: 1px solid var(--line); border-radius: 0.25rem; background: var(--surface); }
+.que-rating button:hover { border-color: var(--accent); }
+.que-rating button.is-on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+
+@keyframes que-enter {
+  from { opacity: 0.35; }
+  to { opacity: 1; }
+}
+
+.que-enter { animation: que-enter 0.15s ease-out; }
+
+/* ── Doplňování kódu ───────────────────────────────────────── */
+
+.que-code {
+  padding: 1rem;
+  border-radius: 0.25rem;
+  background: #1d2125;
+  color: #e9ecef;
+  font: 0.875rem/1.9 ui-monospace, Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.code-blank {
+  min-width: 6rem;
+  min-height: 1.6em;
+  padding: 0 0.5rem;
+  border: 1px dashed #9aa4ae;
+  border-radius: 0.25rem;
+  vertical-align: middle;
+}
+
+.code-blank:hover { border-color: #ff8a4c; }
+.code-blank.is-filled { border-style: solid; border-color: #ff8a4c; color: #ffb48a; }
+.code-ok { color: #7fd08a; font-weight: 700; }
+.code-bad { color: #ff9a92; text-decoration: line-through; }
+
+.que-words { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+
+.code-word {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid #8f959e;
+  border-radius: 0.25rem;
+  background: var(--surface);
+  color: var(--text);
+  font: 0.8125rem ui-monospace, Consolas, monospace;
+}
+
+.code-word.is-selected { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+
+/* ── Navigace testem ───────────────────────────────────────── */
+
+.quiz-nav { display: flex; flex-wrap: wrap; gap: 0.375rem; }
+
+.quiz-nav button {
+  position: relative;
+  width: 1.875rem;
+  height: 2.5rem;
+  padding-top: 0.125rem;
+  overflow: hidden;
+  border: 1px solid #8f959e;
+  border-radius: 0.1875rem;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.75rem;
+  line-height: 1;
+  vertical-align: top;
+  display: flex;
+  justify-content: center;
+}
+
+.quiz-nav button span { margin-top: 0.1875rem; }
+
+/* Spodní polovina ukazuje stav odpovědi. */
+.quiz-nav button::before {
+  content: '';
+  position: absolute;
+  inset: 50% 0 0;
+  background: var(--fill, transparent);
+}
+
+.quiz-nav .is-answered { --fill: #8f959e; }
+.quiz-nav .is-correct { --fill: #5a9e63; }
+.quiz-nav .is-wrong { --fill: #cf4f47; }
+.quiz-nav .is-current { box-shadow: 0 0 0 2px var(--text); font-weight: 700; }
+
+.quiz-nav .is-flagged::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  border: 0.3125rem solid;
+  border-color: #cf1d1d #cf1d1d transparent transparent;
+}
+
+/* ── Souhrn testu ──────────────────────────────────────────── */
+
+.summary { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+.summary th, .summary td { padding: 0.5rem 0.875rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.summary th { width: 11rem; background: var(--surface-2); font-weight: 600; }
+.summary td { background: var(--surface); }
+
+/* ── Karta předmětu ────────────────────────────────────────── */
+
+.subject-band {
+  height: 5.5rem;
+  background-image:
+    linear-gradient(135deg, rgb(255 255 255 / 0.14) 25%, transparent 25% 50%, rgb(255 255 255 / 0.14) 50% 75%, transparent 75%);
+  background-size: 3rem 3rem;
+}
+
+/* ── Ostatní ───────────────────────────────────────────────── */
+
+.toggle-knob { transition: transform 0.15s ease; }
+.progress-fill { transition: width 0.3s ease; }
+.dragging { opacity: 0.45; }
+.drag-handle { cursor: grab; }
+
+@media (max-width: 639px) {
+  .que { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
+  .que-info { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; padding: 0.5rem 0.75rem; }
+  .que-info > * + * { margin-top: 0; }
+  .que-formulation { padding: 0.875rem 1rem 1rem; }
+  .summary th { width: 8rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

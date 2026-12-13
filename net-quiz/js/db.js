@@ -1,82 +1,92 @@
-// Lokální datová vrstva — vše v localStorage, žádný server
+// Trvalé úložiště - jediné místo, které sahá na localStorage.
 window.App = window.App || {};
 
 App.DB = (() => {
-  const SRS_KEY = 'nq_srs_states';
-  const RESULTS_KEY = 'nq_quiz_results';
+  const KEYS = {
+    settings: 'nq_settings',
+    srs: 'nq_srs_states',
+    results: 'nq_quiz_results',
+    customSubjects: 'nq_custom_subjects',
+    edits: 'nq_subject_edits',
+  };
+  const MAX_RESULTS = 300;
 
-  function _load(key, fallback) {
+  function load(key, fallback) {
     try { return JSON.parse(localStorage.getItem(key) ?? 'null') ?? fallback; } catch { return fallback; }
   }
-  function _save(key, val) {
-    try { localStorage.setItem(key, JSON.stringify(val)); } catch { }
+
+  // Vrací false, když se data nevejdou (nebo je úložiště zakázané). Uživatel o tom musí vědět.
+  function save(key, value) {
+    try {
+      localStorage.setItem(key, JSON.stringify(value));
+      return true;
+    } catch (e) {
+      console.error(`Uložení "${key}" selhalo:`, e);
+      App.Utils.showToast('Nepodařilo se uložit data, úložiště prohlížeče je plné nebo zakázané.', 'error', 6000);
+      return false;
+    }
   }
 
-  // ── SRS states ───────────────────────────────────────────────
+  // ── Adaptivní učení ──────────────────────────────────────────
 
   function loadSRSStates(questionIds) {
-    const all = _load(SRS_KEY, {});
+    const all = load(KEYS.srs, {});
     return questionIds.map(id => all[id]).filter(Boolean);
   }
 
   function saveSRSState(state) {
-    const all = _load(SRS_KEY, {});
+    const all = load(KEYS.srs, {});
     all[state.questionId] = state;
-    _save(SRS_KEY, all);
+    return save(KEYS.srs, all);
   }
 
-  // ── Quiz results ─────────────────────────────────────────────
+  function clearSRSStates(questionIds) {
+    if (!questionIds) { localStorage.removeItem(KEYS.srs); return; }
+    const all = load(KEYS.srs, {});
+    questionIds.forEach(id => delete all[id]);
+    save(KEYS.srs, all);
+  }
+
+  // ── Výsledky testů ───────────────────────────────────────────
+
+  // Ukládá se jen souhrn. Celé otázky by úložiště zaplnily po pár testech.
+  function _summary(result) {
+    const { subjectId, mode, totalQuestions, scorePercent, correct, wrong, skipped, passed, durationMs, finishedAt } = result;
+    return { subjectId, mode, totalQuestions, scorePercent, correct, wrong, skipped, passed, durationMs, finishedAt };
+  }
 
   function saveQuizResult(result) {
-    const results = _load(RESULTS_KEY, []);
-    results.unshift({ ...result, finishedAt: result.finishedAt || Date.now() });
-    if (results.length > 100) results.length = 100;
-    _save(RESULTS_KEY, results);
+    return save(KEYS.results, [_summary(result), ...load(KEYS.results, [])].slice(0, MAX_RESULTS));
   }
 
-  function getQuizResults(limit = 50) {
-    return _load(RESULTS_KEY, []).slice(0, limit);
+  // Přepíše skóre už uloženého testu (po ohodnocení otevřených otázek).
+  function updateQuizResult(finishedAt, patch) {
+    save(KEYS.results, load(KEYS.results, []).map(r => r.finishedAt === finishedAt ? { ...r, ...patch } : r));
   }
 
-  function clearQuizResults() {
-    localStorage.removeItem(RESULTS_KEY);
+  // Výsledky bez předmětu jsou ze starší verze, kde nešlo dohledat, kam patří.
+  const _belongsTo = (result, subjectId) => !result.subjectId || result.subjectId === subjectId;
+
+  function getQuizResults(subjectId) {
+    return load(KEYS.results, []).filter(r => _belongsTo(r, subjectId));
   }
 
-  function clearSRSStates() {
-    localStorage.removeItem(SRS_KEY);
+  function clearQuizResults(subjectId) {
+    if (!subjectId) { localStorage.removeItem(KEYS.results); return; }
+    save(KEYS.results, load(KEYS.results, []).filter(r => !_belongsTo(r, subjectId)));
   }
 
-  // ── Questions (in-memory, načteno z site.json nebo weby.json) ──────────
-
-  function upsertQuestion(q) {
-    const db = App.State.getDB();
-    if (!db) return q;
-    if (!q.id) q = { ...q, id: 'q_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8) };
-    const idx = db.questions.findIndex(x => x.id === q.id);
-    if (idx !== -1) db.questions[idx] = q;
-    else db.questions.push(q);
-    App.State.setDB(db);
-    return q;
-  }
-
-  function deleteQuestion(id) {
-    const db = App.State.getDB();
-    if (!db) return;
-    db.questions = db.questions.filter(q => q.id !== id);
-    App.State.setDB(db);
-  }
-
-  function deleteQuestions(ids) {
-    const db = App.State.getDB();
-    if (!db) return;
-    const set = new Set(ids);
-    db.questions = db.questions.filter(q => !set.has(q.id));
-    App.State.setDB(db);
+  // Starší verze ukládala celé otázky a žádný předmět: doplní předmět a data zmenší.
+  function migrateResults(findSubjectId) {
+    const results = load(KEYS.results, []);
+    if (!results.some(r => r.details)) return;
+    save(KEYS.results, results.map(r =>
+      r.details ? _summary({ ...r, subjectId: r.subjectId ?? findSubjectId(r.details[0]?.question?.id) }) : r));
   }
 
   return {
+    KEYS, load, save,
     loadSRSStates, saveSRSState, clearSRSStates,
-    saveQuizResult, getQuizResults, clearQuizResults,
-    upsertQuestion, deleteQuestion, deleteQuestions,
+    saveQuizResult, updateQuizResult, getQuizResults, clearQuizResults, migrateResults,
   };
 })();

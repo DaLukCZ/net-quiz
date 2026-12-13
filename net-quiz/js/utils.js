@@ -1,4 +1,4 @@
-// Helpers — stateless utility funkce bez vedlejších efektů
+// Pomocné funkce - texty, štítky, upozornění, práce s prvky stránky
 window.App = window.App || {};
 
 App.Utils = (() => {
@@ -13,8 +13,8 @@ App.Utils = (() => {
   }
 
   function formatTime(seconds) {
-    const m = Math.floor(seconds / 60).toString().padStart(2, '0');
-    const s = (seconds % 60).toString().padStart(2, '0');
+    const m = Math.floor(seconds / 60).toString();
+    const s = Math.floor(seconds % 60).toString().padStart(2, '0');
     return `${m}:${s}`;
   }
 
@@ -41,6 +41,7 @@ App.Utils = (() => {
     number:   { label: 'Number',   cls: 'bg-amber-50 dark:bg-amber-900/20 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-800' },
     text:     { label: 'Text',     cls: 'bg-pink-50 dark:bg-pink-900/20 text-pink-700 dark:text-pink-300 border-pink-200 dark:border-pink-800' },
     open:     { label: 'Open',     cls: 'bg-slate-100 dark:bg-gray-800 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-gray-700' },
+    image:    { label: 'Image',    cls: 'bg-cyan-50 dark:bg-cyan-900/20 text-cyan-700 dark:text-cyan-300 border-cyan-200 dark:border-cyan-800' },
     fillcode: { label: 'FillCode', cls: 'bg-indigo-50 dark:bg-indigo-900/20 text-indigo-700 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800' },
   };
 
@@ -81,21 +82,6 @@ App.Utils = (() => {
     return map[type] || '';
   }
 
-  function scoreGradient(pct) {
-    if (pct >= 85) return 'from-emerald-500 to-emerald-700';
-    if (pct >= 60) return 'from-orange-500 to-orange-700';
-    if (pct >= 40) return 'from-amber-500 to-amber-700';
-    return 'from-red-500 to-red-700';
-  }
-
-  function gradeLabel(pct) {
-    if (pct >= 90) return 'Výborně! 🎉';
-    if (pct >= 75) return 'Velmi dobře';
-    if (pct >= 60) return 'Dobře';
-    if (pct >= 50) return 'Dostatečně';
-    return 'Nedostatečně';
-  }
-
   function showToast(message, type = 'info', duration = 3000) {
     const container = document.getElementById('toastContainer');
     if (!container) return;
@@ -126,7 +112,30 @@ App.Utils = (() => {
   }
 
   function generateId() {
-    return 'q_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 6);
+    return 'q_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 8);
+  }
+
+  function slugify(text) {
+    return String(text).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+
+  function uniqueId(base, taken) {
+    let id = base;
+    for (let n = 2; taken.includes(id); n++) id = `${base}-${n}`;
+    return id;
+  }
+
+  // Jména souborů s danou příponou ve složce. Spoléhá na výpis složky z http.server.
+  async function listFolder(url, extension) {
+    const resp = await fetch(url);
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    const doc = new DOMParser().parseFromString(await resp.text(), 'text/html');
+    return [...doc.querySelectorAll('a[href]')]
+      .map(a => a.getAttribute('href'))
+      .filter(href => !/[/?#]/.test(href))
+      .map(href => decodeURIComponent(href).normalize('NFC'))
+      .filter(name => name.toLowerCase().endsWith('.' + extension));
   }
 
   function debounce(fn, delay = 250) {
@@ -134,21 +143,34 @@ App.Utils = (() => {
     return (...args) => { clearTimeout(timer); timer = setTimeout(() => fn(...args), delay); };
   }
 
+  // 1 otázka, 2 otázky, 5 otázek
+  function plural(n, one, few, many) {
+    return `${n} ${n === 1 ? one : n >= 2 && n <= 4 ? few : many}`;
+  }
+  const questionsCount = n => plural(n, 'otázka', 'otázky', 'otázek');
+  const categoriesCount = n => plural(n, 'kategorie', 'kategorie', 'kategorií');
+
   function el(id) { return document.getElementById(id); }
+
+  function setText(id, value) { const node = el(id); if (node) node.textContent = value ?? ''; }
+
+  function show(id, visible) { el(id)?.classList.toggle('hidden', !visible); }
+
+  // Přehraje CSS animaci znovu od začátku.
+  function replay(node, cls) {
+    if (!node) return;
+    node.classList.remove(cls);
+    void node.offsetWidth;
+    node.classList.add(cls);
+  }
 
   function setToggle(btn, value) {
     if (!btn) return;
-    const knob = btn.querySelector('.toggle-knob');
     btn.setAttribute('aria-checked', String(value));
-    if (value) {
-      btn.classList.remove('bg-slate-200');
-      btn.classList.add('bg-orange-500');
-      if (knob) { knob.classList.add('translate-x-4'); knob.classList.remove('translate-x-0'); }
-    } else {
-      btn.classList.remove('bg-orange-500');
-      btn.classList.add('bg-slate-200');
-      if (knob) knob.classList.remove('translate-x-4');
-    }
+    btn.classList.toggle('bg-orange-500', value);
+    btn.classList.toggle('bg-slate-200', !value);
+    btn.classList.toggle('dark:bg-gray-700', !value);
+    btn.querySelector('.toggle-knob')?.classList.toggle('translate-x-4', value);
   }
 
   function getToggle(btn) {
@@ -156,10 +178,10 @@ App.Utils = (() => {
   }
 
   return {
-    shuffle, formatTime, escapeHtml, truncate,
+    shuffle, formatTime, escapeHtml, truncate, slugify, uniqueId, generateId,
+    plural, questionsCount, categoriesCount,
     typeBadge, difficultyBadge, typeLabel, typeHint,
-    scoreGradient, gradeLabel,
-    showToast, downloadJSON, generateId, debounce,
-    el, setToggle, getToggle,
+    showToast, downloadJSON, listFolder, debounce,
+    el, setText, show, replay, setToggle, getToggle,
   };
 })();

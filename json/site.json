@@ -1,9 +1,17 @@
 {
   "meta": {
-    "title": "Počítačové sítě",
+    "title": "AP4PS - Počítačové sítě",
     "version": 15,
     "questionCount": 800,
-    "uniqueQuestions": true
+    "uniqueQuestions": true,
+    "order": 1,
+    "exam": { "questions": 25, "minutes": 30 },
+    "materials": [
+      "Sítě_2026_tahák.pdf",
+      "Počítačové sítě 14.05.26.pdf",
+      "PS zkušební okruhy 04.05.26.pdf",
+      "anténos.pdf"
+    ]
   },
   "categories": [
     {
@@ -100,6 +108,7 @@
         }
       ],
       "explanation": "IP adresy používá síťová vrstva.",
+      "leaked": true,
       "id": "q_00001"
     },
     {
@@ -160,6 +169,7 @@
         }
       ],
       "explanation": "802.11g má maximálně 54 Mb/s.",
+      "leaked": true,
       "id": "q_00003"
     },
     {
@@ -190,6 +200,7 @@
         }
       ],
       "explanation": "TCP je spojovaný protokol.",
+      "leaked": true,
       "id": "q_00004"
     },
     {
@@ -221,6 +232,7 @@
         }
       ],
       "explanation": "Model OSI má 7 vrstev: fyzická, linková, síťová, transportní, relační, prezentační a aplikační.",
+      "leaked": true,
       "id": "q_00005"
     },
     {
@@ -252,6 +264,7 @@
         }
       ],
       "explanation": "Fyzická vrstva (1.) přenáší bity po přenosovém médiu.",
+      "leaked": true,
       "id": "q_00006"
     },
     {
@@ -283,6 +296,7 @@
         }
       ],
       "explanation": "Router pracuje na 3. (síťové) vrstvě OSI a směruje pakety na základě IP adres.",
+      "leaked": true,
       "id": "q_00007"
     },
     {
@@ -314,6 +328,7 @@
         }
       ],
       "explanation": "Switch pracuje na 2. (linkové) vrstvě OSI a přeposílá rámce na základě MAC adres.",
+      "leaked": true,
       "id": "q_00008"
     },
     {
@@ -345,6 +360,7 @@
         }
       ],
       "explanation": "Hub (opakovač) pracuje na 1. (fyzické) vrstvě OSI – pouze zesiluje a přeposílá bity.",
+      "leaked": true,
       "id": "q_00009"
     },
     {
@@ -376,6 +392,7 @@
         }
       ],
       "explanation": "Gateway pracuje na 7. (aplikační) vrstvě OSI – převádí protokoly mezi různými sítěmi.",
+      "leaked": true,
       "id": "q_00010"
     },
     {
@@ -407,6 +424,7 @@
         }
       ],
       "explanation": "TCP pracuje na 4. (transportní) vrstvě OSI.",
+      "leaked": true,
       "id": "q_00011"
     },
     {
@@ -438,6 +456,7 @@
         }
       ],
       "explanation": "Při každém průchodu routerem se hodnota TTL zmenší o 1. Při dosažení hodnoty 0 je paket zahozen.",
+      "leaked": true,
       "id": "q_00012"
     },
     {
@@ -469,6 +488,7 @@
         }
       ],
       "explanation": "DHCP (Dynamic Host Configuration Protocol) přiděluje IP adresy dynamicky.",
+      "leaked": true,
       "id": "q_00013"
     },
     {
@@ -500,6 +520,7 @@
         }
       ],
       "explanation": "ARP (Address Resolution Protocol) překládá IP adresy na MAC adresy.",
+      "leaked": true,
       "id": "q_00014"
     },
     {
@@ -531,6 +552,7 @@
         }
       ],
       "explanation": "HTTP používá TCP port 80. HTTPS používá port 443.",
+      "leaked": true,
       "id": "q_00015"
     },
     {
@@ -562,6 +584,7 @@
         }
       ],
       "explanation": "SMTP (odesílání pošty) používá port 25.",
+      "leaked": true,
       "id": "q_00016"
     },
     {
@@ -593,6 +616,7 @@
         }
       ],
       "explanation": "Router zahodí paket a odešle ICMP Time Exceeded, jakmile TTL dosáhne hodnoty 0.",
+      "leaked": true,
       "id": "q_00017"
     },
     {
@@ -624,6 +648,7 @@
         }
       ],
       "explanation": "Třída C má 24 síťových bitů, tedy masku 255.255.255.0 (/24).",
+      "leaked": true,
       "id": "q_00018"
     },
     {
@@ -655,6 +680,7 @@
         }
       ],
       "explanation": "Třída B: 128.0.0.0 – 191.255.255.255. Adresa 172.16.0.1 patří do třídy B.",
+      "leaked": true,
       "id": "q_00019"
     },
     {
@@ -686,6 +712,7 @@
         }
       ],
       "explanation": "Třída A: 1.0.0.0 – 126.255.255.255. Adresa 10.0.0.1 je privátní adresa třídy A.",
+      "leaked": true,
       "id": "q_00020"
     },
     {
@@ -717,6 +744,7 @@
         }
       ],
       "explanation": "255.255.255.255 je omezený broadcast (limited broadcast) – doručuje se všem zařízením v místní síti.",
+      "leaked": true,
       "id": "q_00021"
     },
     {
@@ -748,6 +776,7 @@
         }
       ],
       "explanation": "/26 vytváří bloky po 64: .0, .64, .128, .192. Adresa .64 má všechny bity hostů nulové – jde o adresu subsítě.",
+      "leaked": true,
       "id": "q_00022"
     },
     {
@@ -779,6 +808,7 @@
         }
       ],
       "explanation": "Adresa 0.0.0.0 se používá jako zdrojová adresa, když zařízení ještě nezná svou IP (např. při DHCP Discover).",
+      "leaked": true,
       "id": "q_00023"
     },
     {
@@ -810,6 +840,7 @@
         }
       ],
       "explanation": "2^8 – 2 = 256 – 2 = 254 použitelných hostů (/24 má 8 bitů pro hostu).",
+      "leaked": true,
       "id": "q_00024"
     },
     {
@@ -841,6 +872,7 @@
         }
       ],
       "explanation": "2^4 – 2 = 16 – 2 = 14 použitelných hostů (/28 ponechává 4 bity pro hosty).",
+      "leaked": true,
       "id": "q_00025"
     },
     {
@@ -872,6 +904,7 @@
         }
       ],
       "explanation": "Vypůjčením n bitů vznikne 2^n subsítí. 2^3 = 8 subsítí.",
+      "leaked": true,
       "id": "q_00026"
     },
     {
@@ -903,6 +936,7 @@
         }
       ],
       "explanation": "2^4 = 16 subsítí. Každá subsíť bude mít 2^4 – 2 = 14 použitelných hostů.",
+      "leaked": true,
       "id": "q_00027"
     },
     {
@@ -934,6 +968,7 @@
         }
       ],
       "explanation": "/28: poslední oktet = 11110000 = 128+64+32+16 = 240. Maska: 255.255.255.240.",
+      "leaked": true,
       "id": "q_00028"
     },
     {
@@ -996,6 +1031,7 @@
         }
       ],
       "explanation": "Nejkratší rámec u 10 Mb/s i 100 Mb/s Ethernetu má délku 512 bitů (slot time).",
+      "leaked": true,
       "id": "q_00030"
     },
     {
@@ -1027,6 +1063,7 @@
         }
       ],
       "explanation": "U Gigabit Ethernetu byl slot time rozšířen na 4096 bitů kvůli zachování CSMA/CD na delší vzdálenosti.",
+      "leaked": true,
       "id": "q_00031"
     },
     {
@@ -1058,6 +1095,7 @@
         }
       ],
       "explanation": "1000BASE-T (Gigabit Ethernet) využívá všechny 4 páry kroucené dvojlinky.",
+      "leaked": true,
       "id": "q_00032"
     },
     {
@@ -1089,6 +1127,7 @@
         }
       ],
       "explanation": "100BASE-TX využívá 2 páry (jeden pro vysílání, druhý pro příjem).",
+      "leaked": true,
       "id": "q_00033"
     },
     {
@@ -1120,6 +1159,7 @@
         }
       ],
       "explanation": "Ethernet (IEEE 802.3) používá přístupovou metodu CSMA/CD (Carrier Sense Multiple Access / Collision Detection).",
+      "leaked": true,
       "id": "q_00034"
     },
     {
@@ -1151,6 +1191,7 @@
         }
       ],
       "explanation": "V ČR je pásmo 2,4 GHz rozděleno do 13 kanálů šíře 20 MHz.",
+      "leaked": true,
       "id": "q_00035"
     },
     {
@@ -1182,6 +1223,7 @@
         }
       ],
       "explanation": "WPA3 je aktuálně nejsilnější šifrovací standard pro Wi-Fi sítě. WEP je zastaralý a snadno prolomitelný.",
+      "leaked": true,
       "id": "q_00036"
     },
     {
@@ -1213,6 +1255,7 @@
         }
       ],
       "explanation": "V ČR se doporučují kanály 1, 7 a 13 pro minimální překryv v pásmu 2,4 GHz.",
+      "leaked": true,
       "id": "q_00037"
     },
     {
@@ -1244,6 +1287,7 @@
         }
       ],
       "explanation": "Wi-Fi (IEEE 802.11) používá CSMA/CA (Collision Avoidance) – nelze detekovat kolize jako u Ethernetu.",
+      "leaked": true,
       "id": "q_00038"
     },
     {
@@ -1275,6 +1319,7 @@
         }
       ],
       "explanation": "Koaxiální kabel pro TV rozvody má impedanci 75 Ohm. Pro Wi-Fi a Ethernet (10Base2) se používá 50 Ohm.",
+      "leaked": true,
       "id": "q_00039"
     },
     {
@@ -1306,6 +1351,7 @@
         }
       ],
       "explanation": "9/125 označuje jednovidové (single-mode) vlákno s jádrem 9 µm. Mnohavidové je 50/125 nebo 62,5/125.",
+      "leaked": true,
       "id": "q_00040"
     },
     {
@@ -1337,6 +1383,7 @@
         }
       ],
       "explanation": "Maximální přenosová rychlost jedním optickým vláknem na jedné vlnové délce je 100 Gb/s.",
+      "leaked": true,
       "id": "q_00041"
     },
     {
@@ -1368,6 +1415,7 @@
         }
       ],
       "explanation": "Kroucená dvojlinka (TP) pro LAN má impedanci 100 Ohm.",
+      "leaked": true,
       "id": "q_00042"
     },
     {
@@ -1461,6 +1509,7 @@
         }
       ],
       "explanation": "Router rozděluje broadcastové domény a směruje pakety mezi různými sítěmi na základě IP adres.",
+      "leaked": true,
       "id": "q_00045"
     },
     {
@@ -1492,6 +1541,7 @@
         }
       ],
       "explanation": "Současné verze Ethernetu (100BASE-TX, 1000BASE-T) fyzicky používají topologii hvězda se switchem v centru.",
+      "leaked": true,
       "id": "q_00046"
     },
     {
@@ -1523,6 +1573,7 @@
         }
       ],
       "explanation": "Ethernet logicky funguje jako sběrnice – všechny stanice sdílejí přenosové médium (i když fyzicky jde o hvězdu).",
+      "leaked": true,
       "id": "q_00047"
     },
     {
@@ -1554,6 +1605,7 @@
         }
       ],
       "explanation": "IEEE 802.11n (Wi-Fi 4) dosahuje max. 600 Mb/s při použití 4×4 MIMO a 40 MHz kanálů.",
+      "leaked": true,
       "id": "q_00048"
     },
     {
@@ -1614,6 +1666,7 @@
           "correct": false
         }
       ],
+      "leaked": true,
       "id": "q_01001",
       "explanation": "Síťová vrstva (L3) zajišťuje směrování paketů pomocí IP adres. Switch (L2) a hub (L1) pracují na nižších vrstvách."
     },
@@ -1644,6 +1697,7 @@
           "correct": false
         }
       ],
+      "leaked": true,
       "id": "q_01002",
       "explanation": "Ethernet (IEEE 802.3) pracuje na L1 (fyzická) i L2 (linková). Wi-Fi (802.11) je na L1/L2, IP na L3, TCP na L4."
     },
@@ -1707,6 +1761,7 @@
         }
       ],
       "explanation": "Na transportní vrstvě (4.) pracují TCP a UDP. ICMP a IP pracují na síťové vrstvě (3.).",
+      "leaked": true,
       "id": "q_01004"
     },
     {
@@ -1769,6 +1824,7 @@
         }
       ],
       "explanation": "802.11b a 802.11g pracují pouze na 2,4 GHz. 802.11a pouze na 5 GHz. 802.11n podporuje obě pásma.",
+      "leaked": true,
       "id": "q_01006"
     },
     {
@@ -1800,6 +1856,7 @@
         }
       ],
       "explanation": "127.x.x.x = loopback, 169.254.x.x = APIPA, 255.255.255.255 = omezený broadcast. 8.8.8.8 je veřejná IP.",
+      "leaked": true,
       "id": "q_01007"
     },
     {
@@ -1831,6 +1888,7 @@
         }
       ],
       "explanation": "Switch a bridge pracují na 2. (linkové) vrstvě. Hub je na vrstvě 1, router na vrstvě 3.",
+      "leaked": true,
       "id": "q_01008"
     },
     {
@@ -1862,6 +1920,7 @@
         }
       ],
       "explanation": "FTP používá port 21 pro řídící spojení a port 20 pro datový přenos.",
+      "leaked": true,
       "id": "q_01009"
     },
     {
@@ -1893,6 +1952,7 @@
         }
       ],
       "explanation": "Pro 1 Gb/s Ethernet je minimem Cat 5e. Cat 6, 6A a 7 jsou také vhodné. Cat 3 pouze pro 10 Mb/s.",
+      "leaked": true,
       "id": "q_01010"
     },
     {
@@ -1901,6 +1961,7 @@
       "category": "ipv6",
       "question": "IPv6 má 128 bitů?",
       "correct": true,
+      "leaked": true,
       "id": "q_01361",
       "explanation": "IPv6 adresa má 128 bitů (oproti 32 bitům IPv4)."
     },
@@ -1910,6 +1971,7 @@
       "category": "ethernet",
       "question": "Switch pracuje na 2. vrstvě OSI?",
       "correct": true,
+      "leaked": true,
       "id": "q_01362",
       "explanation": "Switch pracuje na 2. vrstvě OSI (linková vrstva) — přeposílá rámce podle MAC adres."
     },
@@ -1919,6 +1981,7 @@
       "category": "ethernet",
       "question": "Hub rozděluje broadcast domény?",
       "correct": false,
+      "leaked": true,
       "id": "q_01363",
       "explanation": "Hub nerozlišuje domény — všechny porty sdílejí jednu broadcast i kolizní doménu. Broadcast domény odděluje router."
     },
@@ -1928,6 +1991,7 @@
       "category": "wifi",
       "question": "802.11b používá pásmo 2.4 GHz?",
       "correct": true,
+      "leaked": true,
       "id": "q_01364",
       "explanation": "IEEE 802.11b pracuje v pásmu 2,4 GHz (max 11 Mbps)."
     },
@@ -1937,6 +2001,7 @@
       "category": "ipv4",
       "question": "127.0.0.1 je loopback adresa?",
       "correct": true,
+      "leaked": true,
       "id": "q_01365",
       "explanation": "127.0.0.1 je standardní IPv4 loopback adresa (testuje síťový stack lokálního zařízení)."
     },
@@ -1948,6 +2013,7 @@
       "question": "Router pracuje na síťové (3.) vrstvě OSI?",
       "correct": true,
       "explanation": "Router pracuje na síťové vrstvě (L3) OSI — směruje pakety na základě IP adres.",
+      "leaked": true,
       "id": "q_01366"
     },
     {
@@ -1958,6 +2024,7 @@
       "question": "UDP je spolehlivý přenosový protokol?",
       "correct": false,
       "explanation": "UDP je nespojový protokol bez záruky doručení — tvrzení je NEPRAVDIVÉ.",
+      "leaked": true,
       "id": "q_01367"
     },
     {
@@ -1968,6 +2035,7 @@
       "question": "TCP používá three-way handshake pro navázání spojení?",
       "correct": true,
       "explanation": "TCP 3-way handshake: SYN → SYN-ACK → ACK.",
+      "leaked": true,
       "id": "q_01368"
     },
     {
@@ -1978,6 +2046,7 @@
       "question": "DNS používá port 53?",
       "correct": true,
       "explanation": "DNS používá UDP (a TCP pro velké odpovědi) na portu 53.",
+      "leaked": true,
       "id": "q_01369"
     },
     {
@@ -1988,6 +2057,7 @@
       "question": "HTTP používá port 443?",
       "correct": false,
       "explanation": "HTTP používá port 80; HTTPS (šifrovaný HTTP) používá port 443 — tvrzení je NEPRAVDIVÉ.",
+      "leaked": true,
       "id": "q_01370"
     },
     {
@@ -1998,6 +2068,7 @@
       "question": "CSMA/CD se používá v IEEE 802.11 Wi-Fi sítích?",
       "correct": false,
       "explanation": "Wi-Fi (IEEE 802.11) používá CSMA/CA, nikoli CSMA/CD (které patří Ethernetu) — NEPRAVDIVÉ.",
+      "leaked": true,
       "id": "q_01371"
     },
     {
@@ -2008,6 +2079,7 @@
       "question": "Optický kabel je náchylný na elektromagnetické rušení (EMS)?",
       "correct": false,
       "explanation": "Optický kabel přenáší světlo, nikoli elektrický signál — je imunní vůči elektromagnetickému rušení — NEPRAVDIVÉ.",
+      "leaked": true,
       "id": "q_01372"
     },
     {
@@ -2018,6 +2090,7 @@
       "question": "Switch odděluje kolizní domény?",
       "correct": true,
       "explanation": "Každý port switche tvoří vlastní kolizní doménu — tvrzení je PRAVDIVÉ.",
+      "leaked": true,
       "id": "q_01373"
     },
     {
@@ -2028,6 +2101,7 @@
       "question": "Hub odděluje kolizní domény?",
       "correct": false,
       "explanation": "Hub všechny porty spojuje do jedné kolizní domény — neoddděluje je — NEPRAVDIVÉ.",
+      "leaked": true,
       "id": "q_01374"
     },
     {
@@ -2038,6 +2112,7 @@
       "question": "Maska /24 odpovídá hodnotě 255.255.255.0?",
       "correct": true,
       "explanation": "Maska /24 = 24 jedniček = 255.255.255.0 — PRAVDIVÉ.",
+      "leaked": true,
       "id": "q_01375"
     },
     {
@@ -2048,6 +2123,7 @@
       "question": "ARP překládá MAC adresy na ip adresy?",
       "correct": false,
       "explanation": "ARP překládá IP adresy na MAC adresy (ne opačně) — tvrzení je NEPRAVDIVÉ.",
+      "leaked": true,
       "id": "q_01376"
     },
     {
@@ -2058,6 +2134,7 @@
       "question": "IEEE 802.11g pracuje výhradně na pásmu 5 GHz?",
       "correct": false,
       "explanation": "IEEE 802.11g pracuje v pásmu 2,4 GHz (max 54 Mbps); 5 GHz používá 802.11a — NEPRAVDIVÉ.",
+      "leaked": true,
       "id": "q_01377"
     },
     {
@@ -2068,6 +2145,7 @@
       "question": "Lepený spoj u optického vlákna má obecně lepší přenosové vlastnosti než svařovaný?",
       "correct": false,
       "explanation": "Svařovaný (fusion splice) spoj optického vlákna má nižší útlum než lepený — NEPRAVDIVÉ tvrzení.",
+      "leaked": true,
       "id": "q_01378"
     },
     {
@@ -2077,6 +2155,7 @@
       "question": "Kolik bitů má IPv4?",
       "correct": 32,
       "tolerance": 0,
+      "leaked": true,
       "id": "q_03111"
     },
     {
@@ -2086,6 +2165,7 @@
       "question": "Kolik bitů má IPv6?",
       "correct": 128,
       "tolerance": 0,
+      "leaked": true,
       "id": "q_03112"
     },
     {
@@ -2095,6 +2175,7 @@
       "question": "Kolik kontaktů má RJ-45?",
       "correct": 8,
       "tolerance": 0,
+      "leaked": true,
       "id": "q_03113"
     },
     {
@@ -2133,6 +2214,7 @@
       "correct": 48,
       "tolerance": 0,
       "explanation": "MAC adresa má 48 bitů = 6 bytů. Skládá se z OUI (24 bitů výrobce) a identifikátoru zařízení (24 bitů).",
+      "leaked": true,
       "id": "q_03117"
     },
     {
@@ -2144,6 +2226,7 @@
       "correct": 53,
       "tolerance": 0,
       "explanation": "DNS používá port 53 (UDP pro standardní dotazy, TCP pro přenos zón).",
+      "leaked": true,
       "id": "q_03118"
     },
     {
@@ -2155,6 +2238,7 @@
       "correct": 7,
       "tolerance": 0,
       "explanation": "OSI model má 7 vrstev: 1-fyzická, 2-linková, 3-síťová, 4-transportní, 5-relační, 6-prezentační, 7-aplikační.",
+      "leaked": true,
       "id": "q_03119"
     },
     {
@@ -2177,6 +2261,7 @@
       "correct": 100,
       "tolerance": 0,
       "explanation": "Maximální délka segmentu UTP (kroucená dvojlinka) pro Ethernet je 100 metrů.",
+      "leaked": true,
       "id": "q_03121"
     },
     {
@@ -2188,6 +2273,7 @@
       "correct": 14,
       "tolerance": 0,
       "explanation": "2^4 – 2 = 14 použitelných hostů. /28 ponechává 4 bity pro hostu.",
+      "leaked": true,
       "id": "q_03122"
     },
     {
@@ -2199,6 +2285,7 @@
       "correct": 32,
       "tolerance": 0,
       "explanation": "2^5 = 32 subsítí.",
+      "leaked": true,
       "id": "q_03123"
     },
     {
@@ -2210,6 +2297,7 @@
       "correct": 80,
       "tolerance": 0,
       "explanation": "HTTP používá port 80.",
+      "leaked": true,
       "id": "q_03124"
     },
     {
@@ -2230,6 +2318,7 @@
       "correct": [
         "router"
       ],
+      "leaked": true,
       "id": "q_04612"
     },
     {
@@ -2240,6 +2329,7 @@
       "correct": [
         "wlan"
       ],
+      "leaked": true,
       "id": "q_04613"
     },
     {
@@ -2252,6 +2342,7 @@
         "csma/cd",
         "csma-cd"
       ],
+      "leaked": true,
       "id": "q_04614"
     },
     {
@@ -2264,6 +2355,7 @@
         "csma/ca",
         "csma-ca"
       ],
+      "leaked": true,
       "id": "q_04615"
     },
     {
@@ -2275,6 +2367,7 @@
       "correct": [
         "dhcp"
       ],
+      "leaked": true,
       "id": "q_04616"
     },
     {
@@ -2286,6 +2379,7 @@
       "correct": [
         "arp"
       ],
+      "leaked": true,
       "id": "q_04617"
     },
     {
@@ -2372,6 +2466,7 @@
         "Adresa sítě: všechny bity hostů = 0. Broadcast: všechny bity hostů = 1.",
         "AND IP adresy s maskou → adresa subsítě (např. 200.129.41.23 AND 255.255.255.240 = 200.129.41.16)."
       ],
+      "leaked": true,
       "id": "q_05365"
     },
     {
@@ -2527,6 +2622,7 @@
         }
       ],
       "explanation": "ARPANET byl spuštěn v roce 1969 jako předchůdce internetu.",
+      "leaked": true,
       "id": "q_00054"
     },
     {
@@ -2558,6 +2654,7 @@
         }
       ],
       "explanation": "TCP/IP byl přijat jako standard pro ARPANET v roce 1983.",
+      "leaked": true,
       "id": "q_00055"
     },
     {
@@ -2589,6 +2686,7 @@
         }
       ],
       "explanation": "DNS byl zaveden do ARPANETu v roce 1984.",
+      "leaked": true,
       "id": "q_00056"
     },
     {
@@ -2620,6 +2718,7 @@
         }
       ],
       "explanation": "WWW bylo vytvořeno Timem Berners-Lee v roce 1989 v CERNu.",
+      "leaked": true,
       "id": "q_00057"
     },
     {
@@ -2868,6 +2967,7 @@
         }
       ],
       "explanation": "Sběrnice je jednoduché sdílené médium — přerušení kdekoli zastaví celou síť.",
+      "leaked": true,
       "id": "q_00065"
     },
     {
@@ -3426,6 +3526,7 @@
         }
       ],
       "explanation": "NetBIOS poskytuje relační (session) služby — patří na 5. vrstvu OSI.",
+      "leaked": true,
       "id": "q_00083"
     },
     {
@@ -3457,6 +3558,7 @@
         }
       ],
       "explanation": "ARP (Address Resolution Protocol) je součástí IP vrstvy — L3, i když zapouzdřuje do L2 rámců.",
+      "leaked": true,
       "id": "q_00084"
     },
     {
@@ -3488,6 +3590,7 @@
         }
       ],
       "explanation": "Dle výuky předmětu PS je DNS zařazen na 5. vrstvu OSI (relační), nikoli na 7. vrstvu.",
+      "leaked": true,
       "id": "q_00085"
     },
     {
@@ -3736,6 +3839,7 @@
         }
       ],
       "explanation": "V 5-vrstvém TCP/IP modelu je 5. vrstva aplikační.",
+      "leaked": true,
       "id": "q_00093"
     },
     {
@@ -3767,6 +3871,7 @@
         }
       ],
       "explanation": "V 5-vrstvém TCP/IP je 2. vrstva linková (nebo vrstva síťového rozhraní).",
+      "leaked": true,
       "id": "q_00094"
     },
     {
@@ -4356,6 +4461,7 @@
         }
       ],
       "explanation": "/25 přidá 1 bit k masce sítě — 2^1 = 2 podsítě.",
+      "leaked": true,
       "id": "q_00113"
     },
     {
@@ -4387,6 +4493,7 @@
         }
       ],
       "explanation": "/26 přidá 2 bity — 2^2 = 4 podsítě.",
+      "leaked": true,
       "id": "q_00114"
     },
     {
@@ -4418,6 +4525,7 @@
         }
       ],
       "explanation": "/27 přidá 3 bity — 2^3 = 8 podsítí.",
+      "leaked": true,
       "id": "q_00115"
     },
     {
@@ -4449,6 +4557,7 @@
         }
       ],
       "explanation": "/28 přidá 4 bity — 2^4 = 16 podsítí.",
+      "leaked": true,
       "id": "q_00116"
     },
     {
@@ -4480,6 +4589,7 @@
         }
       ],
       "explanation": "/29 přidá 5 bitů — 2^5 = 32 podsítí.",
+      "leaked": true,
       "id": "q_00117"
     },
     {
@@ -4511,6 +4621,7 @@
         }
       ],
       "explanation": "/30 přidá 6 bitů — 2^6 = 64 podsítí.",
+      "leaked": true,
       "id": "q_00118"
     },
     {
@@ -4522,6 +4633,7 @@
       "correct": 126,
       "tolerance": 0,
       "explanation": "/25 = 128 adres celkem; -2 (síť + broadcast) = 126 použitelných.",
+      "leaked": true,
       "id": "q_03125"
     },
     {
@@ -4533,6 +4645,7 @@
       "correct": 62,
       "tolerance": 0,
       "explanation": "/26 = 64 adres celkem; -2 = 62 použitelných.",
+      "leaked": true,
       "id": "q_03126"
     },
     {
@@ -4544,6 +4657,7 @@
       "correct": 30,
       "tolerance": 0,
       "explanation": "/27 = 32 adres; -2 = 30 použitelných.",
+      "leaked": true,
       "id": "q_03127"
     },
     {
@@ -4555,6 +4669,7 @@
       "correct": 14,
       "tolerance": 0,
       "explanation": "/28 = 16 adres; -2 = 14 použitelných.",
+      "leaked": true,
       "id": "q_03128"
     },
     {
@@ -4566,6 +4681,7 @@
       "correct": 6,
       "tolerance": 0,
       "explanation": "/29 = 8 adres; -2 = 6 použitelných.",
+      "leaked": true,
       "id": "q_03129"
     },
     {
@@ -4577,6 +4693,7 @@
       "correct": 2,
       "tolerance": 0,
       "explanation": "/30 = 4 adresy; -2 = 2 použitelné — ideální pro point-to-point linky.",
+      "leaked": true,
       "id": "q_03130"
     },
     {
@@ -4608,6 +4725,7 @@
         }
       ],
       "explanation": "/25 = 25 jedniček v binárním zápisu = 255.255.255.128.",
+      "leaked": true,
       "id": "q_00119"
     },
     {
@@ -4639,6 +4757,7 @@
         }
       ],
       "explanation": "/26 = 26 jedniček = 255.255.255.192 (192 = 11000000).",
+      "leaked": true,
       "id": "q_00120"
     },
     {
@@ -4670,6 +4789,7 @@
         }
       ],
       "explanation": "/27 = 27 jedniček = 255.255.255.224 (224 = 11100000).",
+      "leaked": true,
       "id": "q_00121"
     },
     {
@@ -4794,6 +4914,7 @@
         }
       ],
       "explanation": "Třída B = /16. Čtvrtina = 2 přidané bity → /18.",
+      "leaked": true,
       "id": "q_00125"
     },
     {
@@ -5383,6 +5504,7 @@
         }
       ],
       "explanation": "Při 10/100 Mbps je minimální rámec 512 bitů (64 B × 8) — zajišťuje detekci kolizí v celé doméně.",
+      "leaked": true,
       "id": "q_00144"
     },
     {
@@ -5414,6 +5536,7 @@
         }
       ],
       "explanation": "Při 1 Gbps je kolizní doména kratší — minimum bylo zvýšeno na 4096 bitů (512 B).",
+      "leaked": true,
       "id": "q_00145"
     },
     {
@@ -5445,6 +5568,7 @@
         }
       ],
       "explanation": "Ethernet CSMA/CD: po 16 neúspěšných pokusech (kolizích) je přenos prohlášen za chybný.",
+      "leaked": true,
       "id": "q_00146"
     },
     {
@@ -5487,6 +5611,7 @@
       "correct": 96,
       "tolerance": 0,
       "explanation": "IFG = 96 bitů (12 B) — umožňuje přijímačům se připravit na další rámec.",
+      "leaked": true,
       "id": "q_03131"
     },
     {
@@ -5766,6 +5891,7 @@
         }
       ],
       "explanation": "V ČR je dostupný kanál 13, proto se doporučují 1, 7 a 13 (ne 1, 6, 11 jako v USA).",
+      "leaked": true,
       "id": "q_00156"
     },
     {
@@ -5890,6 +6016,7 @@
         }
       ],
       "explanation": "Single-mode může přenášet signál více než 100 km bez zesilovače/opakovače.",
+      "leaked": true,
       "id": "q_00160"
     },
     {
@@ -5952,6 +6079,7 @@
         }
       ],
       "explanation": "Koaxiální kabel pro TV = 75 Ω (RG-6 / RG-59).",
+      "leaked": true,
       "id": "q_00162"
     },
     {
@@ -5983,6 +6111,7 @@
         }
       ],
       "explanation": "Ethernet koaxiál (tenký/tlustý) = 50 Ω (RG-58 / RG-8).",
+      "leaked": true,
       "id": "q_00163"
     },
     {
@@ -6076,6 +6205,7 @@
         }
       ],
       "explanation": "Pure ALOHA má maximální propustnost 1/(2e) ≈ 18,4 %.",
+      "leaked": true,
       "id": "q_00166"
     },
     {
@@ -6107,6 +6237,7 @@
         }
       ],
       "explanation": "Slotted ALOHA má maximální propustnost 1/e ≈ 36,8 % — dvojnásobek pure ALOHA.",
+      "leaked": true,
       "id": "q_00167"
     },
     {
@@ -6540,6 +6671,7 @@
       "question": "Podle výuky předmětu PS je DNS zařazen na relační vrstvě (L5) OSI — je toto tvrzení pravdivé?",
       "correct": true,
       "explanation": "Dle výuky PS: DNS = L5 (relační vrstva), i když konvenčně se řadí na L7.",
+      "leaked": true,
       "id": "q_01381"
     },
     {
@@ -6610,6 +6742,7 @@
       "question": "Jednovidové optické vlákno má průměr jádra 9 μm — je toto tvrzení pravdivé?",
       "correct": true,
       "explanation": "Ano, single-mode vlákno: jádro 9 μm, plášť 125 μm.",
+      "leaked": true,
       "id": "q_01388"
     },
     {
@@ -6620,6 +6753,7 @@
       "question": "Ethernet při 1 Gbps vyžaduje minimální délku rámce 4096 bitů — je toto tvrzení pravdivé?",
       "correct": true,
       "explanation": "Ano, 1 Gbps Ethernet zvýšil minimální rámec z 512 na 4096 bitů (burst mode).",
+      "leaked": true,
       "id": "q_01389"
     },
     {
@@ -8300,6 +8434,7 @@
       "correct": 16,
       "tolerance": 0,
       "explanation": "Ethernet CSMA/CD: 16 neúspěšných pokusů → prohlášení chyby.",
+      "leaked": true,
       "id": "q_03147"
     },
     {
@@ -8429,6 +8564,7 @@
         "1,7,13",
         "1 7 13"
       ],
+      "leaked": true,
       "id": "q_04628"
     },
     {
@@ -17407,6 +17543,7 @@
         {"id": "d", "text": "SISO", "correct": false}
       ],
       "explanation": "MISO = Multiple Input, Single Output – více vysílacích antén, jedna přijímací.",
+      "leaked": true,
       "id": "q_04749"
     },
     {
@@ -17421,6 +17558,7 @@
         {"id": "d", "text": "SISO", "correct": false}
       ],
       "explanation": "SIMO = Single Input, Multiple Output – jedna vysílací anténa, více přijímacích.",
+      "leaked": true,
       "id": "q_04750"
     },
     {
@@ -17435,6 +17573,7 @@
         {"id": "d", "text": "SIMO", "correct": false}
       ],
       "explanation": "MIMO = Multiple Input, Multiple Output – více vysílacích i přijímacích antén. Používá se např. u IEEE 802.11n/ac.",
+      "leaked": true,
       "id": "q_04751"
     },
     {
@@ -17449,6 +17588,7 @@
         {"id": "d", "text": "ISO", "correct": false}
       ],
       "explanation": "Wi-Fi Alliance je organizace, která certifikuje zařízení a uděluje jim obchodní označení Wi-Fi.",
+      "leaked": true,
       "id": "q_04752"
     },
     {
@@ -17463,6 +17603,7 @@
         {"id": "d", "text": "frekvenční pásmo pro bezdrátový přenos", "correct": false}
       ],
       "explanation": "Wi-Fi je obchodní certifikát (ochranná známka) udělovaný Wi-Fi Alliance; samotný standard je IEEE 802.11.",
+      "leaked": true,
       "id": "q_04753"
     },
     {
@@ -17476,6 +17617,7 @@
         {"id": "c", "text": "WWAN", "correct": false},
         {"id": "d", "text": "WLAN", "correct": true}
       ],
+      "leaked": true,
       "id": "q_04754"
     },
     {
@@ -17490,6 +17632,7 @@
         {"id": "d", "text": "23 dBm (200 mW)", "correct": false}
       ],
       "explanation": "V pásmu 2,4 GHz je v ČR maximální povolený vyzářený výkon 20 dBm, tedy 100 mW.",
+      "leaked": true,
       "id": "q_04755"
     },
     {
@@ -17502,6 +17645,7 @@
         {"id": "false", "text": "Nepravda", "correct": false}
       ],
       "explanation": "IEEE 802.11 byl navržen pro WLAN (lokální bezdrátové sítě), nikoli pro rozsáhlejší WMAN či WWAN.",
+      "leaked": true,
       "id": "q_04756"
     },
     {
@@ -17516,6 +17660,7 @@
         {"id": "d", "text": "WEP, WPA2, WPA", "correct": false}
       ],
       "explanation": "WEP je nejslabší (prolomitelný), WPA je silnější (TKIP), WPA2 je nejsilnější (AES/CCMP).",
+      "leaked": true,
       "id": "q_04757"
     },
     {
@@ -17530,6 +17675,7 @@
         {"id": "d", "text": "kužele", "correct": false}
       ],
       "explanation": "Fresnelova zóna je rotační elipsoid (paraboloid) – oblast prostoru kolem přímé spojnice dvou antén, kudy se šíří rádiový signál.",
+      "leaked": true,
       "id": "q_04758"
     },
     {
@@ -17544,6 +17690,7 @@
         {"id": "d", "text": "rozptýleně ve všech směrech rovnoměrně", "correct": false}
       ],
       "explanation": "Elektromagnetický signál se šíří uvnitř Fresnelovy zóny. Překážky zasahující do první Fresnelovy zóny způsobují útlum signálu.",
+      "leaked": true,
       "id": "q_04759"
     },
     {
@@ -17558,6 +17705,7 @@
         {"id": "d", "text": "stíněná kroucená dvojlinka STP", "correct": false}
       ],
       "explanation": "Optické vlákno přenáší světelné pulzy, takže není ovlivněno elektromagnetickým rušením – má největší odolnost vůči EMS.",
+      "leaked": true,
       "id": "q_04760"
     },
     {
@@ -17572,6 +17720,7 @@
         {"id": "d", "text": "index lomu jádra vlákna", "correct": false}
       ],
       "explanation": "Numerická apertura (NA) vyjadřuje, v jakém maximálním úhlu může světlo vstupovat do vlákna a být vedeno totálním odrazem.",
+      "leaked": true,
       "id": "q_04761"
     },
     {
@@ -17586,6 +17735,7 @@
         {"id": "d", "text": "konektor, fotodioda, multiplexer", "correct": false}
       ],
       "explanation": "Přijímač FO se skládá z fotodetektoru (převod světla na elektrický signál), zesilovače a procesoru (zpracování signálu).",
+      "leaked": true,
       "id": "q_04762"
     },
     {
@@ -17600,6 +17750,7 @@
         {"id": "d", "text": "pájecí technikou", "correct": false}
       ],
       "explanation": "Optická vlákna lze spojovat svařením (fusion splicing), slepením (chemicky) nebo mechanickými spojkami.",
+      "leaked": true,
       "id": "q_04763"
     },
     {
@@ -17614,6 +17765,7 @@
         {"id": "d", "text": "500 km", "correct": false}
       ],
       "explanation": "Jednovidová optická vlákna (SMF) mají velmi nízký útlum a umožňují přenos bez regenerace signálu na vzdálenosti přesahující 100 km.",
+      "leaked": true,
       "id": "q_04764"
     },
     {
@@ -17628,6 +17780,7 @@
         {"id": "d", "text": "256", "correct": false}
       ],
       "explanation": "DWDM (Dense Wavelength Division Multiplexing) umožňuje přenášet až 160 vlnových délek (kanálů) po jednom optickém vlákně.",
+      "leaked": true,
       "id": "q_04765"
     },
     {
@@ -17642,6 +17795,7 @@
         {"id": "d", "text": "nulovým (kolmo na rozhraní)", "correct": false}
       ],
       "explanation": "Totální odraz nastává, když úhel dopadu (měřený od normály rozhraní) je větší nebo roven kritickému úhlu – paprsek se pak neláme do pláště.",
+      "leaked": true,
       "id": "q_04766"
     },
     {
@@ -17656,6 +17810,7 @@
         {"id": "d", "text": "u koaxiálních kabelů", "correct": false}
       ],
       "explanation": "Step-index (skoková změna indexu lomu) se používá jak u jednovidových, tak u mnohovidových optických vláken.",
+      "leaked": true,
       "id": "q_04767"
     },
     {
@@ -17670,6 +17825,7 @@
         {"id": "d", "text": "u koaxiálních kabelů s frekvenční modulací", "correct": false}
       ],
       "explanation": "Graded-index (průběžná/gradientní změna indexu lomu) se používá pouze u mnohovidových vláken ke snížení mezividové disperze.",
+      "leaked": true,
       "id": "q_04768"
     },
     {
@@ -17684,6 +17840,7 @@
         {"id": "d", "text": "z kovu nebo skla", "correct": false}
       ],
       "explanation": "Plášť optického vlákna (cladding) může být vyroben ze skla nebo plastu – musí mít nižší index lomu než jádro.",
+      "leaked": true,
       "id": "q_04769"
     },
     {
@@ -17698,6 +17855,7 @@
         {"id": "d", "text": "dBm", "correct": false}
       ],
       "explanation": "Šířka pásma (propustnost) digitálního signálu se udává v bitech za sekundu (b/s, bps).",
+      "leaked": true,
       "id": "q_04770"
     },
     {
@@ -17712,6 +17870,7 @@
         {"id": "d", "text": "10 GHz", "correct": false}
       ],
       "explanation": "Koaxiální kabel má dobré přenosové parametry přibližně do 1 GHz, nad touto frekvencí roste útlum prudce.",
+      "leaked": true,
       "id": "q_04771"
     },
     {
@@ -17726,6 +17885,7 @@
         {"id": "d", "text": "n = c − v", "correct": false}
       ],
       "explanation": "Index lomu n = c/v, kde c je rychlost světla ve vakuu a v je rychlost světla v daném materiálu. Vždy platí n ≥ 1.",
+      "leaked": true,
       "id": "q_04772"
     },
     {
@@ -17740,6 +17900,7 @@
         {"id": "d", "text": "1 μs", "correct": false}
       ],
       "explanation": "Při přenosové rychlosti 10 Mb/s trvá odvysílání jednoho bitu 1/10 000 000 s = 100 ns.",
+      "leaked": true,
       "id": "q_04773"
     },
     {
@@ -17754,6 +17915,7 @@
         {"id": "d", "text": "0,1 ns", "correct": false}
       ],
       "explanation": "Při přenosové rychlosti 100 Mb/s trvá odvysílání jednoho bitu 1/100 000 000 s = 10 ns.",
+      "leaked": true,
       "id": "q_04774"
     },
     {
@@ -17768,6 +17930,7 @@
         {"id": "d", "text": "1 ns", "correct": true}
       ],
       "explanation": "Při přenosové rychlosti 1 Gb/s trvá odvysílání jednoho bitu 1/1 000 000 000 s = 1 ns.",
+      "leaked": true,
       "id": "q_04775"
     },
     {
@@ -17782,6 +17945,7 @@
         {"id": "d", "text": "10 ns", "correct": false}
       ],
       "explanation": "Při přenosové rychlosti 10 Gb/s trvá odvysílání jednoho bitu 1/10 000 000 000 s = 0,1 ns.",
+      "leaked": true,
       "id": "q_04776"
     },
     {
@@ -17796,6 +17960,7 @@
         {"id": "d", "text": "PC-router, switch-switch", "correct": false}
       ],
       "explanation": "Přímý (patch) kabel spojuje zařízení různých skupin: MDI (PC, router) s MDIX (switch, hub). Křížený kabel naopak spojuje zařízení stejné skupiny.",
+      "leaked": true,
       "id": "q_04777"
     },
     {
@@ -17810,6 +17975,7 @@
         {"id": "d", "text": "Wiring panel", "correct": false}
       ],
       "explanation": "Patch panel (rozvodný panel) je pasivní prvek v datovém rozvaděči, který sdružuje zakončení kabelů ze strukturované kabeláže.",
+      "leaked": true,
       "id": "q_04778"
     },
     {
@@ -17824,6 +17990,7 @@
         {"id": "d", "text": "Backbone kabel", "correct": false}
       ],
       "explanation": "Patch kabel (záplatkový kabel) je krátký propojovací kabel v rozvaděči, typicky UTP/STP s konektory RJ-45.",
+      "leaked": true,
       "id": "q_04779"
     },
     {
@@ -17838,6 +18005,7 @@
         {"id": "d", "text": "IDF cabinet", "correct": false}
       ],
       "explanation": "Datový rozvaděč se standardně nazývá RACK (nebo rack skříň). Má standardizovanou šířku 19 palců a výška se měří v jednotkách U.",
+      "leaked": true,
       "id": "q_04780"
     },
     {
@@ -17852,6 +18020,7 @@
         {"id": "d", "text": "Sekáč na kabely", "correct": false}
       ],
       "explanation": "Narážecí nástroj (punch-down tool) zatlačí vodič do svorky IDC (Insulation Displacement Connector) v patch panelu nebo zásuvce.",
+      "leaked": true,
       "id": "q_04781"
     },
     {
@@ -17866,6 +18035,7 @@
         {"id": "d", "text": "100 Mb/s a 1 Gb/s", "correct": false}
       ],
       "explanation": "U 10BASE-T a 100BASE-TX je nutné použít křížený kabel pro propojení stejných skupin zařízení (PC-PC, switch-switch). Gigabitový Ethernet podporuje automatické křížení (Auto-MDIX).",
+      "leaked": true,
       "id": "q_04782"
     },
     {
@@ -17880,6 +18050,7 @@
         {"id": "d", "text": "ScTP (opletené stínění)", "correct": false}
       ],
       "explanation": "UTP kabel nemá stínění, je proto tenčí, lehčí, flexibilnější a snáze se s ním pracuje při instalaci.",
+      "leaked": true,
       "id": "q_04783"
     },
     {
@@ -17894,6 +18065,7 @@
         {"id": "d", "text": "ScTP", "correct": true}
       ],
       "explanation": "ScTP (Screened Twisted Pair) má opletené stínění okolo všech párů dohromady. Páry nejsou stíněny samostatně, ale celý kabel je obalen stíněním.",
+      "leaked": true,
       "id": "q_04784"
     },
     {
@@ -17908,6 +18080,7 @@
         {"id": "d", "text": "DNS serverů, DHCP serverů a DNS proxy", "correct": false}
       ],
       "explanation": "DNS systém tvoří tři klíčové části: DNS resolvery (klientská část dotazování), DNS servery (autoritativní databáze) a DNS cache (mezipaměť pro urychlení dotazů).",
+      "leaked": true,
       "id": "q_04785"
     },
     {
@@ -17922,6 +18095,7 @@
         {"id": "d", "text": "přidělování IP adres klientům", "correct": false}
       ],
       "explanation": "DNS resolver je klientská část DNS – odesílá dotazy k rekurzivním či autoritativním DNS serverům a vrací výsledek aplikaci.",
+      "leaked": true,
       "id": "q_04786"
     },
     {
@@ -17936,6 +18110,7 @@
         {"id": "d", "text": "šifrování DNS komunikace", "correct": false}
       ],
       "explanation": "DNS server přijímá dotazy od resolverů, provádí překlad doménových jmen na IP adresy a vrací výsledek dotazujícímu.",
+      "leaked": true,
       "id": "q_04787"
     },
     {
@@ -17950,6 +18125,7 @@
         {"id": "d", "text": "# (mřížka)", "correct": false}
       ],
       "explanation": "Kořenová (root) doména DNS je označena tečkou (.) – je to nejvyšší úroveň hierarchie doménových jmen.",
+      "leaked": true,
       "id": "q_04788"
     },
     {
@@ -17964,6 +18140,7 @@
         {"id": "d", "text": "čtyři DNS servery", "correct": false}
       ],
       "explanation": "RFC požaduje, aby každá doména měla minimálně dva DNS servery (primární a sekundární) pro zajištění redundance a dostupnosti.",
+      "leaked": true,
       "id": "q_04789"
     },
     {
@@ -17977,6 +18154,7 @@
         {"id": "c", "text": "tečkou", "correct": true},
         {"id": "d", "text": "lomítkem", "correct": false}
       ],
+      "leaked": true,
       "id": "q_04790"
     },
     {
@@ -17991,6 +18169,7 @@
         {"id": "d", "text": "třetí úrovně", "correct": false}
       ],
       "explanation": ".cz je Top Level Domain (TLD) – doména nejvyšší úrovně spravovaná organizací CZ.NIC.",
+      "leaked": true,
       "id": "q_04791"
     },
     {
@@ -18005,6 +18184,7 @@
         {"id": "d", "text": "DNS cache server", "correct": false}
       ],
       "explanation": "Na pracovní stanici (klientském PC) běží pouze DNS resolver – software, který odesílá dotazy. DNS server typicky provozuje ISP nebo správce sítě.",
+      "leaked": true,
       "id": "q_04792"
     },
     {
@@ -18019,6 +18199,7 @@
         {"id": "d", "text": "pouze broadcastové rámce", "correct": false}
       ],
       "explanation": "Rozlehlá (packet-switched) síť umožňuje přenášet velké množství paketů od různých zdrojů současně – komutace paketů.",
+      "leaked": true,
       "id": "q_04793"
     },
     {
@@ -18033,6 +18214,7 @@
         {"id": "d", "text": "neomezený počet rámců", "correct": false}
       ],
       "explanation": "V soustředěné (circuit-switched) síti je v daném okamžiku aktivní pouze jeden přenosový kanál (okruh) – přenáší se pouze jeden paket.",
+      "leaked": true,
       "id": "q_04794"
     },
     {
@@ -18047,6 +18229,7 @@
         {"id": "d", "text": "multiplexní", "correct": false}
       ],
       "explanation": "Simplexní přenos probíhá pouze jedním směrem (např. TV vysílání). Nelze přenášet data v opačném směru.",
+      "leaked": true,
       "id": "q_04795"
     },
     {
@@ -18061,6 +18244,7 @@
         {"id": "d", "text": "bidirektionální", "correct": false}
       ],
       "explanation": "Half-duplex umožňuje komunikaci oběma směry, ale ne ve stejný okamžik – v daný moment vysílá jen jedna strana (např. vysílačky, CSMA/CD).",
+      "leaked": true,
       "id": "q_04796"
     },
     {
@@ -18075,6 +18259,7 @@
         {"id": "d", "text": "pouze IPv6 adresy", "correct": false}
       ],
       "explanation": "NAT (Network Address Translation) překládá adresy, takže za proxy serverem s NATem mohou být jak veřejné, tak privátní IP adresy.",
+      "leaked": true,
       "id": "q_04797"
     },
     {
@@ -18089,6 +18274,7 @@
         {"id": "d", "text": "závisí na modulaci", "correct": false}
       ],
       "explanation": "Nekódovaný (binární) signál o frekvenci 1 Hz přenese 1 bit za sekundu. Nyquistův teorém: max. přenosová rychlost = 2 × šířka pásma pro binární signál.",
+      "leaked": true,
       "id": "q_04798"
     },
     {
@@ -18103,6 +18289,7 @@
         {"id": "d", "text": "časový multiplex (TDMA)", "correct": false}
       ],
       "explanation": "ALOHA je jedna z prvních metod náhodného přístupu k médiu – stanice vysílají kdykoli a v případě kolize čekají náhodnou dobu.",
+      "leaked": true,
       "id": "q_04799"
     },
     {
@@ -18117,6 +18304,7 @@
         {"id": "d", "text": "z UNC cesty a doménového jména", "correct": false}
       ],
       "explanation": "NetBIOS adresa sestává ze 16bajtového jména: prvních 15 bytů je jméno NetBIOS uzlu a 16. bajt je NSI (NetBIOS Service Identifier) určující typ služby.",
+      "leaked": true,
       "id": "q_04800"
     },
     {
@@ -18131,6 +18319,7 @@
         {"id": "d", "text": "multicast", "correct": false}
       ],
       "explanation": "Celý rozsah 127.0.0.0/8 je vyhrazen pro loopback. Adresa 127.255.255.254 patří do tohoto rozsahu, tedy je loopback adresou.",
+      "leaked": true,
       "id": "q_04801"
     },
     {
@@ -18145,6 +18334,7 @@
         {"id": "d", "text": "adresa sítě třídy C", "correct": false}
       ],
       "explanation": "Adresa 200.228.131.0/26 má nulové hostitelské bity (poslední dva bity čtvrtého bajtu jsou 00), tedy jde o adresu subsítě.",
+      "leaked": true,
       "id": "q_04802"
     },
     {
@@ -18159,6 +18349,7 @@
         {"id": "d", "text": "adresa subsítě", "correct": false}
       ],
       "explanation": "147.225.0.0/16 – maska /16 odpovídá třídě B a hostitelská část je celá nulová, jde tedy o adresu sítě.",
+      "leaked": true,
       "id": "q_04803"
     },
     {
@@ -18173,6 +18364,7 @@
         {"id": "d", "text": "128–191", "correct": false}
       ],
       "explanation": "Třída A zahrnuje adresy s prvním bajtem 1–127 (0.x.x.x je rezervováno, 127.x.x.x je loopback – ale je součástí rozsahu třídy A).",
+      "leaked": true,
       "id": "q_04804"
     },
     {
@@ -18187,6 +18379,7 @@
         {"id": "d", "text": "5 (A, B, C, D, E)", "correct": false}
       ],
       "explanation": "K unicast adresování PC slouží třídy A, B a C. Třída D je pro multicast a třída E je experimentální.",
+      "leaked": true,
       "id": "q_04805"
     },
     {
@@ -18201,6 +18394,7 @@
         {"id": "d", "text": "1995", "correct": false}
       ],
       "explanation": "Internet zahájil komerční provoz v ČSFR (Česko-Slovenské Federativní Republice) v roce 1992.",
+      "leaked": true,
       "id": "q_04806"
     },
     {
@@ -18215,6 +18409,7 @@
         {"id": "d", "text": "1978", "correct": false}
       ],
       "explanation": "Vývoj protokolu TCP/IP byl zahájen v roce 1973 Vintonem Cerfem a Robertem Kahnem. Plné nasazení v síti ARPANET proběhlo v roce 1983.",
+      "leaked": true,
       "id": "q_04807"
     },
     {
@@ -18229,6 +18424,7 @@
         {"id": "d", "text": "dBm", "correct": false}
       ],
       "explanation": "Modulační rychlost (počet změn stavu signálu za sekundu) se udává v Baudech (Bd). Přenosová rychlost bitů závisí na počtu bitů na symbol.",
+      "leaked": true,
       "id": "q_04808"
     },
     {
@@ -18243,6 +18439,7 @@
         {"id": "d", "text": "dBm", "correct": false}
       ],
       "explanation": "Přenosová rychlost (počet bitů za sekundu) se udává v bitech za sekundu (b/s, bps).",
+      "leaked": true,
       "id": "q_04809"
     },
     {
@@ -18257,6 +18454,7 @@
         {"id": "d", "text": "Geographic Access Network", "correct": false}
       ],
       "explanation": "GAN = Global Area Network – celosvětová síť zahrnující celou zeměkouli (např. Internet je příkladem GAN).",
+      "leaked": true,
       "id": "q_04810"
     },
     {
@@ -18271,6 +18469,7 @@
         {"id": "d", "text": "síť je chráněna firewallem", "correct": false}
       ],
       "explanation": "Homogenní síť = síť, kde všechny stanice používají stejný operační systém a přenosový protokol. Heterogenní síť naopak obsahuje různé OS a protokoly.",
+      "leaked": true,
       "id": "q_04811"
     },
     {
@@ -18285,6 +18484,7 @@
         {"id": "d", "text": "celá zeměkoule", "correct": false}
       ],
       "explanation": "CAN (Campus Area Network) pokrývá areál univerzity, průmyslového závodu nebo campusu – typicky stovky metrů až jednotky km.",
+      "leaked": true,
       "id": "q_04812"
     },
     {
@@ -18299,6 +18499,7 @@
         {"id": "d", "text": "/20", "correct": false}
       ],
       "explanation": "Třída B má prefix /16. Dělení na 4 části (čtvrtiny) přidá 2 bity do síťové části: 16 + 2 = /18.",
+      "leaked": true,
       "id": "q_04813"
     },
     {
@@ -18313,6 +18514,7 @@
         {"id": "d", "text": "256", "correct": false}
       ],
       "explanation": "Třída C má 8 hostitelských bitů. Maximální dělení s alespoň jednou použitelnou hostitelskou adresou je /30 (2 bity pro hostitele). To dává 2^6 = 64 subsítí.",
+      "leaked": true,
       "id": "q_04814"
     },
     {
@@ -18327,6 +18529,7 @@
         {"id": "d", "text": "255", "correct": false}
       ],
       "explanation": "Třída A má prefix /8. Dělení na ½ přidá 1 bit: maska /9. Maska /9 odpovídá 255.128.0.0 – druhý bajt masky je 128.",
+      "leaked": true,
       "id": "q_04815"
     },
     {
@@ -18341,6 +18544,7 @@
         {"id": "d", "text": "6 dB", "correct": false}
       ],
       "explanation": "dBi je zisk vůči izotropní anténě, dBd vůči půlvlnnému dipólu. Dipól má zisk 2,15 dBi, tedy: dBi = dBd + 2,15.",
+      "leaked": true,
       "id": "q_04816"
     },
     {
@@ -18355,6 +18559,7 @@
         {"id": "d", "text": "dBm = P[mW] / 10", "correct": false}
       ],
       "explanation": "dBm = 10 × log₁₀(P[W] / 0,001) = 10 × log₁₀(P[mW]). Jde o výkon vztažený k referenční hodnotě 1 mW.",
+      "leaked": true,
       "id": "q_04817"
     },
     {

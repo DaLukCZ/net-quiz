@@ -1,230 +1,192 @@
-// Kvíz session — stav testu, navigace, vyhodnocení odpovědí
+// Kvíz - stav testu, čas, navigace a vyhodnocení. Nesahá na stránku.
+// Očekává otázky v jednotném tvaru z App.Questions.
 window.App = window.App || {};
 
 App.QuizEngine = (() => {
+  const { isEmptyAnswer } = App.Questions;
 
   let _session = null;
 
-  function isCorrect(question, answer) {
-    if (answer === undefined || answer === null || answer === '') return false;
+  // ── Vyhodnocení ──────────────────────────────────────────────
 
+  // U psaných odpovědí nerozhoduje velikost písmen, diakritika ani mezery navíc.
+  function _plain(text) {
+    return String(text).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+  }
+
+  function isCorrect(question, answer) {
+    if (isEmptyAnswer(answer)) return false;
     switch (question.type) {
       case 'single':
-      case 'image': {
-        const correctIdx = question.answers.findIndex(a => a.correct);
-        return answer === correctIdx;
-      }
-      case 'multi': {
-        const sel = Array.isArray(answer) ? [...answer].sort() : [];
-        const correct = question.answers
-          .map((a, i) => a.correct ? i : -1)
-          .filter(i => i !== -1)
-          .sort();
-        return JSON.stringify(sel) === JSON.stringify(correct);
-      }
-      case 'boolean': {
-        let expected;
-        if (question.answers && question.answers.length) {
-          const trueA = question.answers.find(a => a.text === 'true' || a.text === 'Pravda');
-          const falseA = question.answers.find(a => a.text === 'false' || a.text === 'Nepravda');
-          if (trueA || falseA) {
-            expected = (trueA && trueA.correct) ? 'true' : 'false';
-          } else {
-            expected = question.answers[0]?.correct ? 'true' : 'false';
-          }
-        } else {
-          expected = String(question.correct ?? 'true');
-        }
-        return String(answer) === expected;
-      }
-      case 'number': {
-        const expected = question.correct ?? question.answers?.[0]?.text;
-        return Number(answer) === Number(expected);
-      }
-      case 'text': {
-        const expected = question.correct ?? question.answers?.[0]?.text;
-        if (expected === undefined || expected === null) return false;
-        const normalized = String(answer).trim().toLowerCase();
-        const candidates = Array.isArray(expected) ? expected : [expected];
-        return candidates.some(e => String(e).trim().toLowerCase() === normalized);
-      }
-      case 'fillcode': {
-        if (!Array.isArray(answer)) return false;
-        const blanks = question.blanks || [];
-        if (answer.length !== blanks.length) return false;
-        return answer.every((a, i) => a === blanks[i]);
-      }
+      case 'image':
+        return !!question.answers[answer]?.correct;
+      case 'multi':
+        return question.answers.every((a, i) => !!a.correct === answer.includes(i));
+      case 'boolean':
+        return String(answer) === String(question.correct);
+      case 'number':
+        return Math.abs(Number(answer) - question.correct) <= (question.tolerance || 0);
+      case 'text':
+        return question.correct.some(c => _plain(c) === _plain(answer));
+      case 'fillcode':
+        return question.blanks.every((blank, i) => answer[i] === blank);
       case 'open':
-        return true;
+        return true; // hodnotí se sám
       default:
         return false;
     }
   }
 
-  function start(questions, options = {}) {
-    const config = {
-      mode: options.mode || 'study',
-      instantFeedback: options.mode === 'study',
-      totalQuestions: questions.length,
-    };
+  // Body 0-1. U multi se za špatně zaškrtnutou odpověď strhává půl bodu.
+  function scoreQuestion(question, answer) {
+    if (isEmptyAnswer(answer) || question.type === 'open') return 0;
+    if (question.type === 'multi') {
+      const correct = question.answers.filter(a => a.correct).length;
+      const score = answer.reduce((sum, i) => sum + (question.answers[i]?.correct ? 1 / correct : -0.5), 0);
+      return Math.max(0, Math.min(1, score));
+    }
+    if (question.type === 'fillcode') {
+      return question.blanks.filter((blank, i) => answer[i] === blank).length / question.blanks.length;
+    }
+    return isCorrect(question, answer) ? 1 : 0;
+  }
 
+  // ── Průběh ───────────────────────────────────────────────────
+
+  // options: mode 'study' | 'exam', subjectId, limitMs (0 = bez limitu), passRatio (0-1)
+  function start(questions, options = {}) {
     _session = {
-      config,
+      mode: options.mode || 'study',
+      subjectId: options.subjectId,
+      limitMs: options.limitMs || 0,
+      passRatio: options.passRatio,
       questions,
       currentIndex: 0,
       answers: {},
       revealed: {},
-      skipped: new Set(),
-      paused: false,
-      finished: false,
-      startedAt: Date.now(),
+      flagged: new Set(),
+      elapsedMs: 0,
+      runningSince: Date.now(), // null = pauza
     };
-
     return _session;
   }
 
-  function getSession() { return _session; }
-  function getQuestion(i) { return _session ? _session.questions[i ?? _session.currentIndex] : null; }
-  function getCurrentIndex() { return _session ? _session.currentIndex : 0; }
-  function getAnswer(i) { return _session ? _session.answers[i ?? _session.currentIndex] : undefined; }
-  function isRevealed(i) { return _session ? !!_session.revealed[i ?? _session.currentIndex] : false; }
+  const getSession = () => _session;
+  const getQuestion = () => _session?.questions[_session.currentIndex] || null;
+  const getAnswer = () => _session?.answers[_session.currentIndex];
+  const isRevealed = () => !!_session?.revealed[_session.currentIndex];
+  const isPaused = () => !!_session && _session.runningSince === null;
+  const isLast = () => _session.currentIndex === _session.questions.length - 1;
+  const answeredCount = () => Object.keys(_session.answers).length;
 
   function setAnswer(answer) {
-    if (!_session || _session.finished) return;
-    _session.answers[_session.currentIndex] = answer;
-    _session.skipped.delete(_session.currentIndex);
+    if (!_session || isPaused() || isRevealed()) return;
+    const i = _session.currentIndex;
+    if (isEmptyAnswer(answer)) delete _session.answers[i];
+    else _session.answers[i] = answer;
   }
 
-  function reveal() {
-    if (!_session) return;
-    _session.revealed[_session.currentIndex] = true;
-  }
+  function reveal() { _session.revealed[_session.currentIndex] = true; }
 
   function skip() {
-    if (!_session) return;
-    const i = _session.currentIndex;
-    _session.skipped.add(i);
-    delete _session.answers[i];
+    if (!isRevealed()) delete _session.answers[_session.currentIndex];
   }
 
+  function toggleFlag() {
+    const i = _session.currentIndex;
+    if (!_session.flagged.delete(i)) _session.flagged.add(i);
+    return _session.flagged.has(i);
+  }
+
+  const isFlagged = () => !!_session?.flagged.has(_session.currentIndex);
+
   function goTo(i) {
-    if (!_session) return false;
-    if (i < 0 || i >= _session.questions.length) return false;
+    if (!_session || i < 0 || i >= _session.questions.length) return false;
     _session.currentIndex = i;
     return true;
   }
 
-  function next() { return goTo(_session.currentIndex + 1); }
-  function prev() { return goTo(_session.currentIndex - 1); }
+  // ── Čas ──────────────────────────────────────────────────────
 
-  function togglePause() {
-    if (!_session) return;
-    _session.paused = !_session.paused;
-    return _session.paused;
+  function elapsedMs(now = Date.now()) {
+    return _session.elapsedMs + (isPaused() ? 0 : now - _session.runningSince);
   }
 
+  function remainingMs(now = Date.now()) {
+    return _session.limitMs ? Math.max(0, _session.limitMs - elapsedMs(now)) : null;
+  }
+
+  function togglePause(now = Date.now()) {
+    if (isPaused()) _session.runningSince = now;
+    else { _session.elapsedMs = elapsedMs(now); _session.runningSince = null; }
+    return isPaused();
+  }
+
+  // ── Výsledek ─────────────────────────────────────────────────
+
+  // Vlaječka, aktuální otázka a stav odpovědi platí zároveň, proto seznam.
   function navStatus(i) {
-    if (!_session) return 'default';
-    if (i === _session.currentIndex) return 'current';
-    if (_session.skipped.has(i)) return 'skipped';
+    const status = [];
+    if (i === _session.currentIndex) status.push('current');
+    if (_session.flagged.has(i)) status.push('flagged');
     if (_session.answers[i] !== undefined) {
-      if (_session.revealed[i]) {
-        return isCorrect(_session.questions[i], _session.answers[i]) ? 'answered' : 'wrong';
-      }
-      return 'answered';
+      const question = _session.questions[i];
+      status.push(!_session.revealed[i] || question.type === 'open' ? 'answered'
+        : isCorrect(question, _session.answers[i]) ? 'correct' : 'wrong');
     }
-    return 'default';
+    return status;
   }
 
-  function scoreQuestion(question, answer) {
-    if (answer === undefined || answer === null || answer === '') return 0;
-    switch (question.type) {
-      case 'single':
-      case 'image':
-      case 'boolean':
-      case 'number':
-      case 'text':
-        return isCorrect(question, answer) ? 1 : 0;
-      case 'multi': {
-        const sel = Array.isArray(answer) ? answer : [];
-        const correctIndices = question.answers
-          .map((a, i) => a.correct ? i : -1)
-          .filter(i => i !== -1);
-        const numCorrect = correctIndices.length;
-        if (numCorrect === 0) return 0;
-        const pointPerCorrect = 1 / numCorrect;
-        let score = 0;
-        for (const i of sel) {
-          if (question.answers[i]?.correct) score += pointPerCorrect;
-          else score -= 0.5;
-        }
-        return Math.max(0, Math.min(1, score));
-      }
-      case 'fillcode': {
-        if (!Array.isArray(answer)) return 0;
-        const blanks = question.blanks || [];
-        if (!blanks.length) return 0;
-        const correct = answer.reduce((sum, a, i) => sum + (a === blanks[i] ? 1 : 0), 0);
-        return correct / blanks.length;
-      }
-      default:
-        return 0;
-    }
-  }
-
-  function submit() {
+  function submit(now = Date.now()) {
     if (!_session) return null;
-    _session.finished = true;
+    const { questions, answers, mode, subjectId, passRatio } = _session;
 
-    let correctCount = 0;
-    let wrongCount = 0;
-    let openCount = 0;
-    let totalScore = 0;
-    const skippedCount = _session.skipped.size;
-
-    const details = _session.questions.map((q, i) => {
-      const ans = _session.answers[i];
-      const answered = ans !== undefined;
-      const skipped = _session.skipped.has(i);
-      const correct = answered && !skipped ? isCorrect(q, ans) : null;
-      const qScore = answered && !skipped && q.type !== 'open' ? scoreQuestion(q, ans) : 0;
-      const isOpen = q.type === 'open';
-
-      if (isOpen && answered) openCount++;
-      else if (correct === true) correctCount++;
-      else if (correct === false) wrongCount++;
-
-      if (!isOpen && answered && !skipped) totalScore += qScore;
-
-      return { question: q, answer: ans, correct, score: qScore, skipped, index: i };
+    const details = questions.map((question, index) => {
+      const answer = answers[index];
+      const answered = answer !== undefined;
+      return {
+        question, answer, index, answered,
+        correct: answered && question.type !== 'open' ? isCorrect(question, answer) : null,
+        score: scoreQuestion(question, answer),
+      };
     });
 
-    const scoreable = _session.questions.filter(q => q.type !== 'open').length;
-    const pct = scoreable > 0 ? Math.round((totalScore / scoreable) * 100) : 0;
+    const result = {
+      subjectId, mode, passRatio, details,
+      totalQuestions: questions.length,
+      correct: details.filter(d => d.correct === true).length,
+      wrong: details.filter(d => d.correct === false).length,
+      skipped: details.filter(d => !d.answered).length,
+      durationMs: elapsedMs(now),
+      finishedAt: now,
+      ...grade(details, {}, passRatio),
+    };
+    _session = null;
+    return result;
+  }
 
+  // ratings: { index otevřené otázky: body 0-1 }. Neohodnocená zodpovězená otevřená otázka se
+  // do skóre nepočítá, nezodpovězená je za 0 bodů jako každá jiná.
+  function grade(details, ratings, passRatio) {
+    const counted = details.filter(d => d.question.type !== 'open' || !d.answered || ratings[d.index] !== undefined);
+    const totalScore = counted.reduce((sum, d) => sum + (ratings[d.index] ?? d.score), 0);
+    const ratio = counted.length ? totalScore / counted.length : 0;
     return {
-      mode: _session.config.mode,
-      totalQuestions: _session.questions.length,
-      scorePercent: pct,
-      correct: correctCount,
-      wrong: wrongCount,
-      skipped: skippedCount,
-      openAnswered: openCount,
       totalScore,
-      details,
-      finishedAt: Date.now(),
+      maxScore: counted.length,
+      scorePercent: Math.round(ratio * 100),
+      // Tolerance kvůli zaokrouhlování desetinných čísel.
+      passed: passRatio === undefined ? undefined : ratio + 1e-9 >= passRatio,
     };
   }
 
-  function destroy() {
-    _session = null;
-  }
+  function destroy() { _session = null; }
 
   return {
-    isCorrect, start,
-    getSession, getQuestion, getCurrentIndex, getAnswer, isRevealed,
-    setAnswer, reveal, skip,
-    goTo, next, prev, togglePause,
+    isCorrect, scoreQuestion, start, grade,
+    getSession, getQuestion, getAnswer, isRevealed, isPaused, isLast, answeredCount,
+    setAnswer, reveal, skip, toggleFlag, isFlagged, goTo,
+    elapsedMs, remainingMs, togglePause,
     navStatus, submit, destroy,
   };
 })();
