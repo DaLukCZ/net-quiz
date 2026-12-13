@@ -122,7 +122,7 @@ App.Editor = (() => {
 
   function _renderTable() {
     U.el('editorTableBody').innerHTML = _pageItems().map(_row).join('') || `
-      <tr><td colspan="7" class="px-4 py-16 text-center text-slate-400">
+      <tr><td colspan="6" class="px-4 py-16 text-center text-slate-400">
         <p class="font-medium">Žádné otázky</p>
         <p class="text-sm mt-1">Přidej otázky nebo uprav filtry.</p>
       </td></tr>`;
@@ -141,7 +141,6 @@ App.Editor = (() => {
         <td class="px-4 py-3 text-xs text-slate-400 font-mono">${U.escapeHtml(U.truncate(q.id, 12))}</td>
         <td class="px-4 py-3">${U.typeBadge(q.type)}</td>
         <td class="px-4 py-3"><span class="text-xs font-medium text-orange-600 dark:text-orange-400">${U.escapeHtml(S.categoryLabel(q.category))}</span></td>
-        <td class="px-4 py-3">${U.difficultyBadge(q.difficulty)}</td>
         <td class="px-4 py-3 max-w-xs"><p class="text-sm text-slate-700 dark:text-slate-300 truncate" title="${U.escapeHtml(q.question)}">${U.escapeHtml(q.question)}</p></td>
         <td class="px-4 py-3"><div class="flex items-center justify-end gap-1">
           ${action('edit', 'Upravit', 'hover:bg-blue-50 dark:hover:bg-blue-900/20 hover:text-blue-600', 'M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z')}
@@ -229,7 +228,6 @@ App.Editor = (() => {
     U.el('form-category').value = q.category;
     U.el('form-new-category').value = '';
     U.el('form-type').value = q.type;
-    U.el('form-difficulty').value = q.difficulty || '';
     U.el('form-question').value = q.question || '';
     U.el('form-explanation').value = q.explanation || '';
     U.el('form-leaked').checked = !!q.leaked;
@@ -370,7 +368,6 @@ App.Editor = (() => {
     ANSWER_KEYS.forEach(key => delete question[key]);
     Object.assign(question, { type, category, question: U.el('form-question').value.trim(), explanation, ..._readAnswer(type) });
     const setOptional = (key, value) => { if (value) question[key] = value; else delete question[key]; };
-    setOptional('difficulty', U.el('form-difficulty').value);
     setOptional('tags', tags.length && tags);
     setOptional('leaked', U.el('form-leaked').checked);
 

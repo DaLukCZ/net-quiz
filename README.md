@@ -99,7 +99,6 @@ Pozor na chytáky:
     {
       "id": "x_00001",
       "type": "single",
-      "difficulty": "easy",
       "category": "osi",
       "question": "Kolik vrstev má model OSI?",
       "answers": [

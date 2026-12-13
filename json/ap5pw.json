@@ -60,7 +60,6 @@
   "questions": [
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Co znamená zkratka MVC?",
       "answers": [
@@ -90,7 +89,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Která část MVC obsluhuje požadavky uživatele?",
       "answers": [
@@ -120,7 +118,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Která část MVC uchovává stav a data aplikace?",
       "answers": [
@@ -150,7 +147,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "exam",
       "question": "K čemu slouží View?",
       "answers": [
@@ -180,7 +176,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Co může obsahovat soubor .cshtml?",
       "answers": [
@@ -210,7 +205,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "K čemu slouží HtmlHelper?",
       "answers": [
@@ -240,7 +234,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Co jsou akční metody (Action)?",
       "answers": [
@@ -270,7 +263,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Jaká je výchozí HTTP metoda akční metody?",
       "answers": [
@@ -300,7 +292,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "K čemu slouží Area?",
       "answers": [
@@ -330,7 +321,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Aplikace je rozsáhlá a chceš ji rozčlenit do modulů s vlastními controllery, views a modely. Co použiješ?",
       "answers": [
@@ -360,7 +350,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Jak zařadíš controller do arey Admin?",
       "answers": [
@@ -390,7 +379,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Jak se v Razoru zapisuje víceřádkový blok kódu?",
       "answers": [
@@ -420,7 +408,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Jak se v Razoru zapisuje víceřádkový komentář?",
       "answers": [
@@ -450,7 +437,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Ve kterém souboru jsou společné prvky layoutu?",
       "answers": [
@@ -480,7 +466,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Který zápis výchozí routy je správný?",
       "answers": [
@@ -510,7 +495,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Kde se v aktuálním ASP.NET Core nastavuje routing?",
       "answers": [
@@ -540,7 +524,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Co je Dependency Injection?",
       "answers": [
@@ -570,7 +553,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Která životnost služby vytvoří jednu instanci pro celou aplikaci?",
       "answers": [
@@ -600,7 +582,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Která životnost služby vytvoří jednu instanci na jeden HTTP request?",
       "answers": [
@@ -630,7 +611,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Která životnost služby vytvoří novou instanci pro každou závislost?",
       "answers": [
@@ -660,7 +640,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Ve kterém souboru se v aktuálním ASP.NET Core konfigurují services?",
       "answers": [
@@ -690,7 +669,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Kterým příkazem vytvoříš migraci v Package Manager Console?",
       "answers": [
@@ -720,7 +698,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Kterým příkazem aplikuješ migraci do databáze?",
       "answers": [
@@ -750,7 +727,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "exam",
       "question": "V DbContextu je DbSet<Order> Orders a název tabulky není nastavený. Jak se bude tabulka jmenovat?",
       "answers": [
@@ -780,7 +756,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "exam",
       "question": "Kterou vazbu podle starých slidů EF Core přímo nepodporuje?",
       "answers": [
@@ -810,7 +785,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Z čeho má dědit DbContext, když používáš Identity s vlastním User a Role a klíčem typu int?",
       "answers": [
@@ -840,7 +814,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Které třídy se v Identity používají pro správu uživatelů a přihlášení?",
       "answers": [
@@ -870,7 +843,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Co použiješ pro validaci modelu / ViewModelu pomocí atributů?",
       "answers": [
@@ -900,7 +872,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Jaké typy validací lze použít v ASP.NET Core?",
       "answers": [
@@ -930,7 +901,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Kterým atributem omezíš controller na určité role nebo uživatele?",
       "answers": [
@@ -960,7 +930,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Controller má [Authorize] a jeho akce [AllowAnonymous]. Kdo se k akci dostane?",
       "answers": [
@@ -990,7 +959,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Který modifikátor zpřístupní třídu jen ve stejné assembly?",
       "answers": [
@@ -1020,7 +988,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Co platí pro static třídu?",
       "answers": [
@@ -1050,7 +1017,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Které platformy podporuje ASP.NET Core?",
       "answers": [
@@ -1080,7 +1046,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "exam",
       "question": "K čemu slouží rozdělení aplikace do vrstev?",
       "answers": [
@@ -1110,7 +1075,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Které z možností jsou skutečné stupně logování?",
       "answers": [
@@ -1155,7 +1119,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "easy",
       "category": "exam",
       "question": "Které z možností jsou cloudové platformy?",
       "answers": [
@@ -1185,7 +1148,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Které jsou typy cloudových služeb?",
       "answers": [
@@ -1215,7 +1177,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Co dělá autoscaler?",
       "answers": [
@@ -1245,7 +1206,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "exam",
       "question": "Co je Moq?",
       "answers": [
@@ -1275,7 +1235,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "platform",
       "question": "Která platforma je určená pouze pro Windows?",
       "answers": [
@@ -1305,7 +1264,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "platform",
       "question": "Co je .NET Standard?",
       "answers": [
@@ -1335,7 +1293,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "platform",
       "question": "Co platí pro .NET Core?",
       "answers": [
@@ -1365,7 +1322,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "platform",
       "question": "Který modifikátor omezí přístup jen na stejnou třídu?",
       "answers": [
@@ -1395,7 +1351,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "platform",
       "question": "Který modifikátor zpřístupní člena ve stejné třídě a v odvozených třídách?",
       "answers": [
@@ -1425,7 +1380,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "platform",
       "question": "Kde je dostupný člen označený protected internal?",
       "answers": [
@@ -1455,7 +1409,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "platform",
       "question": "Kde je dostupný člen označený private protected?",
       "answers": [
@@ -1485,7 +1438,6 @@
     },
     {
       "type": "boolean",
-      "difficulty": "easy",
       "category": "platform",
       "question": "Ze static třídy lze vytvořit instanci pomocí new.",
       "correct": false,
@@ -1494,7 +1446,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "platform",
       "question": "Čím se liší delegáty Action a Func?",
       "answers": [
@@ -1524,7 +1475,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "platform",
       "question": "Který zápis je v C# lambda výraz?",
       "answers": [
@@ -1554,7 +1504,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "mvc",
       "question": "Se kterou technologií se typicky pojí vzor MVVM?",
       "answers": [
@@ -1584,7 +1533,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "mvc",
       "question": "Se kterou technologií se typicky pojí vzor MVP?",
       "answers": [
@@ -1614,7 +1562,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "mvc",
       "question": "K čemu slouží ViewModel?",
       "answers": [
@@ -1644,7 +1591,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "mvc",
       "question": "Kdo v MVC vytváří a plní model?",
       "answers": [
@@ -1674,7 +1620,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "mvc",
       "question": "Co patří mezi úkoly controlleru?",
       "answers": [
@@ -1704,7 +1649,6 @@
     },
     {
       "type": "boolean",
-      "difficulty": "easy",
       "category": "mvc",
       "question": "Více View může používat stejný controller.",
       "correct": true,
@@ -1713,7 +1657,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "mvc",
       "question": "Co dělá routing?",
       "answers": [
@@ -1743,7 +1686,6 @@
     },
     {
       "type": "boolean",
-      "difficulty": "medium",
       "category": "mvc",
       "question": "Třída z nižší vrstvy smí záviset na třídě z vyšší vrstvy.",
       "correct": false,
@@ -1752,7 +1694,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "mvc",
       "question": "Která vrstva obsahuje entity a rozhraní repozitářů?",
       "answers": [
@@ -1782,7 +1723,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "mvc",
       "question": "Která vrstva obsahuje implementaci repozitářů a DbContext?",
       "answers": [
@@ -1812,7 +1752,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "mvc",
       "question": "Která vrstva obsahuje aplikační služby a DTO?",
       "answers": [
@@ -1842,7 +1781,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "mvc",
       "question": "Která vrstva obsahuje API controllery?",
       "answers": [
@@ -1872,7 +1810,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "mvc",
       "question": "Které projekty tvoří strukturu UTB.Eshop?",
       "answers": [
@@ -1907,7 +1844,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "mvc",
       "question": "Co je Repository pattern?",
       "answers": [
@@ -1937,7 +1873,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "mvc",
       "question": "K čemu slouží Unit of Work?",
       "answers": [
@@ -1967,7 +1902,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "razor",
       "question": "Jak v Razoru vypíšeš znak zavináče?",
       "answers": [
@@ -1997,7 +1931,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "razor",
       "question": "Který zápis je explicitní Razor výraz?",
       "answers": [
@@ -2027,7 +1960,6 @@
     },
     {
       "type": "boolean",
-      "difficulty": "medium",
       "category": "razor",
       "question": "Proměnná z bloku @{ } je dostupná i v dalších blocích stejné stránky.",
       "correct": true,
@@ -2036,7 +1968,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "razor",
       "question": "Který typ View slouží pro jeden dílčí prvek stránky?",
       "answers": [
@@ -2066,7 +1997,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "razor",
       "question": "Který typ View definuje společné UI více stránek?",
       "answers": [
@@ -2096,7 +2026,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "razor",
       "question": "Které z možností jsou Tag Helper atributy?",
       "answers": [
@@ -2126,7 +2055,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "razor",
       "question": "Kterým atributem předáš v odkazu parametr id?",
       "answers": [
@@ -2156,7 +2084,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "razor",
       "question": "Který způsob předání dat do View je silně typovaný?",
       "answers": [
@@ -2186,7 +2113,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "razor",
       "question": "Co je ViewData?",
       "answers": [
@@ -2216,7 +2142,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "razor",
       "question": "Co platí pro ViewBag?",
       "answers": [
@@ -2246,7 +2171,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "ef",
       "question": "Co znamená ORM?",
       "answers": [
@@ -2276,7 +2200,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "ef",
       "question": "Při kterém přístupu se z entit v kódu generuje databáze?",
       "answers": [
@@ -2306,7 +2229,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "ef",
       "question": "Při kterém přístupu se z existující databáze generuje kód?",
       "answers": [
@@ -2336,7 +2258,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "ef",
       "question": "Při kterém přístupu se začíná diagramem?",
       "answers": [
@@ -2366,7 +2287,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "ef",
       "question": "Kde se zapisuje konfigurace pomocí Fluent API?",
       "answers": [
@@ -2396,7 +2316,6 @@
     },
     {
       "type": "boolean",
-      "difficulty": "medium",
       "category": "ef",
       "question": "Fluent API umí víc než atributy (anotace).",
       "correct": true,
@@ -2405,7 +2324,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "ef",
       "question": "Který atribut označí primární klíč?",
       "answers": [
@@ -2435,7 +2353,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "ef",
       "question": "Co v databázi způsobí atribut [Required]?",
       "answers": [
@@ -2465,7 +2382,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "ef",
       "question": "Kterým atributem změníš název tabulky?",
       "answers": [
@@ -2495,7 +2411,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "hard",
       "category": "ef",
       "question": "Které typy EF Core zahrne do modelu?",
       "answers": [
@@ -2525,7 +2440,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "ef",
       "question": "K čemu slouží migrace?",
       "answers": [
@@ -2555,7 +2469,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "ef",
       "question": "Který balíček potřebuješ pro migrace v Package Manager Console?",
       "answers": [
@@ -2585,7 +2498,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "ef",
       "question": "Pro které databáze existuje EF Core provider?",
       "answers": [
@@ -2620,7 +2532,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "easy",
       "category": "db",
       "question": "Které SQL příkazy slouží k manipulaci s daty?",
       "answers": [
@@ -2655,7 +2566,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "easy",
       "category": "db",
       "question": "Které SQL příkazy slouží k definici struktury?",
       "answers": [
@@ -2690,7 +2600,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "db",
       "question": "Které SQL příkazy spravují oprávnění?",
       "answers": [
@@ -2720,7 +2629,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "db",
       "question": "Kterým příkazem zrušíš změny provedené v transakci?",
       "answers": [
@@ -2750,7 +2658,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "db",
       "question": "Co je LINQ?",
       "answers": [
@@ -2780,7 +2687,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "db",
       "question": "Co je DBMS?",
       "answers": [
@@ -2810,7 +2716,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "solid",
       "question": "Který princip říká, že třída má mít jediný důvod ke změně?",
       "answers": [
@@ -2840,7 +2745,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "solid",
       "question": "Co říká princip Open/Closed?",
       "answers": [
@@ -2870,7 +2774,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "solid",
       "question": "Customer počítá slevu přes switch(type) a s každým typem zákazníka se musí upravit. Který princip to porušuje?",
       "answers": [
@@ -2900,7 +2803,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "solid",
       "question": "Čtverec dědí z obdélníku a omezuje jeho chování. Který princip to porušuje?",
       "answers": [
@@ -2930,7 +2832,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "solid",
       "question": "Třída musí implementovat metody rozhraní, které nepotřebuje. Který princip to porušuje?",
       "answers": [
@@ -2960,7 +2861,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "solid",
       "question": "Co říká princip Dependency Inversion?",
       "answers": [
@@ -2990,7 +2890,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "solid",
       "question": "Jaký je vztah mezi DIP, IoC a DI?",
       "answers": [
@@ -3020,7 +2919,6 @@
     },
     {
       "type": "boolean",
-      "difficulty": "medium",
       "category": "solid",
       "question": "Porušení Liskov Substitution se obvykle projeví už při kompilaci.",
       "correct": false,
@@ -3029,7 +2927,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "easy",
       "category": "solid",
       "question": "Jaké jsou výhody dodržování SOLID?",
       "answers": [
@@ -3059,7 +2956,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "solid",
       "question": "Jakou metodou zaregistruješ službu, která má mít jednu instanci na request?",
       "answers": [
@@ -3089,7 +2985,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "validation",
       "question": "Proč je serverová validace nutná vždy?",
       "answers": [
@@ -3119,7 +3014,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "validation",
       "question": "Kde probíhá klientská validace?",
       "answers": [
@@ -3149,7 +3043,6 @@
     },
     {
       "type": "boolean",
-      "difficulty": "medium",
       "category": "validation",
       "question": "Když máš klientskou validaci, serverovou můžeš vynechat.",
       "correct": false,
@@ -3158,7 +3051,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "validation",
       "question": "K čemu slouží AJAX?",
       "answers": [
@@ -3188,7 +3080,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "validation",
       "question": "Které metody má XMLHttpRequest?",
       "answers": [
@@ -3218,7 +3109,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "validation",
       "question": "Které z možností jsou události XMLHttpRequest?",
       "answers": [
@@ -3253,7 +3143,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "validation",
       "question": "Co je Promise?",
       "answers": [
@@ -3283,7 +3172,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "easy",
       "category": "runtime",
       "question": "Která prostředí ASP.NET Core standardně rozlišuje?",
       "answers": [
@@ -3313,7 +3201,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "runtime",
       "question": "Které prostředí slouží k předprodukčnímu testu?",
       "answers": [
@@ -3343,7 +3230,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "runtime",
       "question": "Co použiješ pro zobrazení podrobné chyby při vývoji?",
       "answers": [
@@ -3373,7 +3259,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "runtime",
       "question": "Kterým middlewarem zapneš stránky pro status kódy 400-599?",
       "answers": [
@@ -3403,7 +3288,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "runtime",
       "question": "K čemu dává přístup HttpContext?",
       "answers": [
@@ -3433,7 +3317,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "runtime",
       "question": "Pod jakým názvem je HttpContext dostupný ve View?",
       "answers": [
@@ -3463,7 +3346,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "runtime",
       "question": "Který stupeň logování je nejpodrobnější?",
       "answers": [
@@ -3493,7 +3375,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "runtime",
       "question": "Operace selhala, ale aplikace běží dál. Který stupeň logování zvolíš?",
       "answers": [
@@ -3523,7 +3404,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "runtime",
       "question": "Který stupeň logování popisuje neočekávané chování, které ještě není selhání?",
       "answers": [
@@ -3553,7 +3433,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "runtime",
       "question": "Co znamená stupeň logování None?",
       "answers": [
@@ -3583,7 +3462,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "auth",
       "question": "Co je autentizace?",
       "answers": [
@@ -3613,7 +3491,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "auth",
       "question": "Co je autorizace?",
       "answers": [
@@ -3643,7 +3520,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "auth",
       "question": "Z čeho dědí vlastní třída User s klíčem typu int?",
       "answers": [
@@ -3673,7 +3549,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "auth",
       "question": "Která třída řeší přihlášení a odhlášení?",
       "answers": [
@@ -3703,7 +3578,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "auth",
       "question": "K čemu slouží RemoteAuthenticationHandler?",
       "answers": [
@@ -3733,7 +3607,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "testing",
       "question": "Co testuje unit test?",
       "answers": [
@@ -3763,7 +3636,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "testing",
       "question": "Test ověřuje přidání zboží do košíku a vytvoření objednávky včetně databáze. O jaký test jde?",
       "answers": [
@@ -3793,7 +3665,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "testing",
       "question": "Který test ověřuje celý systém z pohledu zákazníka?",
       "answers": [
@@ -3823,7 +3694,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "testing",
       "question": "Který test probíhá u zákazníka?",
       "answers": [
@@ -3853,7 +3723,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "testing",
       "question": "K čemu slouží Selenium?",
       "answers": [
@@ -3883,7 +3752,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "testing",
       "question": "Který z nástrojů je framework pro psaní testů?",
       "answers": [
@@ -3913,7 +3781,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "easy",
       "category": "testing",
       "question": "Jaké vlastnosti má mít dobrý test?",
       "answers": [
@@ -3943,7 +3810,6 @@
     },
     {
       "type": "boolean",
-      "difficulty": "easy",
       "category": "testing",
       "question": "Testují se jen platné vstupy.",
       "correct": false,
@@ -3952,7 +3818,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "testing",
       "question": "Co je refactoring?",
       "answers": [
@@ -3982,7 +3847,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "medium",
       "category": "testing",
       "question": "Které z možností jsou code smells?",
       "answers": [
@@ -4012,7 +3876,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "testing",
       "question": "Stejná skupina proměnných se opakuje na více místech systému. Co s tím?",
       "answers": [
@@ -4042,7 +3905,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "cloud",
       "question": "Virtuální stroje a sítě v cloudu jsou příklad čeho?",
       "answers": [
@@ -4072,7 +3934,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "cloud",
       "question": "App Service nebo databáze jako služba jsou příklad čeho?",
       "answers": [
@@ -4102,7 +3963,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "cloud",
       "question": "Office 365 je příklad čeho?",
       "answers": [
@@ -4132,7 +3992,6 @@
     },
     {
       "type": "single",
-      "difficulty": "medium",
       "category": "cloud",
       "question": "Co dělá load balancer?",
       "answers": [
@@ -4162,7 +4021,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "easy",
       "category": "cloud",
       "question": "Jaké jsou výhody cloudu?",
       "answers": [
@@ -4192,7 +4050,6 @@
     },
     {
       "type": "multi",
-      "difficulty": "easy",
       "category": "cloud",
       "question": "Jaké jsou nevýhody cloudu?",
       "answers": [
@@ -4222,7 +4079,6 @@
     },
     {
       "type": "single",
-      "difficulty": "hard",
       "category": "cloud",
       "question": "Co zajišťuje AlwaysOn Availability v SQL Serveru?",
       "answers": [
@@ -4252,7 +4108,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "cloud",
       "question": "Co znamená mobile-first?",
       "answers": [
@@ -4282,7 +4137,6 @@
     },
     {
       "type": "single",
-      "difficulty": "easy",
       "category": "cloud",
       "question": "Co je v responzivním designu známka špatného návrhu?",
       "answers": [

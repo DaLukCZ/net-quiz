@@ -45,22 +45,9 @@ App.Utils = (() => {
     fillcode: { label: 'FillCode', cls: 'bg-indigo-50 dark:bg-indigo-900/20 text-indigo-700 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800' },
   };
 
-  const DIFF_META = {
-    easy:   { label: 'Lehká',   cls: 'bg-emerald-50 dark:bg-emerald-900/20 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800' },
-    medium: { label: 'Střední', cls: 'bg-amber-50 dark:bg-amber-900/20 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-800' },
-    hard:   { label: 'Těžká',   cls: 'bg-red-50 dark:bg-red-900/20 text-red-700 dark:text-red-300 border-red-200 dark:border-red-800' },
-  };
-
   function typeBadge(type) {
     const t = TYPE_META[type] || TYPE_META.open;
     return `<span class="inline-block text-xs px-2 py-0.5 rounded-full border font-medium ${t.cls}">${t.label}</span>`;
-  }
-
-  function difficultyBadge(diff) {
-    if (!diff) return '<span class="text-xs text-slate-400">—</span>';
-    const d = DIFF_META[diff];
-    if (!d) return '<span class="text-xs text-slate-400">—</span>';
-    return `<span class="inline-block text-xs px-2 py-0.5 rounded-full border font-medium ${d.cls}">${d.label}</span>`;
   }
 
   function typeLabel(type) {
@@ -180,7 +167,7 @@ App.Utils = (() => {
   return {
     shuffle, formatTime, escapeHtml, truncate, slugify, uniqueId, generateId,
     plural, questionsCount, categoriesCount,
-    typeBadge, difficultyBadge, typeLabel, typeHint,
+    typeBadge, typeLabel, typeHint,
     showToast, downloadJSON, listFolder, debounce,
     el, setText, show, replay, setToggle, getToggle,
   };

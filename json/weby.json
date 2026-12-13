@@ -19,7 +19,6 @@
   "questions": [
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "http",
     "question": "Která HTTP metoda je vhodná pro načtení seznamu uživatelů z API bez změny dat na serveru?",
     "answers": [
@@ -44,7 +43,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "http",
     "question": "Které organizace nebo skupiny se objevují mezi subjekty souvisejícími s rozvojem internetu?",
     "answers": [
@@ -74,7 +72,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "css",
     "question": "Které možnosti představují běžné CSS selektory nebo jejich části?",
     "answers": [
@@ -104,7 +101,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "php_laravel",
     "question": "Které oblasti patří mezi běžné použití PHP?",
     "answers": [
@@ -134,7 +130,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "general",
     "question": "Který atribut je určen pro opakované použití stejného stylového označení na více elementech?",
     "answers": [
@@ -159,7 +154,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "css",
     "question": "Tvrzení: Bootstrap je navržen tak, aby jej bylo možné přizpůsobit pomocí Sass proměnných a mixinů.",
     "answers": [
@@ -179,7 +173,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "javascript",
     "question": "Tvrzení: V moderním JavaScriptu je vhodné preferovat var před const a let.",
     "answers": [
@@ -199,7 +192,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "javascript",
     "question": "Která tvrzení platí pro JavaScript?",
     "answers": [
@@ -229,7 +221,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "css",
     "question": "K čemu slouží mřížkový systém Bootstrapu?",
     "answers": [
@@ -254,7 +245,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "php_laravel",
     "question": "Která tvrzení platí pro seeding v Laravelu?",
     "answers": [
@@ -284,7 +274,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "php_laravel",
     "question": "Která činnost patří mezi typické schopnosti PHP v server-side vývoji?",
     "answers": [
@@ -309,7 +298,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "php_laravel",
     "question": "Tvrzení: Příkaz php artisan migrate slouží ke spuštění migrací.",
     "answers": [
@@ -329,7 +317,6 @@
   },
   {
     "type": "single",
-    "difficulty": "hard",
     "category": "framework",
     "question": "Co znamená inverze kontroly ve frameworku?",
     "answers": [
@@ -354,7 +341,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "http",
     "question": "Která část patří mezi základní části HTTP požadavku?",
     "answers": [
@@ -379,7 +365,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "http",
     "question": "Proč je špatnou praxí mazat uživatele přes GET URL typu /users/1?action=delete?",
     "answers": [
@@ -404,7 +389,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "http",
     "question": "Které položky patří do HTTP odpovědi?",
     "answers": [
@@ -434,7 +418,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "framework",
     "question": "Která kritéria dávají smysl při výběru server-side frameworku?",
     "answers": [
@@ -464,7 +447,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "php_laravel",
     "question": "Tvrzení: PHP běží přímo v prohlížeči a reaguje na kliknutí uživatele stejně jako JavaScript bez nového požadavku.",
     "answers": [
@@ -484,7 +466,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "css",
     "question": "Která tvrzení platí pro OOCSS nebo SMACSS?",
     "answers": [
@@ -514,7 +495,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "api_security",
     "question": "Co znamená API v kontextu webových systémů?",
     "answers": [
@@ -539,7 +519,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "php_laravel",
     "question": "Který přístup snižuje riziko SQL injection v PHP aplikaci?",
     "answers": [
@@ -564,7 +543,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "css",
     "question": "Které tvrzení nejlépe charakterizuje Bootstrap?",
     "answers": [
@@ -589,7 +567,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "http",
     "question": "Tvrzení: Internet má jednoho formálního vlastníka, který přímo spravuje všechny jeho sítě.",
     "answers": [
@@ -609,7 +586,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "framework",
     "question": "Tvrzení: Doporučeným způsobem přizpůsobení frameworku je upravovat přímo jeho jádro.",
     "answers": [
@@ -629,7 +605,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "framework",
     "question": "Která tvrzení správně popisují vztah frameworku a CMS?",
     "answers": [
@@ -659,7 +634,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "general",
     "question": "Tvrzení: Vite je v materiálech uveden jako běžný nástroj moderního frontendového vývoje.",
     "answers": [
@@ -679,7 +653,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "http",
     "question": "Tvrzení: HTTP je bezstavový protokol.",
     "answers": [
@@ -699,7 +672,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "http",
     "question": "Který endpoint lépe odpovídá doporučení používat podstatná jména v REST API?",
     "answers": [
@@ -724,7 +696,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "javascript",
     "question": "Co umožňuje HTML DOM při práci s JavaScriptem?",
     "answers": [
@@ -754,7 +725,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "php_laravel",
     "question": "Které technologie nebo přístupy patří k práci PHP s databází?",
     "answers": [
@@ -779,7 +749,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "http",
     "question": "Který HTTP status kód nejlépe odpovídá situaci, kdy API obdrží požadavek se špatným formátem nebo chybějícím povinným polem?",
     "answers": [
@@ -804,7 +773,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "css",
     "question": "Které faktory ovlivňují výběr konečné CSS deklarace?",
     "answers": [
@@ -834,7 +802,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "http",
     "question": "Která událost je spojena s rokem 1969 v historii internetu?",
     "answers": [
@@ -859,7 +826,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "general",
     "question": "Které části požadavku je nutné považovat za potenciálně nedůvěryhodné?",
     "answers": [
@@ -889,7 +855,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "framework",
     "question": "Která dvojice nejlépe odpovídá vztahu UI framework a metaframework?",
     "answers": [
@@ -914,7 +879,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "javascript",
     "question": "Která rozhodnutí jsou důležitá při výběru JavaScript frameworku?",
     "answers": [
@@ -944,7 +908,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "javascript",
     "question": "Co je základní jednotkou aplikace v hlavních JavaScript frameworcích?",
     "answers": [
@@ -969,7 +932,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "http",
     "question": "Tvrzení: REST je softwarový architektonický vzor pro tvorbu škálovatelných webových služeb.",
     "answers": [
@@ -989,7 +951,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "css",
     "question": "Co je hlavním účelem CSS?",
     "answers": [
@@ -1014,7 +975,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "javascript",
     "question": "Která konstrukce správně načítá data asynchronně pomocí fetch uvnitř async funkce?",
     "answers": [
@@ -1039,7 +999,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "http",
     "question": "Které události patří mezi milníky historie internetu?",
     "answers": [
@@ -1069,7 +1028,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "php_laravel",
     "question": "Tvrzení: PHP skripty se typicky vykonávají na serveru a klientovi se posílá výsledek.",
     "answers": [
@@ -1089,7 +1047,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "general",
     "question": "Která tvrzení platí pro metodu GET?",
     "answers": [
@@ -1119,7 +1076,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "framework",
     "question": "Které bezpečnostní prvky může framework typicky poskytovat?",
     "answers": [
@@ -1149,7 +1105,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "framework",
     "question": "Kdy je vhodnější zvolit framework než CMS?",
     "answers": [
@@ -1174,7 +1129,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "javascript",
     "question": "Které HTML elementy jsou nepárové?",
     "answers": [
@@ -1204,7 +1158,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "css",
     "question": "Tvrzení: Externí stylopis se běžně ukládá do souboru s příponou .css.",
     "answers": [
@@ -1224,7 +1177,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "framework",
     "question": "Které oblasti typicky framework zjednodušuje?",
     "answers": [
@@ -1254,7 +1206,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "html",
     "question": "Proč HTML není programovací jazyk?",
     "answers": [
@@ -1279,7 +1230,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "html",
     "question": "K čemu přispívá sémantické HTML?",
     "answers": [
@@ -1309,7 +1259,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "css",
     "question": "Tvrzení: Bootstrap poskytuje mimo jiné responzivní grid a hotové komponenty uživatelského rozhraní.",
     "answers": [
@@ -1329,7 +1278,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "css",
     "question": "Která funkce je typickým příkladem JavaScript pluginu v Bootstrapu?",
     "answers": [
@@ -1354,7 +1302,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "http",
     "question": "Která možnost nejlépe vystihuje pojem internet?",
     "answers": [
@@ -1379,7 +1326,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "api_security",
     "question": "Která tvrzení platí pro bezpečnou práci s tokeny a secrets?",
     "answers": [
@@ -1409,7 +1355,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "javascript",
     "question": "Které hodnoty patří mezi primitivní typy JavaScriptu?",
     "answers": [
@@ -1439,7 +1384,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "css",
     "question": "Tvrzení: Pokud mají dvě CSS deklarace totožnou váhu, může rozhodnout jejich pořadí.",
     "answers": [
@@ -1459,7 +1403,6 @@
   },
   {
     "type": "single",
-    "difficulty": "hard",
     "category": "css",
     "question": "Tvrzení: OOCSS usiluje o oddělení základní struktury od konkrétního vzhledu.",
     "answers": [
@@ -1479,7 +1422,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "framework",
     "question": "Kterou opakující se úlohu typicky řeší server-side framework?",
     "answers": [
@@ -1504,7 +1446,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "css",
     "question": "Která tvrzení platí pro Bootstrap?",
     "answers": [
@@ -1534,7 +1475,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "http",
     "question": "Tvrzení: TRACE je běžná metoda pro tvorbu nových záznamů v REST API.",
     "answers": [
@@ -1554,7 +1494,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "css",
     "question": "Co rozhoduje mezi dvěma CSS pravidly se stejnou důležitostí a stejným původem, pokud mají odlišnou specificitu?",
     "answers": [
@@ -1579,7 +1518,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "css",
     "question": "Tvrzení: Selektory p.bigLetters a.bigLetters p vybírají stejnou situaci bez rozdílu významu.",
     "answers": [
@@ -1599,7 +1537,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "php_laravel",
     "question": "K čemu slouží metoda down() v Laravel migraci?",
     "answers": [
@@ -1624,7 +1561,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "php_laravel",
     "question": "Co se typicky posílá klientovi po zpracování PHP skriptu?",
     "answers": [
@@ -1649,7 +1585,6 @@
   },
   {
     "type": "single",
-    "difficulty": "hard",
     "category": "php_laravel",
     "question": "Tvrzení: Laravel používá MVC principy a pro práci s databází nabízí Eloquent ORM.",
     "answers": [
@@ -1669,7 +1604,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "css",
     "question": "Které části patří do syntaxe CSS pravidla?",
     "answers": [
@@ -1699,7 +1633,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "framework",
     "question": "Která oblast zůstává odpovědností týmu i při použití frameworku?",
     "answers": [
@@ -1724,7 +1657,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "javascript",
     "question": "Jaký je vztah mezi HTML a DOM?",
     "answers": [
@@ -1749,7 +1681,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "api_security",
     "question": "Tvrzení: U chyb API je vhodné doplnit strukturovaný error payload s informacemi o chybě.",
     "answers": [
@@ -1769,7 +1700,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "javascript",
     "question": "Tvrzení: JavaScript rozlišuje velikost písmen v identifikátorech.",
     "answers": [
@@ -1789,7 +1719,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "php_laravel",
     "question": "Které nástroje nebo oblasti patří k modernímu toolingu Laravelu?",
     "answers": [
@@ -1819,7 +1748,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "php_laravel",
     "question": "K čemu slouží Composer v ekosystému Laravelu?",
     "answers": [
@@ -1844,7 +1772,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "http",
     "question": "Které položky mohou být součástí HTTP požadavku?",
     "answers": [
@@ -1874,7 +1801,6 @@
   },
   {
     "type": "multi",
-    "difficulty": "medium",
     "category": "php_laravel",
     "question": "Které dvojice správně přiřazují část Laravel aplikace a její umístění nebo účel?",
     "answers": [
@@ -1904,7 +1830,6 @@
   },
   {
     "type": "single",
-    "difficulty": "easy",
     "category": "html",
     "question": "Které tvrzení nejlépe popisuje roli HTML?",
     "answers": [
@@ -1929,7 +1854,6 @@
   },
   {
     "type": "single",
-    "difficulty": "hard",
     "category": "javascript",
     "question": "Co nejlépe popisuje proces hydration?",
     "answers": [

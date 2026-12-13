@@ -28,7 +28,7 @@ App.Views.QuizSetup = (() => {
       if (_mode() === 'exam') _applyExamPreset();
       _refresh();
     }));
-    document.querySelectorAll('.diff-filter, .srs-filter').forEach(cb => cb.addEventListener('change', _refresh));
+    document.querySelectorAll('.srs-filter').forEach(cb => cb.addEventListener('change', _refresh));
 
     const count = U.el('setup-count');
     count.addEventListener('input', () => { _wantedCount = Number(count.value); _refresh(); });
@@ -79,13 +79,12 @@ App.Views.QuizSetup = (() => {
     U.show('setup-exam-section', mode === 'exam');
     U.show('setup-randomize-section', mode !== 'browse');
 
-    document.querySelectorAll('.diff-filter, .srs-filter').forEach(cb => {
+    document.querySelectorAll('.srs-filter').forEach(cb => {
       cb.nextElementSibling.style.opacity = cb.checked ? '1' : '0.45';
     });
 
     _pool = App.Questions.filter(App.LeakedFilter.apply(App.Subjects.data().questions), {
       categories: _checked('cat-filter'),
-      difficulties: _checked('diff-filter'),
       performance: _checked('srs-filter'),
     }, App.SRS.getState);
 

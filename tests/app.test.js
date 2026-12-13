@@ -145,13 +145,12 @@ test('pauza zastaví čas i odpovídání', () => {
   assert.equal(QE.remainingMs(t0 + 999_000), 0);
 });
 
-test('filtr podle kategorie, obtížnosti a výkonu', () => {
+test('filtr podle kategorie a výkonu', () => {
   SRS.loadStates([{ ...SRS.getState('2'), timesSeen: 4, timesCorrect: 1, timesWrong: 3 }]);
-  const qs = [single('1', { difficulty: 'easy' }), single('2', { difficulty: 'hard' }), single('3', { category: 'b' })];
+  const qs = [single('1'), single('2'), single('3', { category: 'b' })];
   const ids = filters => plain(Questions.filter(qs, filters, SRS.getState).map(q => q.id));
   assert.deepEqual(ids({}), ['1', '2', '3']);
   assert.deepEqual(ids({ categories: ['a'] }), ['1', '2']);
-  assert.deepEqual(ids({ difficulties: ['hard'] }), ['2', '3']); // bez obtížnosti se neschová
   assert.deepEqual(ids({ performance: ['weak'] }), ['2']);
   assert.deepEqual(ids({ performance: ['unseen'] }), ['1', '3']);
 });

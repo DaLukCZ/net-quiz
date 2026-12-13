@@ -29,10 +29,7 @@ App.Components = (() => {
           <div class="que-formulation">
             <div class="que-meta">
               <span class="que-category">${U.escapeHtml(App.Subjects.categoryLabel(q.category))}</span>
-              <span class="que-badges">
-                ${q.leaked ? '<span class="que-leaked" title="Opravdu byla v testu">Leak</span>' : ''}
-                ${q.difficulty ? U.difficultyBadge(q.difficulty) : ''}
-              </span>
+              ${q.leaked ? '<span class="que-leaked" title="Opravdu byla v testu">Leak</span>' : ''}
             </div>
             <h2 class="que-text">${U.escapeHtml(q.question)}</h2>
             ${q.image ? `<img class="que-image quiz-img" src="${U.escapeHtml(q.image)}" alt="Obrázek k otázce">` : ''}

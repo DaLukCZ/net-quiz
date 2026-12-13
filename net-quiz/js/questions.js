@@ -115,10 +115,9 @@ App.Questions = (() => {
   }
 
   // Filtr pro nastavení kvízu. Prázdný seznam znamená "bez omezení".
-  function filter(questions, { categories = [], difficulties = [], performance = [] }, getState) {
+  function filter(questions, { categories = [], performance = [] }, getState) {
     return questions.filter(q => {
       if (categories.length && !categories.includes(q.category)) return false;
-      if (difficulties.length && q.difficulty && !difficulties.includes(q.difficulty)) return false;
       if (!performance.length) return true;
       const s = getState(q.id);
       const unseen = s.timesSeen === 0;
