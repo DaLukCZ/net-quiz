@@ -7,6 +7,7 @@ Appka na přípravu na zkoušky na UTB. Otázky si můžeš procházet, učit se
 | **AP4PS** - Počítačové sítě | 800 | 197 leaknutých |
 | **AP4TW** - Technologie www | 76 | všechny |
 | **AP5PW** - Pokročilé webové technologie | 225 | 40 zapamatovaných po testu |
+| **AP5AC** - Analogová a číslicová technika | 102 + generované příklady | 51 z leaků |
 
 Našel jsi chybu nebo máš nové otázky? Napiš mi nebo založ [issue](https://github.com/DaLukCZ/net-quiz/issues). Když budeš chtít přispívat víc, přidám tě jako collaboratora.
 
@@ -79,6 +80,41 @@ Pozor na chytáky:
 - Many-to-many: podle starých slidů ho EF nepodporuje, ve skutečnosti ho EF Core 5+ podporuje
 - Liskov: v taháku je příklad s 2D a 3D deskou obráceně. Podle přednášky smí 3D deska dědit z 2D, opačně se princip porušuje
 
+## AP5AC - Analogová a číslicová technika
+
+**Zkouška:** papírová, 4 příklady po 3 bodech + 4 teoretické otázky po 2 bodech, celkem 20 bodů. Na E je potřeba aspoň 7 bodů a z toho aspoň 6 z příkladů. Hodnocení: A 20–18, B 17–16, C 15–14, D 13–11, E 10–7, F 6–0.
+
+- Povolené jsou vlastní 2× A4 a tlačítková kalkulačka (ne mobil)
+- Body jsou jen za postup, výsledek bez rovnic = 0. Proudy a napětí musí mít šipky
+- Na předtermínu se test nemusí odevzdat a pak se nepočítá jako pokus
+
+U tohoto předmětu se nespouští klasický test, adaptivní učení ani procházení otázek. Místo nich jsou v menu (a v pravém panelu Procvičování) čtyři nástroje:
+
+- **Příklady** - náhodné příklady jako ze zkoušek (diody, tranzistory, A/D převodník, číslicovka, hradla a K-mapy, teorie v praxi). Kontrola hned, po chybě nápověda a druhý pokus, „Neumím, nauč mě“ ukáže výklad, „Ukázat směry správně“ dokreslí šipky. Pod příkladem je fotka papíru ze zkoušky
+- **Editor hradel** - úlohy ze zkoušek krok za krokem (tabulka, K-mapa, funkce) a stavba obvodu z hradel s živou simulací a kontrolou
+- **Na naučení** - 40 teoretických otázek jako kartičky, nahoře přesná znění z leaků, Umím / Ještě ne
+- **Zkouška nanečisto** - 4 příklady a 4 otázky z leaků, na konci známka a jestli to stačí na E
+
+<img src="./screenshots/ap5ac-priklad.jpg" width="49%"> <img src="./screenshots/ap5ac-kmapa.jpg" width="49%">
+
+*Vlevo příklad se Zenerovou diodou i s dokreslenými šipkami, vpravo K-mapa jako na tabuli.*
+
+<img src="./screenshots/ap5ac-hradla.jpg" width="100%">
+
+*Editor hradel: poloviční sčítačka jen z NAND. Oranžové dráty vedou log. 1, vstupy se přepínají kliknutím.*
+
+Jak se připravit:
+
+1. **Příklady** - každé téma, dokud nejde napoprvé. Počítej na papír i s šipkami
+2. **Na naučení** - filtr „Z leaků“, odpověď si řekni nebo nakresli a pak se ohodnoť
+3. **Zkouška nanečisto** - pár pokusů se stopkami
+
+Pozor na:
+
+- Jednotky vždy mA a kΩ, čísla s desetinnou čárkou
+- Šipky se nakreslí jednou a neotáčí se. Záporná hodnota se píše s mínusem (U<sub>D</sub> = −0,7 V)
+- K-mapa jako na tabuli: nahoře X3X2, vlevo X1X0, pořadí 00 01 11 10, kombinace 10–15 jsou N
+
 ---
 
 # Přidat vlastní předmět
@@ -112,7 +148,7 @@ Pozor na chytáky:
 }
 ```
 
-Povinné je jen `questions`. `order` je pořadí v seznamu, `exam` podoba zkoušky a `materials` PDF ze složky `pdf/`. `id` otázek musí být jedinečné napříč všemi předměty. Otázka s `"leaked": true` opravdu byla v testu - když je označená jen část otázek, objeví se přepínač **Jen leaknuté**.
+Povinné je jen `questions`. `order` je pořadí v seznamu, `exam` podoba zkoušky a `materials` PDF ze složky `pdf/`. `features` zapne pohledy navíc, zatím je má jen AP5AC (`drill`, `gateEditor`, `learn`, `paperExam`). `hideViews` naopak běžné pohledy schová, AP5AC tak nemá `quiz-setup`, `quiz`, `adaptive` ani `browse`. `id` otázek musí být jedinečné napříč všemi předměty. Otázka s `"leaked": true` opravdu byla v testu - když je označená jen část otázek, objeví se přepínač **Jen leaknuté**.
 
 | `type` | Odpověď |
 | --- | --- |
@@ -121,7 +157,7 @@ Povinné je jen `questions`. `order` je pořadí v seznamu, `exam` podoba zkouš
 | `boolean` | `"correct": true` |
 | `number` | `"correct": 32`, nepovinně `"tolerance": 1` |
 | `text` | `"correct": ["dns", "domain name system"]` |
-| `open` | `"answer": ["bod 1", "bod 2"]`, hodnotíš se sám |
+| `open` | `"answer": ["bod 1", "bod 2"]`, hodnotíš se sám, nepovinně `"answerImages"` |
 | `fillcode` | `"code": "var x = ___1___;"`, `"blanks": ["5"]`, `"wordbank": ["5", "6"]` |
 
 ## Kontrola po úpravách

@@ -10,7 +10,10 @@ App.Views.Dashboard = (() => {
     R.register('dashboard', { enter: render });
     U.el('categoryGrid').addEventListener('click', e => {
       const chip = e.target.closest('[data-cat]');
-      if (chip) App.Views.Browse.open({ categoryId: chip.dataset.cat });
+      if (!chip) return;
+      // Předmět bez procházení otázek (AP5AC) má teorii v „Na naučení“.
+      if (App.Features.isHidden('browse')) R.navigate(App.Features.has('learn') ? 'ac-learn' : 'dashboard');
+      else App.Views.Browse.open({ categoryId: chip.dataset.cat });
     });
   }
 

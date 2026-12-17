@@ -8,6 +8,8 @@ App.DB = (() => {
     results: 'nq_quiz_results',
     customSubjects: 'nq_custom_subjects',
     edits: 'nq_subject_edits',
+    acKnown: 'ap5ac:known',          // AP5AC Na naučení: { číslo otázky: 1 }
+    acDrillStats: 'ap5ac:drillStats', // AP5AC Příklady: { n, full, pts, max }
   };
   const MAX_RESULTS = 300;
 

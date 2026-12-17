@@ -25,7 +25,9 @@ for (const file of files) {
       assert.ok(categories.has(q.category), `${q.id}: neznámá kategorie "${q.category}"`);
       const texts = (q.answers || []).map(a => a.text);
       assert.equal(new Set(texts).size, texts.length, `${q.id}: stejná odpověď dvakrát`);
-      if (q.image) assert.ok(fs.existsSync(path.join(ROOT, 'net-quiz', q.image)), `${q.id}: chybí obrázek ${q.image}`);
+      for (const img of [q.image, ...(q.answerImages || [])].filter(Boolean)) {
+        assert.ok(fs.existsSync(path.join(ROOT, 'net-quiz', img)), `${q.id}: chybí obrázek ${img}`);
+      }
     }
 
     for (const pdf of data.meta.materials || []) {

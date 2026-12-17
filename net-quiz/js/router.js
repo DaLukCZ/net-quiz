@@ -15,19 +15,32 @@ App.Router = (() => {
     'json-editor': 'JSON editor',
     settings: 'Nastavení',
     subjects: 'Moje předměty',
+    'ac-drill': 'Příklady',
+    'ac-gates': 'Editor hradel',
+    'ac-learn': 'Na naučení',
+    'ac-exam': 'Zkouška nanečisto',
   };
 
   const NAV_ACTIVE = ['bg-orange-50', 'dark:bg-orange-900/20', 'text-orange-700', 'dark:text-orange-300'];
   const NAV_IDLE = ['text-slate-700', 'dark:text-slate-300'];
 
   const _handlers = {};
+  const _listeners = [];
+  let _guard = null;
   let _current = null;
 
   // handler: { enter(params), key(event) → true, když klávesu zpracoval }
   function register(view, handler) { _handlers[view] = handler; }
 
+  // fn(view) se zavolá po každém přepnutí pohledu, ještě před jeho enter().
+  function onChange(fn) { _listeners.push(fn); }
+
+  // fn(view) → false, když pohled u aktuálního předmětu není; pak se jde na přehled.
+  function setGuard(fn) { _guard = fn; }
+
   function navigate(view, params) {
     if (!VIEWS[view]) { console.warn('Neznámý pohled:', view); return; }
+    if (_guard && !_guard(view)) view = 'dashboard';
     _current = view;
 
     document.querySelectorAll('.view-section').forEach(s => s.classList.toggle('hidden', s.id !== `view-${view}`));
@@ -41,6 +54,7 @@ App.Router = (() => {
     });
     window.scrollTo(0, 0);
 
+    _listeners.forEach(fn => fn(view));
     _handlers[view]?.enter?.(params);
   }
 
@@ -68,5 +82,5 @@ App.Router = (() => {
     document.addEventListener('keydown', _onKeydown);
   }
 
-  return { init, register, navigate, getCurrent: () => _current };
+  return { init, register, onChange, setGuard, navigate, getCurrent: () => _current };
 })();

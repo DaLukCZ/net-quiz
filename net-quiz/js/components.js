@@ -126,6 +126,7 @@ App.Components = (() => {
         <div class="que-solution">
           <strong>Modelová odpověď</strong>
           <ul>${q.answer.map(a => `<li>${U.escapeHtml(a)}</li>`).join('')}</ul>
+          ${(q.answerImages || []).map(src => `<img class="que-image quiz-img" src="${U.escapeHtml(src)}" alt="Obrázek k odpovědi">`).join('')}
         </div>` : ''}`;
   }
 

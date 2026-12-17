@@ -54,9 +54,16 @@ App.Views.Browse = (() => {
     });
     U.el('browseCatList').addEventListener('click', e => {
       const btn = e.target.closest('[data-first]');
-      if (btn) _goTo(Number(btn.dataset.first));
+      if (!btn) return;
+      // Panel s tématy je vidět i u nástrojů předmětu, odtud se nejdřív vrátí k otázkám.
+      if (R.getCurrent() !== 'browse') R.navigate('browse');
+      _goTo(Number(btn.dataset.first));
     });
-    U.el('browseCatSelect').addEventListener('change', e => _goTo(Number(e.target.value)));
+    U.el('browseCatSelect').addEventListener('change', e => {
+      const { value } = e.target;
+      if (value.startsWith('view:')) R.navigate(value.slice(5));
+      else _goTo(Number(value));
+    });
   }
 
   function _reset() {
@@ -121,6 +128,13 @@ App.Views.Browse = (() => {
     _renderCategories(q.category);
   }
 
+  // Panel s tématy pro nástroje předmětu (bez zvýrazněného tématu).
+  function renderAside() {
+    if (!App.Subjects.data()?.questions.length) return;
+    if (!_questions.length) { _load(); _index = 0; }
+    _renderCategories(null);
+  }
+
   function _renderCategories(currentCategory) {
     const groups = new Map();
     _questions.forEach((q, i) => {
@@ -142,7 +156,8 @@ App.Views.Browse = (() => {
       </button>`).join('');
 
     U.el('browseCatSelect').innerHTML = [...groups].map(([id, g]) =>
-      `<option value="${g.first}" ${id === currentCategory ? 'selected' : ''}>${U.escapeHtml(App.Subjects.categoryLabel(id))} (${g.done}/${g.total})</option>`).join('');
+      `<option value="${g.first}" ${id === currentCategory ? 'selected' : ''}>${U.escapeHtml(App.Subjects.categoryLabel(id))} (${g.done}/${g.total})</option>`).join('')
+      + App.Features.toolOptions();
   }
 
   function _goTo(i) {
@@ -172,5 +187,5 @@ App.Views.Browse = (() => {
     }
   }
 
-  return { init, open };
+  return { init, open, renderAside };
 })();

@@ -144,6 +144,38 @@
           Adaptivní učení
         </button>
 
+        <button data-view="ac-drill" data-feature="drill"
+          class="hidden nav-item w-full flex items-center gap-3 px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-gray-800 transition-colors group">
+          <svg class="w-4 h-4 text-slate-400 group-hover:text-orange-500 transition-colors shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3v-6m-3 6v-1M6 21h12a2 2 0 002-2V5a2 2 0 00-2-2H6a2 2 0 00-2 2v14a2 2 0 002 2z" />
+          </svg>
+          Příklady
+        </button>
+
+        <button data-view="ac-gates" data-feature="gateEditor"
+          class="hidden nav-item w-full flex items-center gap-3 px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-gray-800 transition-colors group">
+          <svg class="w-4 h-4 text-slate-400 group-hover:text-orange-500 transition-colors shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h4v4H4V6zm12 8h4v4h-4v-4zM8 8h4v8h4" />
+          </svg>
+          Editor hradel
+        </button>
+
+        <button data-view="ac-learn" data-feature="learn"
+          class="hidden nav-item w-full flex items-center gap-3 px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-gray-800 transition-colors group">
+          <svg class="w-4 h-4 text-slate-400 group-hover:text-orange-500 transition-colors shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253" />
+          </svg>
+          Na naučení
+        </button>
+
+        <button data-view="ac-exam" data-feature="paperExam"
+          class="hidden nav-item w-full flex items-center gap-3 px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-gray-800 transition-colors group">
+          <svg class="w-4 h-4 text-slate-400 group-hover:text-orange-500 transition-colors shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          Zkouška nanečisto
+        </button>
+
         <!-- ── Přehled ── -->
         <div class="pt-4 pb-1 px-3 text-xs font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">
           Přehled</div>
@@ -294,6 +326,7 @@
               class="border border-slate-300 dark:border-gray-700 hover:bg-slate-100 dark:hover:bg-gray-800 font-semibold px-4 py-2 rounded-lg transition-colors text-sm">Procházet
               otázky</button>
           </div>
+          <div id="dashTools" class="hidden grid sm:grid-cols-2 xl:grid-cols-4 gap-3 mt-5"></div>
         </header>
 
         <div class="grid lg:grid-cols-[minmax(0,1fr)_20rem] gap-6 items-start">
@@ -511,6 +544,61 @@
             na předmět</button>
         </div>
         <div id="resultReview"></div>
+      </div>
+
+
+      <!-- ─── AP5AC: PŘÍKLADY ──────────────────────────────────── -->
+      <div id="view-ac-drill" class="view-section hidden ac">
+        <div class="p-4 sm:p-6 max-w-6xl mx-auto grid lg:grid-cols-[minmax(0,1fr)_16rem] gap-6 items-start">
+          <div class="min-w-0">
+            <div class="sticky top-14 z-20 bg-slate-50 dark:bg-gray-950 pt-1 pb-3 mb-3 border-b border-slate-200 dark:border-gray-800">
+              <div id="acDrillTopics" class="flex flex-wrap gap-2 mb-2"></div>
+              <div class="flex flex-wrap items-center gap-3 text-sm">
+                <span id="acDrillStat"></span>
+                <button id="acDrillReset" type="button" class="text-xs text-slate-500 hover:text-orange-600 underline">vynulovat</button>
+                <button id="acDrillNext" type="button" title="Klávesa N"
+                  class="ml-auto bg-orange-500 hover:bg-orange-600 text-white font-semibold px-4 py-2 rounded-lg text-sm transition-colors">Další příklad →</button>
+              </div>
+              <p class="ac-note">Počítej na papír (rovnice + šipky). Do políček výsledky v V, mA, kΩ, binárně bez mezer. Enter = kontrola. Chyba → nápověda a 2. pokus. „Neumím, nauč mě“ → výklad.</p>
+            </div>
+            <div id="acDrillCard" class="ac-panel"></div>
+          </div>
+          <div data-course-slot class="hidden lg:block self-stretch"></div>
+        </div>
+      </div>
+
+      <!-- ─── AP5AC: EDITOR HRADEL ─────────────────────────────── -->
+      <div id="view-ac-gates" class="view-section hidden ac">
+        <div class="p-4 sm:p-6 max-w-6xl mx-auto grid lg:grid-cols-[minmax(0,1fr)_16rem] gap-6 items-start">
+          <div class="min-w-0">
+            <h1 class="text-2xl font-bold mb-1">Editor hradel</h1>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Úlohy ze zkoušek ve znění učitele: tabulka, K-mapa, funkce a nakonec obvod.</p>
+            <div id="acGatesRoot" class="ac-panel"></div>
+          </div>
+          <div data-course-slot class="hidden lg:block self-stretch"></div>
+        </div>
+      </div>
+
+      <!-- ─── AP5AC: NA NAUČENÍ ────────────────────────────────── -->
+      <div id="view-ac-learn" class="view-section hidden ac">
+        <div class="p-4 sm:p-6 max-w-6xl mx-auto grid lg:grid-cols-[minmax(0,1fr)_16rem] gap-6 items-start">
+          <div class="min-w-0">
+            <h1 class="text-2xl font-bold mb-4">Na naučení</h1>
+            <div id="acLearnRoot"></div>
+          </div>
+          <div data-course-slot class="hidden lg:block self-stretch"></div>
+        </div>
+      </div>
+
+      <!-- ─── AP5AC: ZKOUŠKA NANEČISTO ─────────────────────────── -->
+      <div id="view-ac-exam" class="view-section hidden ac">
+        <div class="p-4 sm:p-6 max-w-6xl mx-auto grid lg:grid-cols-[minmax(0,1fr)_16rem] gap-6 items-start">
+          <div class="min-w-0">
+            <h1 class="text-2xl font-bold mb-4">Zkouška nanečisto</h1>
+            <div id="acExamRoot"></div>
+          </div>
+          <div data-course-slot class="hidden lg:block self-stretch"></div>
+        </div>
       </div>
 
       <!-- ─── ADAPTIVE LEARNING VIEW ───────────────────────────── -->
@@ -953,11 +1041,19 @@
             </div>
           </div>
 
-          <aside
-            class="hidden lg:block bg-white dark:bg-gray-900 border border-slate-200 dark:border-gray-800 rounded-lg p-3 lg:sticky lg:top-28 max-h-[calc(100vh-8rem)] overflow-y-auto">
-            <h2 class="font-semibold mb-2 px-2">Témata</h2>
-            <div id="browseCatList"></div>
-          </aside>
+          <div data-course-slot class="hidden lg:block self-stretch">
+            <aside id="courseAside"
+              class="bg-white dark:bg-gray-900 border border-slate-200 dark:border-gray-800 rounded-lg p-3 lg:sticky lg:top-28 max-h-[calc(100vh-8rem)] overflow-y-auto">
+              <div id="courseToolsBox" class="hidden mb-3 pb-3 border-b border-slate-200 dark:border-gray-800">
+                <h2 class="font-semibold mb-2 px-2">Procvičování</h2>
+                <div id="courseTools"></div>
+              </div>
+              <div id="courseTopicsBox">
+                <h2 class="font-semibold mb-2 px-2">Témata</h2>
+                <div id="browseCatList"></div>
+              </div>
+            </aside>
+          </div>
         </div>
       </div>
 
@@ -1086,6 +1182,16 @@
   <script src="./js/views/materials.js"></script>
   <script src="./js/views/settings.js"></script>
   <script src="./js/editor.js"></script>
+  <script src="./js/features.js"></script>
+  <script src="./js/ap5ac/logic.js"></script>
+  <script src="./js/ap5ac/svg.js"></script>
+  <script src="./js/ap5ac/generators.js"></script>
+  <script src="./js/ap5ac/gates.js"></script>
+  <script src="./js/ap5ac/exercise.js"></script>
+  <script src="./js/ap5ac/drill-view.js"></script>
+  <script src="./js/ap5ac/gate-editor.js"></script>
+  <script src="./js/ap5ac/learn-view.js"></script>
+  <script src="./js/ap5ac/exam-view.js"></script>
   <script src="./app.js"></script>
 
   <!-- Image zoom overlay -->

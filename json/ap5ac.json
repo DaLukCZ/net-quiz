@@ -1,0 +1,2015 @@
+{
+  "meta": {
+    "title": "AP5AC - Analogová a číslicová technika",
+    "questionCount": 102,
+    "order": 4,
+    "features": [
+      "drill",
+      "gateEditor",
+      "learn",
+      "paperExam"
+    ],
+    "hideViews": ["quiz-setup", "quiz", "adaptive", "browse"],
+    "leaks": [
+      {
+        "date": "předtermín 21. 12. 2023",
+        "text": "Schéma dvoucestného usměrňovače a popis.",
+        "n": 5
+      },
+      {
+        "date": "předtermín 21. 12. 2023",
+        "text": "Vlastní a nevlastní polovodiče.",
+        "n": 2
+      },
+      {
+        "date": "předtermín 21. 12. 2023",
+        "text": "Druhy kódů (binární, Grayův…).",
+        "n": 20
+      },
+      {
+        "date": "předtermín 21. 12. 2023",
+        "text": "Jaké znáte převodníky (A/Č, Č/A)? Který je nejrychlejší?",
+        "n": 39
+      },
+      {
+        "date": "předtermín 21. 12. 2023",
+        "text": "Rozdíl mezi úplnou a poloviční sčítačkou.",
+        "n": 31
+      },
+      {
+        "date": "předtermín 21. 12. 2023",
+        "text": "Typy zesilovačů, jejich vlastnosti a využití.",
+        "n": 16
+      },
+      {
+        "date": "20. 1. 2026",
+        "text": "Výhody integrovaných stabilizátorů napětí oproti jednoduchým se Zenerovou diodou?",
+        "n": 6
+      },
+      {
+        "date": "20. 1. 2026",
+        "text": "Co jsou optoelektronické přijímače a dej příklady.",
+        "n": 14
+      },
+      {
+        "date": "20. 1. 2026",
+        "text": "Nakresli blokové schéma 5-bit sčítačky a označ vstupy i výstupy.",
+        "n": 31
+      },
+      {
+        "date": "20. 1. 2026",
+        "text": "Popiš TTL hradlo s otevřeným kolektorem.",
+        "n": 25
+      },
+      {
+        "date": "5. 2. 2026",
+        "text": "Dvoucestný usměrňovač (nakresli Graetzův můstek a průběhy).",
+        "n": 5
+      },
+      {
+        "date": "5. 2. 2026",
+        "text": "Unipolární tranzistory.",
+        "n": 9
+      },
+      {
+        "date": "5. 2. 2026",
+        "text": "CMOS.",
+        "n": 26
+      },
+      {
+        "date": "5. 2. 2026",
+        "text": "Logický zisk.",
+        "n": 25
+      },
+      {
+        "date": "21. 1. 2024",
+        "text": "Výhody integrovaných stabilizátorů napětí.",
+        "n": 6
+      },
+      {
+        "date": "4. 1. 2024",
+        "text": "Dvoucestný usměrňovač.",
+        "n": 5
+      },
+      {
+        "date": "4. 1. 2024",
+        "text": "Co je diak, schematická značka a k čemu se používá.",
+        "n": 13
+      },
+      {
+        "date": "4. 1. 2024",
+        "text": "Rozdíl mezi logickým a analogovým komparátorem.",
+        "n": 30
+      },
+      {
+        "date": "4. 1. 2024",
+        "text": "K čemu slouží multiplexer.",
+        "n": 29
+      },
+      {
+        "date": "9. 1. 2024",
+        "text": "Parametry polovodičových diod.",
+        "n": 4
+      },
+      {
+        "date": "9. 1. 2024",
+        "text": "Tyristor a jeho druhy.",
+        "n": 12
+      },
+      {
+        "date": "9. 1. 2024",
+        "text": "Jaké znáte číselné soustavy.",
+        "n": 19
+      },
+      {
+        "date": "9. 1. 2024",
+        "text": "Co je multiplexer a k čemu se používá.",
+        "n": 29
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "leaky",
+      "label": "Padlo ve zkoušce"
+    },
+    {
+      "id": "polovodice",
+      "label": "Polovodiče a diody"
+    },
+    {
+      "id": "tranzistory",
+      "label": "Tranzistory"
+    },
+    {
+      "id": "opto",
+      "label": "Tyristory a optoelektronika"
+    },
+    {
+      "id": "oz",
+      "label": "Operační zesilovač"
+    },
+    {
+      "id": "logika",
+      "label": "Soustavy, kódy, logika"
+    },
+    {
+      "id": "ttlcmos",
+      "label": "Logické obvody TTL a CMOS"
+    },
+    {
+      "id": "kombinacni",
+      "label": "Kombinační obvody"
+    },
+    {
+      "id": "sekvencni",
+      "label": "Sekvenční obvody"
+    },
+    {
+      "id": "prevodniky",
+      "label": "Převodníky"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ac_00001",
+      "type": "open",
+      "category": "polovodice",
+      "question": "Energetická pásová struktura pevných látek; izolanty, polovodiče, kovy; typy vodivostí, drift a difúze.",
+      "answer": [
+        "Elektrony mají energie v pásech: valenční, zakázaný, vodivostní. Izolant: široký zakázaný pás. Polovodič: úzký (Si 1,1 eV). Kov: pásy se překrývají. Vodivost elektronová (N) a děrová (P). Drift = pohyb nosičů polem, difúze = z vyšší koncentrace do nižší. (1/1)",
+        "Elektrony mají energie v pásech: valenční, zakázaný, vodivostní. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: pásech, Izolant, Polovodič, Kov, elektronová (N), děrová (P). (0,25/1)"
+      ],
+      "learn": {
+        "n": 1,
+        "q": "Energetická pásová struktura pevných látek; izolanty, polovodiče, kovy; typy vodivostí, drift a difúze.",
+        "a": "Elektrony mají energie v <b>pásech</b>: valenční, zakázaný, vodivostní. <b>Izolant</b>: široký zakázaný pás. <b>Polovodič</b>: úzký (Si 1,1 eV). <b>Kov</b>: pásy se překrývají. Vodivost <b>elektronová (N)</b> a <b>děrová (P)</b>. <b>Drift</b> = pohyb nosičů polem, <b>difúze</b> = z vyšší koncentrace do nižší.",
+        "extra": "",
+        "draw": "",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": ""
+      }
+    },
+    {
+      "id": "ac_00002",
+      "type": "open",
+      "category": "polovodice",
+      "question": "Druhy polovodičů (vlastní a nevlastní polovodiče); generace a rekombinace páru elektron – díra.",
+      "answer": [
+        "Vlastní = čistý Si/Ge. Nevlastní = s příměsí: N (5mocná, donor, elektrony), P (3mocná, akceptor, díry). Generace = vznik páru elektron–díra dodáním energie, rekombinace = zánik páru. (1/1)",
+        "Vlastní = čistý Si/Ge. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Vlastní, Nevlastní, N, P, Generace, rekombinace. (0,25/1)"
+      ],
+      "explanation": "Předtermín 12/2023 (Macků): „Vlastní a nevlastní polovodiče.“ Vlastní = čistý krystal, nosiče vznikají jen generací (stejně elektronů i děr). Nevlastní = dotovaný: N (donory, např. P, As – víc elektronů), P (akceptory, např. B, In – víc děr).",
+      "leaked": true,
+      "learn": {
+        "n": 2,
+        "q": "Druhy polovodičů (vlastní a nevlastní polovodiče); generace a rekombinace páru elektron – díra.",
+        "a": "<b>Vlastní</b> = čistý Si/Ge. <b>Nevlastní</b> = s příměsí: <b>N</b> (5mocná, donor, elektrony), <b>P</b> (3mocná, akceptor, díry). <b>Generace</b> = vznik páru elektron–díra dodáním energie, <b>rekombinace</b> = zánik páru.",
+        "extra": "<b>Předtermín 12/2023 (Macků): „Vlastní a nevlastní polovodiče.“</b> Vlastní = čistý krystal, nosiče vznikají jen generací (stejně elektronů i děr). Nevlastní = dotovaný: N (donory, např. P, As – víc elektronů), P (akceptory, např. B, In – víc děr).",
+        "draw": "",
+        "table": null,
+        "priority": 2,
+        "why": "předtermín 2023",
+        "leak": "předtermín 2023"
+      }
+    },
+    {
+      "id": "ac_00003",
+      "type": "open",
+      "category": "polovodice",
+      "question": "P – N přechod, OPN, Schockleyho rovnice a voltampérová charakteristika P – N přechodu, měření charakteristiky, jevy na přechodu P – N.",
+      "answer": [
+        "Na rozhraní P a N vznikne OPN (bez volných nosičů). Propustný směr: vede od 0,7 V. Závěrný: teče jen malý I_R, při velkém napětí průraz. Shockley: I = I_S(e^U/U_T − 1). (1/1)",
+        "Na rozhraní P a N vznikne OPN (bez volných nosičů). (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: OPN, Propustný směr, Závěrný, průraz, Shockley. (0,25/1)"
+      ],
+      "learn": {
+        "n": 3,
+        "q": "P – N přechod, OPN, Schockleyho rovnice a voltampérová charakteristika P – N přechodu, měření charakteristiky, jevy na přechodu P – N.",
+        "a": "Na rozhraní P a N vznikne <b>OPN</b> (bez volných nosičů). <b>Propustný směr</b>: vede od 0,7 V. <b>Závěrný</b>: teče jen malý I<sub>R</sub>, při velkém napětí <b>průraz</b>. <b>Shockley</b>: I = I<sub>S</sub>(e<sup>U/U<sub>T</sub></sup> − 1).",
+        "extra": "",
+        "draw": "",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": ""
+      }
+    },
+    {
+      "id": "ac_00004",
+      "type": "open",
+      "category": "polovodice",
+      "question": "Parametry polovodičových diod, technologie výroby polovodičů, druhy diod.",
+      "answer": [
+        "U_F, I_Fmax, U_RRM (max. závěrné), I_R, P_tot, mezní teplota. Druhy: usměrňovací, Zenerova, Schottky, LED, fotodioda, varikap. Nakreslí: VA charakteristika diody, značky diod. (1/1)",
+        "U_F, I_Fmax, U_RRM (max. závěrné), I_R, P_tot, mezní teplota. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: U_F, I_Fmax, U_RRM (max. závěrné), I_R, P_tot, usměrňovací, Zenerova, Schottky, LED, fotodioda, varikap. (0,25/1)"
+      ],
+      "explanation": "Nakresli: VA charakteristika diody, značky diod.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_dioda.png",
+        "../images/ap5ac/teorie/t_znacky.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 4,
+        "q": "Parametry polovodičových diod, technologie výroby polovodičů, druhy diod.",
+        "a": "<b>U<sub>F</sub>, I<sub>Fmax</sub>, U<sub>RRM</sub> (max. závěrné), I<sub>R</sub>, P<sub>tot</sub></b>, mezní teplota. Druhy: <b>usměrňovací, Zenerova, Schottky, LED, fotodioda, varikap</b>.",
+        "extra": "",
+        "draw": "VA charakteristika diody, značky diod",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": "2024"
+      }
+    },
+    {
+      "id": "ac_00005",
+      "type": "open",
+      "category": "polovodice",
+      "question": "Diodové usměrňovače jednocestné, dvojcestné; porovnání vlastností jednotlivých typů usměrňovačů.",
+      "answer": [
+        "Jednocestný: 1 dioda, jen jedna půlvlna. Dvoucestný: obě půlvlny, menší zvlnění; můstkový (Graetz) = 4 diody. Kondenzátor vyhlazuje. Nakreslí: Graetzův můstek + průběh napětí. (1/1)",
+        "Jednocestný: 1 dioda, jen jedna půlvlna. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Jednocestný, Dvoucestný, můstkový (Graetz). (0,25/1)"
+      ],
+      "explanation": "Padá pořád: předtermín 12/2023, zkouška 4. 1. 2024, 5. 2. 2026 – „schéma dvoucestného usměrňovače a popis“. Nakresli: Graetzův můstek + průběh napětí.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_graetz.png",
+        "../images/ap5ac/teorie/t_usm_prub.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 5,
+        "q": "Diodové usměrňovače jednocestné, dvojcestné; porovnání vlastností jednotlivých typů usměrňovačů.",
+        "a": "<b>Jednocestný</b>: 1 dioda, jen jedna půlvlna. <b>Dvoucestný</b>: obě půlvlny, menší zvlnění; <b>můstkový (Graetz)</b> = 4 diody. Kondenzátor vyhlazuje.",
+        "extra": "<b>Padá pořád:</b> předtermín 12/2023, zkouška 4. 1. 2024, 5. 2. 2026 – „schéma dvoucestného usměrňovače a popis“.",
+        "draw": "Graetzův můstek + průběh napětí",
+        "table": null,
+        "priority": 3,
+        "why": "4× v leacích včetně předtermínu",
+        "leak": "2023, 2024, 2026",
+        "video": "../videos/ap5ac/usmernovace.mp4"
+      }
+    },
+    {
+      "id": "ac_00006",
+      "type": "open",
+      "category": "polovodice",
+      "question": "Stabilizátory napětí se Zenerovou diodou, integrované stabilizátory napětí.",
+      "answer": [
+        "Se ZD: R v sérii, ZD v závěrném směru paralelně k zátěži, drží U_Z. Integrované (7805, LM317): stabilnější, větší proud, ochrana proti zkratu a přehřátí, nastavitelné. Nakreslí: stabilizátor se ZD (+ VA charakteristika Zenerovy diody u ot. 4). (1/1)",
+        "Se ZD: R v sérii, ZD v závěrném směru paralelně k zátěži, drží U_Z. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Se ZD, Integrované, ochrana proti zkratu a přehřátí. (0,25/1)"
+      ],
+      "explanation": "V leaku 2024 i 20. 1. 2026: výhody integrovaných stabilizátorů oproti ZD: stabilnější napětí, větší proud, ochrana proti zkratu a přehřátí, nastavitelné napětí, menší zvlnění. Nakresli: stabilizátor se ZD (+ VA charakteristika Zenerovy diody u ot. 4).",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_stab.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 6,
+        "q": "Stabilizátory napětí se Zenerovou diodou, integrované stabilizátory napětí.",
+        "a": "<b>Se ZD</b>: R v sérii, ZD v závěrném směru paralelně k zátěži, drží U<sub>Z</sub>. <b>Integrované</b> (7805, LM317): stabilnější, větší proud, <b>ochrana proti zkratu a přehřátí</b>, nastavitelné.",
+        "extra": "<b>V leaku 2024 i 20. 1. 2026: výhody integrovaných stabilizátorů oproti ZD</b>: stabilnější napětí, větší proud, ochrana proti zkratu a přehřátí, nastavitelné napětí, menší zvlnění.",
+        "draw": "stabilizátor se ZD (+ VA charakteristika Zenerovy diody u ot. 4)",
+        "table": null,
+        "priority": 3,
+        "why": "v leacích 2024 i 2026",
+        "leak": "2024, 2026"
+      }
+    },
+    {
+      "id": "ac_00007",
+      "type": "open",
+      "category": "tranzistory",
+      "question": "Bipolární tranzistory, režimy tranzistorů, hybridní a admitanční charakteristiky, parametry bipolárních tranzistorů.",
+      "answer": [
+        "NPN/PNP, E, B, C. I_C = h_21·I_B. Režimy: nevodivý, aktivní, saturace, inverzní. Charakteristiky: vstupní I_B(U_BE), převodní I_C(I_B), výstupní I_C(U_CE). Nakreslí: 3 charakteristiky (převodní je v leaku 2025!). (1/1)",
+        "NPN/PNP, E, B, C. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: E, B, C, nevodivý, aktivní, saturace, inverzní, vstupní, převodní, výstupní. (0,25/1)"
+      ],
+      "explanation": "Nakresli: 3 charakteristiky (převodní je v leaku 2025!).",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_bjt.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 7,
+        "q": "Bipolární tranzistory, režimy tranzistorů, hybridní a admitanční charakteristiky, parametry bipolárních tranzistorů.",
+        "a": "NPN/PNP, <b>E, B, C</b>. I<sub>C</sub> = h<sub>21</sub>·I<sub>B</sub>. Režimy: <b>nevodivý, aktivní, saturace, inverzní</b>. Charakteristiky: <b>vstupní</b> I<sub>B</sub>(U<sub>BE</sub>), <b>převodní</b> I<sub>C</sub>(I<sub>B</sub>), <b>výstupní</b> I<sub>C</sub>(U<sub>CE</sub>).",
+        "extra": "",
+        "draw": "3 charakteristiky (převodní je v leaku 2025!)",
+        "table": null,
+        "priority": 2,
+        "why": "v leaku 2025 + tranzistor v poznámkách",
+        "leak": "2025"
+      }
+    },
+    {
+      "id": "ac_00008",
+      "type": "open",
+      "category": "tranzistory",
+      "question": "Základní zapojení bipolárních tranzistorů (SB, SC, SE), tranzistor ve funkci spínače.",
+      "answer": [
+        "SE: největší zesílení, otáčí fázi. SC (sledovač): zesílení napětí ≈ 1, oddělovač. SB: vysoké kmitočty. Spínač: tranzistor zavřený nebo v saturaci. Nakreslí: SE a SC zapojení. (1/1)",
+        "SE: největší zesílení, otáčí fázi. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: SE, SC, SB, Spínač. (0,25/1)"
+      ],
+      "explanation": "Nakresli: SE a SC zapojení.",
+      "answerImages": [
+        "../images/ap5ac/teorie/xn2.png",
+        "../images/ap5ac/teorie/xq2.png"
+      ],
+      "learn": {
+        "n": 8,
+        "q": "Základní zapojení bipolárních tranzistorů (SB, SC, SE), tranzistor ve funkci spínače.",
+        "a": "<b>SE</b>: největší zesílení, otáčí fázi. <b>SC</b> (sledovač): zesílení napětí ≈ 1, oddělovač. <b>SB</b>: vysoké kmitočty. <b>Spínač</b>: tranzistor zavřený nebo v saturaci.",
+        "extra": "",
+        "draw": "SE a SC zapojení",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": ""
+      }
+    },
+    {
+      "id": "ac_00009",
+      "type": "open",
+      "category": "tranzistory",
+      "question": "JFET, odporový a saturační režim, mezní parametry, základní zapojení.",
+      "answer": [
+        "Unipolární, řízený napětím U_GS, elektrody G, D, S. Odporový režim (malé U_DS) = řízený odpor, saturační = I_D skoro konstantní. Zapojení SS, SD, SG. Nakreslí: výstupní charakteristika JFET. (1/1)",
+        "Unipolární, řízený napětím U_GS, elektrody G, D, S. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: G, D, S, Odporový režim, saturační, SS, SD, SG. (0,25/1)"
+      ],
+      "explanation": "Nakresli: výstupní charakteristika JFET.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_fet.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 9,
+        "q": "JFET, odporový a saturační režim, mezní parametry, základní zapojení.",
+        "a": "Unipolární, řízený napětím U<sub>GS</sub>, elektrody <b>G, D, S</b>. <b>Odporový režim</b> (malé U<sub>DS</sub>) = řízený odpor, <b>saturační</b> = I<sub>D</sub> skoro konstantní. Zapojení <b>SS, SD, SG</b>.",
+        "extra": "",
+        "draw": "výstupní charakteristika JFET",
+        "table": null,
+        "priority": 2,
+        "why": "unipolární tranzistory 2026",
+        "leak": "2026"
+      }
+    },
+    {
+      "id": "ac_00010",
+      "type": "open",
+      "category": "tranzistory",
+      "question": "MESFET, ochuzovaní a obohacovací režim. IGBT a technologie CMOS.",
+      "answer": [
+        "MESFET: hradlo = Schottkyho přechod, kanál N, velmi rychlý. Ochuzovací: vede při U_GS = 0. Obohacovací: vede až po přivedení napětí. IGBT: MOS řízení + bipolární výstup, velké výkony. CMOS: dvojice P a N MOSFET, malá spotřeba. (1/1)",
+        "MESFET: hradlo = Schottkyho přechod, kanál N, velmi rychlý. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: MESFET, Ochuzovací, Obohacovací, IGBT, CMOS. (0,25/1)"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 10,
+        "q": "MESFET, ochuzovaní a obohacovací režim. IGBT a technologie CMOS.",
+        "a": "<b>MESFET</b>: hradlo = Schottkyho přechod, kanál N, velmi rychlý. <b>Ochuzovací</b>: vede při U<sub>GS</sub> = 0. <b>Obohacovací</b>: vede až po přivedení napětí. <b>IGBT</b>: MOS řízení + bipolární výstup, velké výkony. <b>CMOS</b>: dvojice P a N MOSFET, malá spotřeba.",
+        "extra": "",
+        "draw": "",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": "2026"
+      }
+    },
+    {
+      "id": "ac_00011",
+      "type": "open",
+      "category": "tranzistory",
+      "question": "MOSFET, zabudovaný a indukovaný kanál, mezní parametry, základní zapojení.",
+      "answer": [
+        "Izolované hradlo (SiO_2), řízení napětím. Zabudovaný kanál = vede při U_GS = 0, indukovaný = vznikne až napětím. Meze: U_GSmax, U_DSmax, I_Dmax, P_max. Nakreslí: převodní char. MOSFET (obrázek u ot. 9). (1/1)",
+        "Izolované hradlo (SiO_2), řízení napětím. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Zabudovaný kanál, indukovaný, U_GSmax. (0,25/1)"
+      ],
+      "explanation": "Nakresli: převodní char. MOSFET (obrázek u ot. 9).",
+      "leaked": true,
+      "learn": {
+        "n": 11,
+        "q": "MOSFET, zabudovaný a indukovaný kanál, mezní parametry, základní zapojení.",
+        "a": "Izolované hradlo (SiO<sub>2</sub>), řízení napětím. <b>Zabudovaný kanál</b> = vede při U<sub>GS</sub> = 0, <b>indukovaný</b> = vznikne až napětím. Meze: <b>U<sub>GSmax</sub></b>, U<sub>DSmax</sub>, I<sub>Dmax</sub>, P<sub>max</sub>.",
+        "extra": "",
+        "draw": "převodní char. MOSFET (obrázek u ot. 9)",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": "2026"
+      }
+    },
+    {
+      "id": "ac_00012",
+      "type": "open",
+      "category": "opto",
+      "question": "Tyristor, závěrný, blokovací a propustný režim. Tyristor jako spínač.",
+      "answer": [
+        "PNPN, A, K, G. Závěrný a blokovací režim: nevede. Propustný: po impulsu do G vede, dokud proud neklesne pod přídržný. Druhy: diodový, triodový, tetrodový, triak, GTO. Nakreslí: VA charakteristika tyristoru + značka. (1/1)",
+        "PNPN, A, K, G. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: PNPN, G, Závěrný, blokovací, Propustný, impulsu do G. (0,25/1)"
+      ],
+      "explanation": "Nakresli: VA charakteristika tyristoru + značka.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_tyr.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 12,
+        "q": "Tyristor, závěrný, blokovací a propustný režim. Tyristor jako spínač.",
+        "a": "<b>PNPN</b>, A, K, <b>G</b>. <b>Závěrný</b> a <b>blokovací</b> režim: nevede. <b>Propustný</b>: po <b>impulsu do G</b> vede, dokud proud neklesne pod přídržný. Druhy: diodový, triodový, tetrodový, <b>triak</b>, <b>GTO</b>.",
+        "extra": "",
+        "draw": "VA charakteristika tyristoru + značka",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": "2024"
+      }
+    },
+    {
+      "id": "ac_00013",
+      "type": "open",
+      "category": "opto",
+      "question": "Diak a triak, voltampérové charakteristiky. Využití vícevrstvých součástek.",
+      "answer": [
+        "Diak: 2 elektrody, sepne po překročení U_BO v obou směrech, souměrná charakteristika. Triak: jako 2 antiparalelní tyristory se společným G, vede oběma směry. Použití: stmívače, regulace výkonu. Nakreslí: VA char. diaku a triaku + značky (obrázek u ot. 12 a 4). (1/1)",
+        "Diak: 2 elektrody, sepne po překročení U_BO v obou směrech, souměrná charakteristika. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Diak, Triak, stmívače, regulace výkonu. (0,25/1)"
+      ],
+      "explanation": "Zkouška 4. 1. 2024: „Co je diak, schematická značka a k čemu se používá.“ Diak = dvouelektrodová součástka bez řídicí elektrody, sepne v obou směrech po překročení U_BO (cca 30 V). Značka: dvě antiparalelní diody (trojúhelníky proti sobě) mezi dvěma čarami. Použití: spouštění triaku ve stmívačích a regulátorech výkonu. Nakresli: VA char. diaku a triaku + značky (obrázek u ot. 12 a 4).",
+      "leaked": true,
+      "learn": {
+        "n": 13,
+        "q": "Diak a triak, voltampérové charakteristiky. Využití vícevrstvých součástek.",
+        "a": "<b>Diak</b>: 2 elektrody, sepne po překročení U<sub>BO</sub> v obou směrech, souměrná charakteristika. <b>Triak</b>: jako 2 antiparalelní tyristory se společným G, vede oběma směry. Použití: <b>stmívače, regulace výkonu</b>.",
+        "extra": "<b>Zkouška 4. 1. 2024: „Co je diak, schematická značka a k čemu se používá.“</b> Diak = dvouelektrodová součástka bez řídicí elektrody, sepne v obou směrech po překročení U<sub>BO</sub> (cca 30 V). Značka: dvě antiparalelní diody (trojúhelníky proti sobě) mezi dvěma čarami. Použití: <b>spouštění triaku</b> ve stmívačích a regulátorech výkonu.",
+        "draw": "VA char. diaku a triaku + značky (obrázek u ot. 12 a 4)",
+        "table": null,
+        "priority": 2,
+        "why": "2024: diak – značka a použití",
+        "leak": "2024"
+      }
+    },
+    {
+      "id": "ac_00014",
+      "type": "open",
+      "category": "opto",
+      "question": "Fotoodpor, LED dioda, fototranzistor, fototyristor.",
+      "answer": [
+        "Fotoodpor: odpor klesá se světlem. LED: svítí v propustném směru. Fototranzistor: báze ovládaná světlem. Fototyristor: zapálí se světlem. Nakreslí: značky (u ot. 4). (1/1)",
+        "Fotoodpor: odpor klesá se světlem. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Fotoodpor, LED, Fototranzistor, Fototyristor. (0,25/1)"
+      ],
+      "explanation": "Nakresli: značky (u ot. 4).",
+      "leaked": true,
+      "learn": {
+        "n": 14,
+        "q": "Fotoodpor, LED dioda, fototranzistor, fototyristor.",
+        "a": "<b>Fotoodpor</b>: odpor klesá se světlem. <b>LED</b>: svítí v propustném směru. <b>Fototranzistor</b>: báze ovládaná světlem. <b>Fototyristor</b>: zapálí se světlem.",
+        "extra": "",
+        "draw": "značky (u ot. 4)",
+        "table": null,
+        "priority": 3,
+        "why": "v leacích 2× 2026",
+        "leak": "2026 (2×)"
+      }
+    },
+    {
+      "id": "ac_00015",
+      "type": "open",
+      "category": "opto",
+      "question": "Fotodioda, odporový a hradlový režim. Optron, jeho využití.",
+      "answer": [
+        "Fotodioda: proud závisí na světle. Odporový režim: závěrný směr + zdroj. Hradlový: sama vyrábí napětí (fotočlánek). Optron = LED + fototranzistor, galvanické oddělení. Nakreslí: značka fotodiody (u ot. 4). (1/1)",
+        "Fotodioda: proud závisí na světle. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Fotodioda, Odporový režim, Hradlový, Optron, galvanické oddělení. (0,25/1)"
+      ],
+      "explanation": "Nakresli: značka fotodiody (u ot. 4).",
+      "leaked": true,
+      "learn": {
+        "n": 15,
+        "q": "Fotodioda, odporový a hradlový režim. Optron, jeho využití.",
+        "a": "<b>Fotodioda</b>: proud závisí na světle. <b>Odporový režim</b>: závěrný směr + zdroj. <b>Hradlový</b>: sama vyrábí napětí (fotočlánek). <b>Optron</b> = LED + fototranzistor, <b>galvanické oddělení</b>.",
+        "extra": "",
+        "draw": "značka fotodiody (u ot. 4)",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": "2026"
+      }
+    },
+    {
+      "id": "ac_00016",
+      "type": "open",
+      "category": "oz",
+      "question": "Operační zesilovač, ideální a reálný OZ. Parametry OZ. Invertující a neinvertující zesilovač. Ochrana vstupů a výstupů OZ.",
+      "answer": [
+        "Ideální: A = ∞, R_vst = ∞, R_výst = 0. Invertující: A = −R_2/R_1. Neinvertující: A = 1 + R_2/R_1. Ochrana: diody na vstupu, omezení výstupního proudu. Nakreslí: invertující a neinvertující zapojení. (1/1)",
+        "Ideální: A = ∞, R_vst = ∞, R_výst = 0. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Ideální, Invertující, Neinvertující. (0,25/1)"
+      ],
+      "explanation": "V leaku 2026: zesílení vs. zisk. Zesílení A = U_2/U_1 (poměr). Zisk G = 20·log A [dB]. Předtermín 12/2023: „Typy zesilovačů, jejich vlastnosti a využití.“ Podle zapojení tranzistoru: SE (zesiluje napětí i proud, otáčí fázi o 180°, nejčastější), SC – emitorový sledovač (A_U ≈ 1, velký vstupní a malý výstupní odpor, oddělovač), SB (zesiluje jen napětí, vysoké frekvence). Podle třídy: A (malé zkreslení, malá účinnost), B, AB (koncové stupně), C (vf vysílače). S OZ: invertující, neinvertující, sledovač. Využití: nf/audio, výkonové, měřicí, vf. Nakresli: invertující a neinvertující zapojení.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_oz.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 16,
+        "q": "Operační zesilovač, ideální a reálný OZ. Parametry OZ. Invertující a neinvertující zesilovač. Ochrana vstupů a výstupů OZ.",
+        "a": "<b>Ideální</b>: A = ∞, R<sub>vst</sub> = ∞, R<sub>výst</sub> = 0. <b>Invertující</b>: A = −R<sub>2</sub>/R<sub>1</sub>. <b>Neinvertující</b>: A = 1 + R<sub>2</sub>/R<sub>1</sub>. Ochrana: diody na vstupu, omezení výstupního proudu.",
+        "extra": "<b>V leaku 2026: zesílení vs. zisk.</b> Zesílení A = U<sub>2</sub>/U<sub>1</sub> (poměr). Zisk G = 20·log A [dB].<br><b>Předtermín 12/2023: „Typy zesilovačů, jejich vlastnosti a využití.“</b> Podle zapojení tranzistoru: <b>SE</b> (zesiluje napětí i proud, otáčí fázi o 180°, nejčastější), <b>SC</b> – emitorový sledovač (A<sub>U</sub> ≈ 1, velký vstupní a malý výstupní odpor, oddělovač), <b>SB</b> (zesiluje jen napětí, vysoké frekvence). Podle třídy: <b>A</b> (malé zkreslení, malá účinnost), <b>B</b>, <b>AB</b> (koncové stupně), <b>C</b> (vf vysílače). S OZ: invertující, neinvertující, sledovač. Využití: nf/audio, výkonové, měřicí, vf.",
+        "draw": "invertující a neinvertující zapojení",
+        "table": null,
+        "priority": 3,
+        "why": "předtermín 2023 + leak 2026",
+        "leak": "předtermín 2023"
+      }
+    },
+    {
+      "id": "ac_00017",
+      "type": "open",
+      "category": "oz",
+      "question": "OZ jako napěťový sledovač; součtový, rozdílový OZ.",
+      "answer": [
+        "Sledovač: U_2 = U_1, oddělovač. Součtový: sčítá vstupy přes rezistory. Rozdílový: výstup úměrný U_+ − U_−. Nakreslí: sledovač. (1/1)",
+        "Sledovač: U_2 = U_1, oddělovač. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Sledovač, Součtový, Rozdílový. (0,25/1)"
+      ],
+      "explanation": "Nakresli: sledovač.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_oz2.png"
+      ],
+      "learn": {
+        "n": 17,
+        "q": "OZ jako napěťový sledovač; součtový, rozdílový OZ.",
+        "a": "<b>Sledovač</b>: U<sub>2</sub> = U<sub>1</sub>, oddělovač. <b>Součtový</b>: sčítá vstupy přes rezistory. <b>Rozdílový</b>: výstup úměrný U<sub>+</sub> − U<sub>−</sub>.",
+        "extra": "",
+        "draw": "sledovač",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": ""
+      }
+    },
+    {
+      "id": "ac_00018",
+      "type": "open",
+      "category": "oz",
+      "question": "OZ ve funkci derivačního zesilovače a integračního zesilovače. OZ jako komparátor.",
+      "answer": [
+        "Integrátor: C ve zpětné vazbě, obdélník → trojúhelník. Derivátor: C na vstupu, reaguje na změny. Komparátor: bez zpětné vazby, výstup ±U_sat. Nakreslí: integrátor, derivátor, převodní char. komparátoru. (1/1)",
+        "Integrátor: C ve zpětné vazbě, obdélník → trojúhelník. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Integrátor, Derivátor, Komparátor, ±U_sat. (0,25/1)"
+      ],
+      "explanation": "Nakresli: integrátor, derivátor, převodní char. komparátoru.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_komp_ttl.png"
+      ],
+      "learn": {
+        "n": 18,
+        "q": "OZ ve funkci derivačního zesilovače a integračního zesilovače. OZ jako komparátor.",
+        "a": "<b>Integrátor</b>: C ve zpětné vazbě, obdélník → trojúhelník. <b>Derivátor</b>: C na vstupu, reaguje na změny. <b>Komparátor</b>: bez zpětné vazby, výstup <b>±U<sub>sat</sub></b>.",
+        "extra": "",
+        "draw": "integrátor, derivátor, převodní char. komparátoru",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": ""
+      }
+    },
+    {
+      "id": "ac_00019",
+      "type": "open",
+      "category": "logika",
+      "question": "Číselné soustavy, převody mezi číselnými soustavami, aritmetické operace v číselných soustavách.",
+      "answer": [
+        "BIN, OCT, DEC, HEX. DEC → jiná: dělení základem, zbytky odzadu. BIN ↔ HEX po 4 bitech. (1/1)",
+        "BIN, OCT, DEC, HEX. (0,5/1)"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 19,
+        "q": "Číselné soustavy, převody mezi číselnými soustavami, aritmetické operace v číselných soustavách.",
+        "a": "<b>BIN, OCT, DEC, HEX</b>. DEC → jiná: dělení základem, zbytky odzadu. BIN ↔ HEX po 4 bitech.",
+        "extra": "",
+        "draw": "",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": "2024"
+      }
+    },
+    {
+      "id": "ac_00020",
+      "type": "open",
+      "category": "logika",
+      "question": "Kódy a kódování dat. Ochrana při přenosu kódů.",
+      "answer": [
+        "Kód = přiřazení znaků. BCD, 2421, Gray, 1 z n. Ochrana: parita, detekční a opravné kódy. Nakreslí: značky hradel. (1/1)",
+        "Kód = přiřazení znaků. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: BCD, 2421, Gray, 1 z n, parita. (0,25/1)"
+      ],
+      "explanation": "V leaku 2025: paritní generátor. Přidá paritní bit (sudý/lichý počet jedniček), z hradel XOR. Ochrana při přenosu. Předtermín 12/2023: „Druhy kódů (binární, Grayův…).“ Binární (8421), BCD, 2421 (Aiken), Grayův (sousední čísla se liší jen v 1 bitu – K-mapy, snímače polohy), 1 z n, ASCII. Nakresli: značky hradel.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_hradla.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 20,
+        "q": "Kódy a kódování dat. Ochrana při přenosu kódů.",
+        "a": "Kód = přiřazení znaků. <b>BCD, 2421, Gray, 1 z n</b>. Ochrana: <b>parita</b>, detekční a opravné kódy.",
+        "extra": "<b>V leaku 2025: paritní generátor.</b> Přidá paritní bit (sudý/lichý počet jedniček), z hradel XOR. Ochrana při přenosu.<br><b>Předtermín 12/2023: „Druhy kódů (binární, Grayův…).“</b> Binární (8421), BCD, 2421 (Aiken), Grayův (sousední čísla se liší jen v 1 bitu – K-mapy, snímače polohy), 1 z n, ASCII.",
+        "draw": "značky hradel",
+        "table": [
+          [
+            "A",
+            "B",
+            "AND",
+            "OR",
+            "NAND",
+            "NOR",
+            "XOR"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "1",
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "priority": 2,
+        "why": "předtermín 2023 + 2025",
+        "leak": "2023, 2025"
+      }
+    },
+    {
+      "id": "ac_00021",
+      "type": "open",
+      "category": "logika",
+      "question": "Logické funkce a základní logické členy, normy US, ČSN a IEC. Minimalizace logických funkcí.",
+      "answer": [
+        "AND, OR, NOT, NAND, NOR, XOR, normy US / ČSN, IEC. Minimalizace: Booleova algebra, De Morgan, Karnaughova mapa. (1/1)",
+        "AND, OR, NOT, NAND, NOR, XOR, normy US / ČSN, IEC. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: AND, OR, NOT, NAND, NOR, XOR, Booleova algebra, De Morgan, Karnaughova mapa. (0,25/1)"
+      ],
+      "learn": {
+        "n": 21,
+        "q": "Logické funkce a základní logické členy, normy US, ČSN a IEC. Minimalizace logických funkcí.",
+        "a": "<b>AND, OR, NOT, NAND, NOR, XOR</b>, normy US / ČSN, IEC. Minimalizace: <b>Booleova algebra, De Morgan, Karnaughova mapa</b>.",
+        "extra": "",
+        "draw": "",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": ""
+      }
+    },
+    {
+      "id": "ac_00022",
+      "type": "open",
+      "category": "ttlcmos",
+      "question": "Základní typy logik: logika DL, DTL, DCL, RTL a TTL.",
+      "answer": [
+        "DL (diody), RTL (rezistor + tranzistor), DTL (diody + tranzistor), DCL, TTL (víceemitorový tranzistor, 5 V, nejrozšířenější). (1/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: DL, RTL, DTL, DCL, TTL. (0,25/1)"
+      ],
+      "learn": {
+        "n": 22,
+        "q": "Základní typy logik: logika DL, DTL, DCL, RTL a TTL.",
+        "a": "<b>DL</b> (diody), <b>RTL</b> (rezistor + tranzistor), <b>DTL</b> (diody + tranzistor), <b>DCL</b>, <b>TTL</b> (víceemitorový tranzistor, 5 V, nejrozšířenější).",
+        "extra": "",
+        "draw": "",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": ""
+      }
+    },
+    {
+      "id": "ac_00023",
+      "type": "open",
+      "category": "ttlcmos",
+      "question": "Princip činnosti hradla NAND a NOR v TTL logice. Mezní parametry TTL logiky.",
+      "answer": [
+        "NAND TTL: víceemitorový vstupní tranzistor; když je kterýkoli vstup 0 → výstup 1, všechny 1 → výstup 0. Napájení 5 V ± 5 %. Nakreslí: úrovně TTL (obrázek u ot. 18). (1/1)",
+        "NAND TTL: víceemitorový vstupní tranzistor; když je kterýkoli vstup 0 → výstup 1, všechny 1 → výstup 0. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: NAND TTL, 5 V ± 5 %. (0,25/1)"
+      ],
+      "explanation": "Nakresli: úrovně TTL (obrázek u ot. 18).",
+      "learn": {
+        "n": 23,
+        "q": "Princip činnosti hradla NAND a NOR v TTL logice. Mezní parametry TTL logiky.",
+        "a": "<b>NAND TTL</b>: víceemitorový vstupní tranzistor; když je kterýkoli vstup 0 → výstup 1, všechny 1 → výstup 0. Napájení <b>5 V ± 5 %</b>.",
+        "extra": "",
+        "draw": "úrovně TTL (obrázek u ot. 18)",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": ""
+      }
+    },
+    {
+      "id": "ac_00024",
+      "type": "open",
+      "category": "ttlcmos",
+      "question": "Statické (převodní, vstupní, výstupní, zatěžovací) a dynamické parametry TTL hradel. Měření parametrů hradel.",
+      "answer": [
+        "Úrovně U_IL = 0,8 V, U_IH = 2 V, U_OL = 0,4 V, U_OH = 2,4 V, šumová imunita 0,4 V. Dynamické: zpoždění t_PLH, t_PHL (~10 ns). (1/1)",
+        "Úrovně U_IL = 0,8 V, U_IH = 2 V, U_OL = 0,4 V, U_OH = 2,4 V, šumová imunita 0,4 V. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: U_IL = 0,8 V, U_IH = 2 V, U_OL = 0,4 V, U_OH = 2,4 V, zpoždění t_PLH, t_PHL. (0,25/1)"
+      ],
+      "learn": {
+        "n": 24,
+        "q": "Statické (převodní, vstupní, výstupní, zatěžovací) a dynamické parametry TTL hradel. Měření parametrů hradel.",
+        "a": "Úrovně <b>U<sub>IL</sub> = 0,8 V, U<sub>IH</sub> = 2 V, U<sub>OL</sub> = 0,4 V, U<sub>OH</sub> = 2,4 V</b>, šumová imunita 0,4 V. Dynamické: <b>zpoždění t<sub>PLH</sub>, t<sub>PHL</sub></b> (~10 ns).",
+        "extra": "",
+        "draw": "",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": ""
+      }
+    },
+    {
+      "id": "ac_00025",
+      "type": "open",
+      "category": "ttlcmos",
+      "question": "Logický zisk. Typy výstupů hradel TTL (s aktivním a pasivním výstupem, s otevřeným kolektorem, s třístavovým výstupem). Modifikace obvodů TTL.",
+      "answer": [
+        "Logický zisk = kolik vstupů lze připojit na 1 výstup, TTL N = 10. Výstupy: aktivní, otevřený kolektor (potřebuje R), třístavový (0, 1, Z). (1/1)",
+        "Logický zisk = kolik vstupů lze připojit na 1 výstup, TTL N = 10. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Logický zisk, TTL N = 10, aktivní, otevřený kolektor, třístavový. (0,25/1)"
+      ],
+      "explanation": "V leaku 20. 1. 2026: TTL s otevřeným kolektorem. Výstup je jen 0 nebo vysoká impedance Z. Potřebuje vnější pull-up rezistor na +U_cc. Výstupy lze spojovat (montážní AND), budí LED, relé, sběrnice.",
+      "leaked": true,
+      "learn": {
+        "n": 25,
+        "q": "Logický zisk. Typy výstupů hradel TTL (s aktivním a pasivním výstupem, s otevřeným kolektorem, s třístavovým výstupem). Modifikace obvodů TTL.",
+        "a": "<b>Logický zisk</b> = kolik vstupů lze připojit na 1 výstup, <b>TTL N = 10</b>. Výstupy: <b>aktivní</b>, <b>otevřený kolektor</b> (potřebuje R), <b>třístavový</b> (0, 1, Z).",
+        "extra": "<b>V leaku 20. 1. 2026: TTL s otevřeným kolektorem.</b> Výstup je jen 0 nebo vysoká impedance Z. Potřebuje vnější <b>pull-up rezistor</b> na +U<sub>cc</sub>. Výstupy lze <b>spojovat</b> (montážní AND), budí LED, relé, sběrnice.",
+        "draw": "",
+        "table": null,
+        "priority": 3,
+        "why": "v leacích 3× (2025, 2× 2026)",
+        "leak": "2025, 2026 (2×)"
+      }
+    },
+    {
+      "id": "ac_00026",
+      "type": "open",
+      "category": "ttlcmos",
+      "question": "Obvody CMOS. Princip činnosti invertoru CMOS, princip činnosti hradla NAND v technologii CMOS. Charakteristiky CMOS obvodů. Propojení TTL a CMOS obvodů.",
+      "answer": [
+        "Invertor CMOS: P-MOS nahoře, N-MOS dole, vždy jeden zavřený → téměř nulová spotřeba. Napájení 3–15 V, N = 50–100. TTL → CMOS: pull-up rezistor. Nakreslí: invertor CMOS. (1/1)",
+        "Invertor CMOS: P-MOS nahoře, N-MOS dole, vždy jeden zavřený → téměř nulová spotřeba. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Invertor CMOS, téměř nulová spotřeba. (0,25/1)"
+      ],
+      "explanation": "Nakresli: invertor CMOS.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_cmos.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 26,
+        "q": "Obvody CMOS. Princip činnosti invertoru CMOS, princip činnosti hradla NAND v technologii CMOS. Charakteristiky CMOS obvodů. Propojení TTL a CMOS obvodů.",
+        "a": "<b>Invertor CMOS</b>: P-MOS nahoře, N-MOS dole, vždy jeden zavřený → <b>téměř nulová spotřeba</b>. Napájení 3–15 V, N = 50–100. TTL → CMOS: pull-up rezistor.",
+        "extra": "",
+        "draw": "invertor CMOS",
+        "table": null,
+        "priority": 3,
+        "why": "v leacích 2025 i 2026",
+        "leak": "2025, 2026"
+      }
+    },
+    {
+      "id": "ac_00027",
+      "type": "open",
+      "category": "kombinacni",
+      "question": "Princip dekodérů, konstrukce dekodérů. Dekodér BIN na 1 ze 4, dekodér BCD na 1 z 10. Integrované verze dekodérů.",
+      "answer": [
+        "Dekodér: binární kód → 1 z N. BIN 1 ze 4: Y_0 = Ā_1Ā_0… BCD 1 z 10: 7442. (1/1)",
+        "Dekodér: binární kód → 1 z N. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Dekodér, 1 z N, 7442. (0,25/1)"
+      ],
+      "learn": {
+        "n": 27,
+        "q": "Princip dekodérů, konstrukce dekodérů. Dekodér BIN na 1 ze 4, dekodér BCD na 1 z 10. Integrované verze dekodérů.",
+        "a": "<b>Dekodér</b>: binární kód → <b>1 z N</b>. BIN 1 ze 4: Y<sub>0</sub> = Ā<sub>1</sub>Ā<sub>0</sub>… BCD 1 z 10: <b>7442</b>.",
+        "extra": "",
+        "draw": "",
+        "table": null,
+        "priority": 2,
+        "why": "kodéry/dekodéry v poznámkách",
+        "leak": ""
+      }
+    },
+    {
+      "id": "ac_00028",
+      "type": "open",
+      "category": "kombinacni",
+      "question": "Kodéry a rekodéry. Kodér 1 z 10 na BCD, dekodér z 8421 na 2421. Rekodér pro sedmisegmentový displej, jeho režimy.",
+      "answer": [
+        "Kodér: 1 z N → binární. Rekodér: kód → kód (BCD → 2421, BCD → 7 segmentů, 7447). (1/1)",
+        "Kodér: 1 z N → binární. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Kodér, Rekodér, 7447. (0,25/1)"
+      ],
+      "learn": {
+        "n": 28,
+        "q": "Kodéry a rekodéry. Kodér 1 z 10 na BCD, dekodér z 8421 na 2421. Rekodér pro sedmisegmentový displej, jeho režimy.",
+        "a": "<b>Kodér</b>: 1 z N → binární. <b>Rekodér</b>: kód → kód (BCD → 2421, BCD → 7 segmentů, <b>7447</b>).",
+        "extra": "",
+        "draw": "",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": ""
+      }
+    },
+    {
+      "id": "ac_00029",
+      "type": "open",
+      "category": "kombinacni",
+      "question": "Multiplexery a demultiplexery, multiplexerová logika.",
+      "answer": [
+        "MUX: adresa vybere jeden vstup na výstup. DEMUX: jeden vstup na vybraný výstup. MUX umí realizovat libovolnou funkci. Nakreslí: schéma MUX. (1/1)",
+        "MUX: adresa vybere jeden vstup na výstup. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: MUX, DEMUX. (0,25/1)"
+      ],
+      "explanation": "Nakresli: schéma MUX.",
+      "answerImages": [
+        "../images/ap5ac/teorie/l81.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 29,
+        "q": "Multiplexery a demultiplexery, multiplexerová logika.",
+        "a": "<b>MUX</b>: adresa vybere jeden vstup na výstup. <b>DEMUX</b>: jeden vstup na vybraný výstup. MUX umí realizovat libovolnou funkci.",
+        "extra": "",
+        "draw": "schéma MUX",
+        "table": null,
+        "priority": 3,
+        "why": "v leacích 2× 2024 + MUX v poznámkách",
+        "leak": "2024 (2×)"
+      }
+    },
+    {
+      "id": "ac_00030",
+      "type": "open",
+      "category": "kombinacni",
+      "question": "Elektronické komparátory, využití funkce XOR a XNOR pro konstrukci komparátorů.",
+      "answer": [
+        "Logický komparátor: jen A = B (XNOR + AND). Aritmetický: i A > B, A < B. (1/1)",
+        "Logický komparátor: jen A = B (XNOR + AND). (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Logický komparátor, XNOR, Aritmetický. (0,25/1)"
+      ],
+      "explanation": "Zkouška 4. 1. 2024: „Rozdíl mezi logickým a analogovým komparátorem.“ Analogový = OZ bez zpětné vazby, porovnává dvě napětí, výstup +U_sat / −U_sat (jako v příkladu s A/D převodníkem). Logický (číslicový) = z hradel (XNOR), porovnává dvě binární čísla, výstupy A = B, A > B, A < B.",
+      "leaked": true,
+      "learn": {
+        "n": 30,
+        "q": "Elektronické komparátory, využití funkce XOR a XNOR pro konstrukci komparátorů.",
+        "a": "<b>Logický komparátor</b>: jen A = B (<b>XNOR</b> + AND). <b>Aritmetický</b>: i A > B, A < B.",
+        "extra": "<b>Zkouška 4. 1. 2024: „Rozdíl mezi logickým a analogovým komparátorem.“</b> <b>Analogový</b> = OZ bez zpětné vazby, porovnává dvě <b>napětí</b>, výstup +U<sub>sat</sub> / −U<sub>sat</sub> (jako v příkladu s A/D převodníkem). <b>Logický (číslicový)</b> = z hradel (XNOR), porovnává dvě <b>binární čísla</b>, výstupy A = B, A &gt; B, A &lt; B.",
+        "draw": "",
+        "table": null,
+        "priority": 2,
+        "why": "2024: logický vs. analogový komparátor",
+        "leak": "2024"
+      }
+    },
+    {
+      "id": "ac_00031",
+      "type": "open",
+      "category": "kombinacni",
+      "question": "Číslicové obvody pro aritmetické operace. Binární polosčítačka a úplná sčítačka, BCD sčítačka. Aritmeticko – logická jednotka.",
+      "answer": [
+        "Polosčítačka: S = A⊕B, C = AB. Úplná: S = A⊕B⊕C, C_out = AB + AC + BC. ALU: aritmetické a logické operace. Nakreslí: poloviční sčítačka + blokové schéma. (1/1)",
+        "Polosčítačka: S = A⊕B, C = AB. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Polosčítačka, Úplná, ALU. (0,25/1)"
+      ],
+      "explanation": "V leaku 20. 1. 2026: blokové schéma 5bitové sčítačky. Vpravo Σ/2 (bit 0), vlevo 4× Σ. Vstupy A_i, B_i shora, součty S_i dolů, přenos C doleva, poslední C_5 = nejvyšší bit výsledku. Předtermín 12/2023: „Rozdíl mezi úplnou a poloviční sčítačkou.“ Poloviční má 2 vstupy (A, B) – nemá vstup přenosu, jen pro nejnižší bit. Úplná má 3 vstupy (A, B, C_in z nižšího řádu) – pro všechny vyšší bity. Obě mají výstupy S a C. Nakresli: poloviční sčítačka + blokové schéma.",
+      "answerImages": [
+        "../images/ap5ac/teorie/l73.png",
+        "../images/ap5ac/teorie/l71.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 31,
+        "q": "Číslicové obvody pro aritmetické operace. Binární polosčítačka a úplná sčítačka, BCD sčítačka. Aritmeticko – logická jednotka.",
+        "a": "<b>Polosčítačka</b>: S = A⊕B, C = AB. <b>Úplná</b>: S = A⊕B⊕C, C<sub>out</sub> = AB + AC + BC. <b>ALU</b>: aritmetické a logické operace.",
+        "extra": "<b>V leaku 20. 1. 2026: blokové schéma 5bitové sčítačky.</b> Vpravo <b>Σ/2</b> (bit 0), vlevo <b>4× Σ</b>. Vstupy A<sub>i</sub>, B<sub>i</sub> shora, součty S<sub>i</sub> dolů, přenos C doleva, poslední C<sub>5</sub> = nejvyšší bit výsledku.<br><b>Předtermín 12/2023: „Rozdíl mezi úplnou a poloviční sčítačkou.“</b> Poloviční má 2 vstupy (A, B) – nemá vstup přenosu, jen pro nejnižší bit. Úplná má 3 vstupy (A, B, C<sub>in</sub> z nižšího řádu) – pro všechny vyšší bity. Obě mají výstupy S a C.",
+        "draw": "poloviční sčítačka + blokové schéma",
+        "table": null,
+        "priority": 3,
+        "why": "blokové schéma sčítačky 2026 + v poznámkách",
+        "leak": "2023, 2026"
+      }
+    },
+    {
+      "id": "ac_00032",
+      "type": "open",
+      "category": "sekvencni",
+      "question": "Klopné obvody RS a D, jednotlivé typy.",
+      "answer": [
+        "RS: S nastaví, R nuluje, S = R = 1 zakázané. D: Q = D při hodinách. Nakreslí: RS z hradel NAND. (1/1)",
+        "RS: S nastaví, R nuluje, S = R = 1 zakázané. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: RS, D. (0,25/1)"
+      ],
+      "explanation": "V leaku 2026: 4 sekvenční obvody: klopný obvod, čítač, posuvný registr, dělič kmitočtu. Nakresli: RS z hradel NAND.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_rs.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 32,
+        "q": "Klopné obvody RS a D, jednotlivé typy.",
+        "a": "<b>RS</b>: S nastaví, R nuluje, S = R = 1 zakázané. <b>D</b>: Q = D při hodinách.",
+        "extra": "<b>V leaku 2026: 4 sekvenční obvody</b>: klopný obvod, čítač, posuvný registr, dělič kmitočtu.",
+        "draw": "RS z hradel NAND",
+        "table": [
+          [
+            "S̄",
+            "R̄",
+            "Q"
+          ],
+          [
+            "1",
+            "1",
+            "pamatuje"
+          ],
+          [
+            "0",
+            "1",
+            "1 (nastaví)"
+          ],
+          [
+            "1",
+            "0",
+            "0 (nuluje)"
+          ],
+          [
+            "0",
+            "0",
+            "zakázaný stav"
+          ]
+        ],
+        "priority": 2,
+        "why": "sekvenční obvody v leaku 2026",
+        "leak": "2026"
+      }
+    },
+    {
+      "id": "ac_00033",
+      "type": "open",
+      "category": "sekvencni",
+      "question": "Klopné obvody JK, využití klopných obvodů pro návrh sekvenčního obvodu.",
+      "answer": [
+        "JK: jako RS, ale J = K = 1 → překlopí. Použití: čítače, registry, děliče. (1/1)",
+        "JK: jako RS, ale J = K = 1 → překlopí. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: JK, překlopí, čítače, registry, děliče. (0,25/1)"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 33,
+        "q": "Klopné obvody JK, využití klopných obvodů pro návrh sekvenčního obvodu.",
+        "a": "<b>JK</b>: jako RS, ale J = K = 1 → <b>překlopí</b>. Použití: <b>čítače, registry, děliče</b>.",
+        "extra": "",
+        "draw": "",
+        "table": [
+          [
+            "J",
+            "K",
+            "Q po hraně"
+          ],
+          [
+            "0",
+            "0",
+            "beze změny"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "1",
+            "1",
+            "překlopí (Q̄)"
+          ]
+        ],
+        "priority": 0,
+        "why": "",
+        "leak": "2026"
+      }
+    },
+    {
+      "id": "ac_00034",
+      "type": "open",
+      "category": "sekvencni",
+      "question": "Posuvné registry, statické a dynamické registry.",
+      "answer": [
+        "Řada klopných obvodů D, s hodinami se obsah posune. Použití: sériový ↔ paralelní převod, paměť, zpoždění. Nakreslí: posuvný registr z klopných obvodů D. (1/1)",
+        "Řada klopných obvodů D, s hodinami se obsah posune. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: posune, sériový ↔ paralelní převod. (0,25/1)"
+      ],
+      "explanation": "Nakresli: posuvný registr z klopných obvodů D.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_registr.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 34,
+        "q": "Posuvné registry, statické a dynamické registry.",
+        "a": "Řada klopných obvodů D, s hodinami se obsah <b>posune</b>. Použití: <b>sériový ↔ paralelní převod</b>, paměť, zpoždění.",
+        "extra": "",
+        "draw": "posuvný registr z klopných obvodů D",
+        "table": null,
+        "priority": 2,
+        "why": "v leaku 2026",
+        "leak": "2026"
+      }
+    },
+    {
+      "id": "ac_00035",
+      "type": "open",
+      "category": "sekvencni",
+      "question": "Asynchronní čítače, princip činnosti, integrované verze.",
+      "answer": [
+        "Klopné obvody za sebou, hodiny = výstup předchozího (postupně, pomalejší). 7493, nulování MR1, MR2. Nakreslí: čítač 7493 s nulováním. (1/1)",
+        "Klopné obvody za sebou, hodiny = výstup předchozího (postupně, pomalejší). (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: výstup předchozího, 7493, MR1, MR2. (0,25/1)"
+      ],
+      "explanation": "Nakresli: čítač 7493 s nulováním.",
+      "answerImages": [
+        "../images/ap5ac/teorie/l91.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 35,
+        "q": "Asynchronní čítače, princip činnosti, integrované verze.",
+        "a": "Klopné obvody za sebou, hodiny = <b>výstup předchozího</b> (postupně, pomalejší). <b>7493</b>, nulování <b>MR1, MR2</b>.",
+        "extra": "",
+        "draw": "čítač 7493 s nulováním",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": "2026"
+      }
+    },
+    {
+      "id": "ac_00036",
+      "type": "open",
+      "category": "sekvencni",
+      "question": "Synchronní čítače, princip činnosti, integrované verze.",
+      "answer": [
+        "Všechny obvody mají stejné hodiny současně, rychlejší. 74161, 74193. (1/1)"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 36,
+        "q": "Synchronní čítače, princip činnosti, integrované verze.",
+        "a": "Všechny obvody mají <b>stejné hodiny současně</b>, rychlejší. 74161, 74193.",
+        "extra": "",
+        "draw": "",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": "2026"
+      }
+    },
+    {
+      "id": "ac_00037",
+      "type": "open",
+      "category": "sekvencni",
+      "question": "Dělič frekvence, konstrukce pomocí čítačů.",
+      "answer": [
+        "Dělí kmitočet. Dělič N: čítač se zkráceným cyklem, MR na jedničky čísla N. Nakreslí: dělič z čítače (obrázek u ot. 35). (1/1)",
+        "Dělí kmitočet. (0,5/1)"
+      ],
+      "explanation": "Nakresli: dělič z čítače (obrázek u ot. 35).",
+      "leaked": true,
+      "learn": {
+        "n": 37,
+        "q": "Dělič frekvence, konstrukce pomocí čítačů.",
+        "a": "Dělí kmitočet. Dělič N: <b>čítač se zkráceným cyklem</b>, MR na jedničky čísla N.",
+        "extra": "",
+        "draw": "dělič z čítače (obrázek u ot. 35)",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": "2026"
+      }
+    },
+    {
+      "id": "ac_00038",
+      "type": "open",
+      "category": "prevodniky",
+      "question": "Vzorkovače, princip činnosti, chyby vzorkovačů.",
+      "answer": [
+        "Odebere a podrží vzorek pro A/D převod: spínač + C + sledovač. Chyby: aperturní doba, pokles napětí. Nakreslí: vzorkovač. (1/1)",
+        "Odebere a podrží vzorek pro A/D převod: spínač + C + sledovač. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: podrží, spínač + C + sledovač, aperturní doba, pokles napětí. (0,25/1)"
+      ],
+      "explanation": "Nakresli: vzorkovač.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_vzork.png"
+      ],
+      "learn": {
+        "n": 38,
+        "q": "Vzorkovače, princip činnosti, chyby vzorkovačů.",
+        "a": "Odebere a <b>podrží</b> vzorek pro A/D převod: <b>spínač + C + sledovač</b>. Chyby: <b>aperturní doba, pokles napětí</b>.",
+        "extra": "",
+        "draw": "vzorkovač",
+        "table": null,
+        "priority": 0,
+        "why": "",
+        "leak": ""
+      }
+    },
+    {
+      "id": "ac_00039",
+      "type": "open",
+      "category": "prevodniky",
+      "question": "A/Č převodníky, princip činnosti, typy převodníků a jejich chyby.",
+      "answer": [
+        "Typy: paralelní (flash) nejrychlejší, postupná aproximace, dvojí integrace. Chyba: kvantovací ±½ LSB. Nakreslí: paralelní A/D převodník. (1/1)",
+        "Typy: paralelní (flash) nejrychlejší, postupná aproximace, dvojí integrace. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: paralelní (flash), postupná aproximace, dvojí integrace, kvantovací ±½ LSB. (0,25/1)"
+      ],
+      "explanation": "Předtermín 12/2023: „Jaké znáte převodníky? Který je nejrychlejší?“ A/Č: paralelní (flash) – nejrychlejší (2^n − 1 komparátorů, převod naráz), s postupnou aproximací, s dvojí integrací (nejpomalejší, přesný), sledovací (čítací). Č/A viz ot. 40. Nakresli: paralelní A/D převodník.",
+      "answerImages": [
+        "../images/ap5ac/teorie/xf.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 39,
+        "q": "A/Č převodníky, princip činnosti, typy převodníků a jejich chyby.",
+        "a": "Typy: <b>paralelní (flash)</b> nejrychlejší, <b>postupná aproximace</b>, <b>dvojí integrace</b>. Chyba: <b>kvantovací ±½ LSB</b>.",
+        "extra": "<b>Předtermín 12/2023: „Jaké znáte převodníky? Který je nejrychlejší?“</b> A/Č: <b>paralelní (flash) – nejrychlejší</b> (2<sup>n</sup> − 1 komparátorů, převod naráz), s postupnou aproximací, s dvojí integrací (nejpomalejší, přesný), sledovací (čítací). Č/A viz ot. 40.",
+        "draw": "paralelní A/D převodník",
+        "table": null,
+        "priority": 3,
+        "why": "předtermín 2023 + příklad s komparátory",
+        "leak": "předtermín 2023"
+      }
+    },
+    {
+      "id": "ac_00040",
+      "type": "open",
+      "category": "prevodniky",
+      "question": "Č/A převodníky, princip činnosti, typy převodníků a jejich chyby.",
+      "answer": [
+        "Typy: váhové rezistory, síť R-2R. Chyby: offset, zesílení, nelinearita. Nakreslí: D/A převodník R-2R. (1/1)",
+        "Typy: váhové rezistory, síť R-2R. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: váhové rezistory, síť R-2R, offset, zesílení, nelinearita. (0,25/1)"
+      ],
+      "explanation": "Předtermín 12/2023 (mohlo jít i o Č/A): Č/A převodníky: s váhovými rezistory a s odporovou sítí R-2R – oba paralelní, rychlé; R-2R je lepší (jen 2 hodnoty rezistorů). Nakresli: D/A převodník R-2R.",
+      "answerImages": [
+        "../images/ap5ac/teorie/t_dac.png"
+      ],
+      "leaked": true,
+      "learn": {
+        "n": 40,
+        "q": "Č/A převodníky, princip činnosti, typy převodníků a jejich chyby.",
+        "a": "Typy: <b>váhové rezistory</b>, <b>síť R-2R</b>. Chyby: <b>offset, zesílení, nelinearita</b>.",
+        "extra": "<b>Předtermín 12/2023 (mohlo jít i o Č/A):</b> Č/A převodníky: s <b>váhovými rezistory</b> a s <b>odporovou sítí R-2R</b> – oba paralelní, rychlé; R-2R je lepší (jen 2 hodnoty rezistorů).",
+        "draw": "D/A převodník R-2R",
+        "table": null,
+        "priority": 2,
+        "why": "předtermín 2023",
+        "leak": "předtermín 2023"
+      }
+    },
+    {
+      "id": "ac_10001",
+      "type": "open",
+      "category": "leaky",
+      "question": "Schéma dvoucestného usměrňovače a popis.",
+      "answer": [
+        "Jednocestný: 1 dioda, jen jedna půlvlna. Dvoucestný: obě půlvlny, menší zvlnění; můstkový (Graetz) = 4 diody. Kondenzátor vyhlazuje. Nakreslí: Graetzův můstek + průběh napětí. (1/1)",
+        "Jednocestný: 1 dioda, jen jedna půlvlna. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Jednocestný, Dvoucestný, můstkový (Graetz). (0,25/1)"
+      ],
+      "explanation": "Padlo: předtermín 21. 12. 2023. Podrobně v Na naučení, otázka 5. Padá pořád: předtermín 12/2023, zkouška 4. 1. 2024, 5. 2. 2026 – „schéma dvoucestného usměrňovače a popis“. Nakresli: Graetzův můstek + průběh napětí.",
+      "leaked": true,
+      "leakOf": 5,
+      "answerImages": [
+        "../images/ap5ac/teorie/t_graetz.png",
+        "../images/ap5ac/teorie/t_usm_prub.png"
+      ]
+    },
+    {
+      "id": "ac_10002",
+      "type": "open",
+      "category": "leaky",
+      "question": "Vlastní a nevlastní polovodiče.",
+      "answer": [
+        "Vlastní = čistý Si/Ge. Nevlastní = s příměsí: N (5mocná, donor, elektrony), P (3mocná, akceptor, díry). Generace = vznik páru elektron–díra dodáním energie, rekombinace = zánik páru. (1/1)",
+        "Vlastní = čistý Si/Ge. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Vlastní, Nevlastní, N, P, Generace, rekombinace. (0,25/1)"
+      ],
+      "explanation": "Padlo: předtermín 21. 12. 2023. Podrobně v Na naučení, otázka 2. Předtermín 12/2023 (Macků): „Vlastní a nevlastní polovodiče.“ Vlastní = čistý krystal, nosiče vznikají jen generací (stejně elektronů i děr). Nevlastní = dotovaný: N (donory, např. P, As – víc elektronů), P (akceptory, např. B, In – víc děr).",
+      "leaked": true,
+      "leakOf": 2
+    },
+    {
+      "id": "ac_10003",
+      "type": "open",
+      "category": "leaky",
+      "question": "Druhy kódů (binární, Grayův…).",
+      "answer": [
+        "Kód = přiřazení znaků. BCD, 2421, Gray, 1 z n. Ochrana: parita, detekční a opravné kódy. Nakreslí: značky hradel. (1/1)",
+        "Kód = přiřazení znaků. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: BCD, 2421, Gray, 1 z n, parita. (0,25/1)"
+      ],
+      "explanation": "Padlo: předtermín 21. 12. 2023. Podrobně v Na naučení, otázka 20. V leaku 2025: paritní generátor. Přidá paritní bit (sudý/lichý počet jedniček), z hradel XOR. Ochrana při přenosu. Předtermín 12/2023: „Druhy kódů (binární, Grayův…).“ Binární (8421), BCD, 2421 (Aiken), Grayův (sousední čísla se liší jen v 1 bitu – K-mapy, snímače polohy), 1 z n, ASCII. Nakresli: značky hradel.",
+      "leaked": true,
+      "leakOf": 20,
+      "answerImages": [
+        "../images/ap5ac/teorie/t_hradla.png"
+      ]
+    },
+    {
+      "id": "ac_10004",
+      "type": "open",
+      "category": "leaky",
+      "question": "Jaké znáte převodníky (A/Č, Č/A)? Který je nejrychlejší?",
+      "answer": [
+        "Typy: paralelní (flash) nejrychlejší, postupná aproximace, dvojí integrace. Chyba: kvantovací ±½ LSB. Nakreslí: paralelní A/D převodník. (1/1)",
+        "Typy: paralelní (flash) nejrychlejší, postupná aproximace, dvojí integrace. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: paralelní (flash), postupná aproximace, dvojí integrace, kvantovací ±½ LSB. (0,25/1)"
+      ],
+      "explanation": "Padlo: předtermín 21. 12. 2023. Podrobně v Na naučení, otázka 39. Předtermín 12/2023: „Jaké znáte převodníky? Který je nejrychlejší?“ A/Č: paralelní (flash) – nejrychlejší (2^n − 1 komparátorů, převod naráz), s postupnou aproximací, s dvojí integrací (nejpomalejší, přesný), sledovací (čítací). Č/A viz ot. 40. Nakresli: paralelní A/D převodník.",
+      "leaked": true,
+      "leakOf": 39,
+      "answerImages": [
+        "../images/ap5ac/teorie/xf.png"
+      ]
+    },
+    {
+      "id": "ac_10005",
+      "type": "open",
+      "category": "leaky",
+      "question": "Rozdíl mezi úplnou a poloviční sčítačkou.",
+      "answer": [
+        "Polosčítačka: S = A⊕B, C = AB. Úplná: S = A⊕B⊕C, C_out = AB + AC + BC. ALU: aritmetické a logické operace. Nakreslí: poloviční sčítačka + blokové schéma. (1/1)",
+        "Polosčítačka: S = A⊕B, C = AB. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Polosčítačka, Úplná, ALU. (0,25/1)"
+      ],
+      "explanation": "Padlo: předtermín 21. 12. 2023. Podrobně v Na naučení, otázka 31. V leaku 20. 1. 2026: blokové schéma 5bitové sčítačky. Vpravo Σ/2 (bit 0), vlevo 4× Σ. Vstupy A_i, B_i shora, součty S_i dolů, přenos C doleva, poslední C_5 = nejvyšší bit výsledku. Předtermín 12/2023: „Rozdíl mezi úplnou a poloviční sčítačkou.“ Poloviční má 2 vstupy (A, B) – nemá vstup přenosu, jen pro nejnižší bit. Úplná má 3 vstupy (A, B, C_in z nižšího řádu) – pro všechny vyšší bity. Obě mají výstupy S a C. Nakresli: poloviční sčítačka + blokové schéma.",
+      "leaked": true,
+      "leakOf": 31,
+      "answerImages": [
+        "../images/ap5ac/teorie/l73.png",
+        "../images/ap5ac/teorie/l71.png"
+      ]
+    },
+    {
+      "id": "ac_10006",
+      "type": "open",
+      "category": "leaky",
+      "question": "Typy zesilovačů, jejich vlastnosti a využití.",
+      "answer": [
+        "Ideální: A = ∞, R_vst = ∞, R_výst = 0. Invertující: A = −R_2/R_1. Neinvertující: A = 1 + R_2/R_1. Ochrana: diody na vstupu, omezení výstupního proudu. Nakreslí: invertující a neinvertující zapojení. (1/1)",
+        "Ideální: A = ∞, R_vst = ∞, R_výst = 0. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Ideální, Invertující, Neinvertující. (0,25/1)"
+      ],
+      "explanation": "Padlo: předtermín 21. 12. 2023. Podrobně v Na naučení, otázka 16. V leaku 2026: zesílení vs. zisk. Zesílení A = U_2/U_1 (poměr). Zisk G = 20·log A [dB]. Předtermín 12/2023: „Typy zesilovačů, jejich vlastnosti a využití.“ Podle zapojení tranzistoru: SE (zesiluje napětí i proud, otáčí fázi o 180°, nejčastější), SC – emitorový sledovač (A_U ≈ 1, velký vstupní a malý výstupní odpor, oddělovač), SB (zesiluje jen napětí, vysoké frekvence). Podle třídy: A (malé zkreslení, malá účinnost), B, AB (koncové stupně), C (vf vysílače). S OZ: invertující, neinvertující, sledovač. Využití: nf/audio, výkonové, měřicí, vf. Nakresli: invertující a neinvertující zapojení.",
+      "leaked": true,
+      "leakOf": 16,
+      "answerImages": [
+        "../images/ap5ac/teorie/t_oz.png"
+      ]
+    },
+    {
+      "id": "ac_10007",
+      "type": "open",
+      "category": "leaky",
+      "question": "Výhody integrovaných stabilizátorů napětí oproti jednoduchým se Zenerovou diodou?",
+      "answer": [
+        "Se ZD: R v sérii, ZD v závěrném směru paralelně k zátěži, drží U_Z. Integrované (7805, LM317): stabilnější, větší proud, ochrana proti zkratu a přehřátí, nastavitelné. Nakreslí: stabilizátor se ZD (+ VA charakteristika Zenerovy diody u ot. 4). (1/1)",
+        "Se ZD: R v sérii, ZD v závěrném směru paralelně k zátěži, drží U_Z. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Se ZD, Integrované, ochrana proti zkratu a přehřátí. (0,25/1)"
+      ],
+      "explanation": "Padlo: 20. 1. 2026. Podrobně v Na naučení, otázka 6. V leaku 2024 i 20. 1. 2026: výhody integrovaných stabilizátorů oproti ZD: stabilnější napětí, větší proud, ochrana proti zkratu a přehřátí, nastavitelné napětí, menší zvlnění. Nakresli: stabilizátor se ZD (+ VA charakteristika Zenerovy diody u ot. 4).",
+      "leaked": true,
+      "leakOf": 6,
+      "answerImages": [
+        "../images/ap5ac/teorie/t_stab.png"
+      ]
+    },
+    {
+      "id": "ac_10008",
+      "type": "open",
+      "category": "leaky",
+      "question": "Co jsou optoelektronické přijímače a dej příklady.",
+      "answer": [
+        "Fotoodpor: odpor klesá se světlem. LED: svítí v propustném směru. Fototranzistor: báze ovládaná světlem. Fototyristor: zapálí se světlem. Nakreslí: značky (u ot. 4). (1/1)",
+        "Fotoodpor: odpor klesá se světlem. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Fotoodpor, LED, Fototranzistor, Fototyristor. (0,25/1)"
+      ],
+      "explanation": "Padlo: 20. 1. 2026. Podrobně v Na naučení, otázka 14. Nakresli: značky (u ot. 4).",
+      "leaked": true,
+      "leakOf": 14
+    },
+    {
+      "id": "ac_10009",
+      "type": "open",
+      "category": "leaky",
+      "question": "Nakresli blokové schéma 5-bit sčítačky a označ vstupy i výstupy.",
+      "answer": [
+        "Polosčítačka: S = A⊕B, C = AB. Úplná: S = A⊕B⊕C, C_out = AB + AC + BC. ALU: aritmetické a logické operace. Nakreslí: poloviční sčítačka + blokové schéma. (1/1)",
+        "Polosčítačka: S = A⊕B, C = AB. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Polosčítačka, Úplná, ALU. (0,25/1)"
+      ],
+      "explanation": "Padlo: 20. 1. 2026. Podrobně v Na naučení, otázka 31. V leaku 20. 1. 2026: blokové schéma 5bitové sčítačky. Vpravo Σ/2 (bit 0), vlevo 4× Σ. Vstupy A_i, B_i shora, součty S_i dolů, přenos C doleva, poslední C_5 = nejvyšší bit výsledku. Předtermín 12/2023: „Rozdíl mezi úplnou a poloviční sčítačkou.“ Poloviční má 2 vstupy (A, B) – nemá vstup přenosu, jen pro nejnižší bit. Úplná má 3 vstupy (A, B, C_in z nižšího řádu) – pro všechny vyšší bity. Obě mají výstupy S a C. Nakresli: poloviční sčítačka + blokové schéma.",
+      "leaked": true,
+      "leakOf": 31,
+      "answerImages": [
+        "../images/ap5ac/teorie/l73.png",
+        "../images/ap5ac/teorie/l71.png"
+      ]
+    },
+    {
+      "id": "ac_10010",
+      "type": "open",
+      "category": "leaky",
+      "question": "Popiš TTL hradlo s otevřeným kolektorem.",
+      "answer": [
+        "Logický zisk = kolik vstupů lze připojit na 1 výstup, TTL N = 10. Výstupy: aktivní, otevřený kolektor (potřebuje R), třístavový (0, 1, Z). (1/1)",
+        "Logický zisk = kolik vstupů lze připojit na 1 výstup, TTL N = 10. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Logický zisk, TTL N = 10, aktivní, otevřený kolektor, třístavový. (0,25/1)"
+      ],
+      "explanation": "Padlo: 20. 1. 2026. Podrobně v Na naučení, otázka 25. V leaku 20. 1. 2026: TTL s otevřeným kolektorem. Výstup je jen 0 nebo vysoká impedance Z. Potřebuje vnější pull-up rezistor na +U_cc. Výstupy lze spojovat (montážní AND), budí LED, relé, sběrnice.",
+      "leaked": true,
+      "leakOf": 25
+    },
+    {
+      "id": "ac_10011",
+      "type": "open",
+      "category": "leaky",
+      "question": "Dvoucestný usměrňovač (nakresli Graetzův můstek a průběhy).",
+      "answer": [
+        "Jednocestný: 1 dioda, jen jedna půlvlna. Dvoucestný: obě půlvlny, menší zvlnění; můstkový (Graetz) = 4 diody. Kondenzátor vyhlazuje. Nakreslí: Graetzův můstek + průběh napětí. (1/1)",
+        "Jednocestný: 1 dioda, jen jedna půlvlna. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Jednocestný, Dvoucestný, můstkový (Graetz). (0,25/1)"
+      ],
+      "explanation": "Padlo: 5. 2. 2026. Podrobně v Na naučení, otázka 5. Padá pořád: předtermín 12/2023, zkouška 4. 1. 2024, 5. 2. 2026 – „schéma dvoucestného usměrňovače a popis“. Nakresli: Graetzův můstek + průběh napětí.",
+      "leaked": true,
+      "leakOf": 5,
+      "answerImages": [
+        "../images/ap5ac/teorie/t_graetz.png",
+        "../images/ap5ac/teorie/t_usm_prub.png"
+      ]
+    },
+    {
+      "id": "ac_10012",
+      "type": "open",
+      "category": "leaky",
+      "question": "Unipolární tranzistory.",
+      "answer": [
+        "Unipolární, řízený napětím U_GS, elektrody G, D, S. Odporový režim (malé U_DS) = řízený odpor, saturační = I_D skoro konstantní. Zapojení SS, SD, SG. Nakreslí: výstupní charakteristika JFET. (1/1)",
+        "Unipolární, řízený napětím U_GS, elektrody G, D, S. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: G, D, S, Odporový režim, saturační, SS, SD, SG. (0,25/1)"
+      ],
+      "explanation": "Padlo: 5. 2. 2026. Podrobně v Na naučení, otázka 9. Nakresli: výstupní charakteristika JFET.",
+      "leaked": true,
+      "leakOf": 9,
+      "answerImages": [
+        "../images/ap5ac/teorie/t_fet.png"
+      ]
+    },
+    {
+      "id": "ac_10013",
+      "type": "open",
+      "category": "leaky",
+      "question": "CMOS.",
+      "answer": [
+        "Invertor CMOS: P-MOS nahoře, N-MOS dole, vždy jeden zavřený → téměř nulová spotřeba. Napájení 3–15 V, N = 50–100. TTL → CMOS: pull-up rezistor. Nakreslí: invertor CMOS. (1/1)",
+        "Invertor CMOS: P-MOS nahoře, N-MOS dole, vždy jeden zavřený → téměř nulová spotřeba. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Invertor CMOS, téměř nulová spotřeba. (0,25/1)"
+      ],
+      "explanation": "Padlo: 5. 2. 2026. Podrobně v Na naučení, otázka 26. Nakresli: invertor CMOS.",
+      "leaked": true,
+      "leakOf": 26,
+      "answerImages": [
+        "../images/ap5ac/teorie/t_cmos.png"
+      ]
+    },
+    {
+      "id": "ac_10014",
+      "type": "open",
+      "category": "leaky",
+      "question": "Logický zisk.",
+      "answer": [
+        "Logický zisk = kolik vstupů lze připojit na 1 výstup, TTL N = 10. Výstupy: aktivní, otevřený kolektor (potřebuje R), třístavový (0, 1, Z). (1/1)",
+        "Logický zisk = kolik vstupů lze připojit na 1 výstup, TTL N = 10. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Logický zisk, TTL N = 10, aktivní, otevřený kolektor, třístavový. (0,25/1)"
+      ],
+      "explanation": "Padlo: 5. 2. 2026. Podrobně v Na naučení, otázka 25. V leaku 20. 1. 2026: TTL s otevřeným kolektorem. Výstup je jen 0 nebo vysoká impedance Z. Potřebuje vnější pull-up rezistor na +U_cc. Výstupy lze spojovat (montážní AND), budí LED, relé, sběrnice.",
+      "leaked": true,
+      "leakOf": 25
+    },
+    {
+      "id": "ac_10015",
+      "type": "open",
+      "category": "leaky",
+      "question": "Výhody integrovaných stabilizátorů napětí.",
+      "answer": [
+        "Se ZD: R v sérii, ZD v závěrném směru paralelně k zátěži, drží U_Z. Integrované (7805, LM317): stabilnější, větší proud, ochrana proti zkratu a přehřátí, nastavitelné. Nakreslí: stabilizátor se ZD (+ VA charakteristika Zenerovy diody u ot. 4). (1/1)",
+        "Se ZD: R v sérii, ZD v závěrném směru paralelně k zátěži, drží U_Z. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Se ZD, Integrované, ochrana proti zkratu a přehřátí. (0,25/1)"
+      ],
+      "explanation": "Padlo: 21. 1. 2024. Podrobně v Na naučení, otázka 6. V leaku 2024 i 20. 1. 2026: výhody integrovaných stabilizátorů oproti ZD: stabilnější napětí, větší proud, ochrana proti zkratu a přehřátí, nastavitelné napětí, menší zvlnění. Nakresli: stabilizátor se ZD (+ VA charakteristika Zenerovy diody u ot. 4).",
+      "leaked": true,
+      "leakOf": 6,
+      "answerImages": [
+        "../images/ap5ac/teorie/t_stab.png"
+      ]
+    },
+    {
+      "id": "ac_10016",
+      "type": "open",
+      "category": "leaky",
+      "question": "Dvoucestný usměrňovač.",
+      "answer": [
+        "Jednocestný: 1 dioda, jen jedna půlvlna. Dvoucestný: obě půlvlny, menší zvlnění; můstkový (Graetz) = 4 diody. Kondenzátor vyhlazuje. Nakreslí: Graetzův můstek + průběh napětí. (1/1)",
+        "Jednocestný: 1 dioda, jen jedna půlvlna. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Jednocestný, Dvoucestný, můstkový (Graetz). (0,25/1)"
+      ],
+      "explanation": "Padlo: 4. 1. 2024. Podrobně v Na naučení, otázka 5. Padá pořád: předtermín 12/2023, zkouška 4. 1. 2024, 5. 2. 2026 – „schéma dvoucestného usměrňovače a popis“. Nakresli: Graetzův můstek + průběh napětí.",
+      "leaked": true,
+      "leakOf": 5,
+      "answerImages": [
+        "../images/ap5ac/teorie/t_graetz.png",
+        "../images/ap5ac/teorie/t_usm_prub.png"
+      ]
+    },
+    {
+      "id": "ac_10017",
+      "type": "open",
+      "category": "leaky",
+      "question": "Co je diak, schematická značka a k čemu se používá.",
+      "answer": [
+        "Diak: 2 elektrody, sepne po překročení U_BO v obou směrech, souměrná charakteristika. Triak: jako 2 antiparalelní tyristory se společným G, vede oběma směry. Použití: stmívače, regulace výkonu. Nakreslí: VA char. diaku a triaku + značky (obrázek u ot. 12 a 4). (1/1)",
+        "Diak: 2 elektrody, sepne po překročení U_BO v obou směrech, souměrná charakteristika. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Diak, Triak, stmívače, regulace výkonu. (0,25/1)"
+      ],
+      "explanation": "Padlo: 4. 1. 2024. Podrobně v Na naučení, otázka 13. Zkouška 4. 1. 2024: „Co je diak, schematická značka a k čemu se používá.“ Diak = dvouelektrodová součástka bez řídicí elektrody, sepne v obou směrech po překročení U_BO (cca 30 V). Značka: dvě antiparalelní diody (trojúhelníky proti sobě) mezi dvěma čarami. Použití: spouštění triaku ve stmívačích a regulátorech výkonu. Nakresli: VA char. diaku a triaku + značky (obrázek u ot. 12 a 4).",
+      "leaked": true,
+      "leakOf": 13
+    },
+    {
+      "id": "ac_10018",
+      "type": "open",
+      "category": "leaky",
+      "question": "Rozdíl mezi logickým a analogovým komparátorem.",
+      "answer": [
+        "Logický komparátor: jen A = B (XNOR + AND). Aritmetický: i A > B, A < B. (1/1)",
+        "Logický komparátor: jen A = B (XNOR + AND). (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: Logický komparátor, XNOR, Aritmetický. (0,25/1)"
+      ],
+      "explanation": "Padlo: 4. 1. 2024. Podrobně v Na naučení, otázka 30. Zkouška 4. 1. 2024: „Rozdíl mezi logickým a analogovým komparátorem.“ Analogový = OZ bez zpětné vazby, porovnává dvě napětí, výstup +U_sat / −U_sat (jako v příkladu s A/D převodníkem). Logický (číslicový) = z hradel (XNOR), porovnává dvě binární čísla, výstupy A = B, A > B, A < B.",
+      "leaked": true,
+      "leakOf": 30
+    },
+    {
+      "id": "ac_10019",
+      "type": "open",
+      "category": "leaky",
+      "question": "K čemu slouží multiplexer.",
+      "answer": [
+        "MUX: adresa vybere jeden vstup na výstup. DEMUX: jeden vstup na vybraný výstup. MUX umí realizovat libovolnou funkci. Nakreslí: schéma MUX. (1/1)",
+        "MUX: adresa vybere jeden vstup na výstup. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: MUX, DEMUX. (0,25/1)"
+      ],
+      "explanation": "Padlo: 4. 1. 2024. Podrobně v Na naučení, otázka 29. Nakresli: schéma MUX.",
+      "leaked": true,
+      "leakOf": 29,
+      "answerImages": [
+        "../images/ap5ac/teorie/l81.png"
+      ]
+    },
+    {
+      "id": "ac_10020",
+      "type": "open",
+      "category": "leaky",
+      "question": "Parametry polovodičových diod.",
+      "answer": [
+        "U_F, I_Fmax, U_RRM (max. závěrné), I_R, P_tot, mezní teplota. Druhy: usměrňovací, Zenerova, Schottky, LED, fotodioda, varikap. Nakreslí: VA charakteristika diody, značky diod. (1/1)",
+        "U_F, I_Fmax, U_RRM (max. závěrné), I_R, P_tot, mezní teplota. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: U_F, I_Fmax, U_RRM (max. závěrné), I_R, P_tot, usměrňovací, Zenerova, Schottky, LED, fotodioda, varikap. (0,25/1)"
+      ],
+      "explanation": "Padlo: 9. 1. 2024. Podrobně v Na naučení, otázka 4. Nakresli: VA charakteristika diody, značky diod.",
+      "leaked": true,
+      "leakOf": 4,
+      "answerImages": [
+        "../images/ap5ac/teorie/t_dioda.png",
+        "../images/ap5ac/teorie/t_znacky.png"
+      ]
+    },
+    {
+      "id": "ac_10021",
+      "type": "open",
+      "category": "leaky",
+      "question": "Tyristor a jeho druhy.",
+      "answer": [
+        "PNPN, A, K, G. Závěrný a blokovací režim: nevede. Propustný: po impulsu do G vede, dokud proud neklesne pod přídržný. Druhy: diodový, triodový, tetrodový, triak, GTO. Nakreslí: VA charakteristika tyristoru + značka. (1/1)",
+        "PNPN, A, K, G. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: PNPN, G, Závěrný, blokovací, Propustný, impulsu do G. (0,25/1)"
+      ],
+      "explanation": "Padlo: 9. 1. 2024. Podrobně v Na naučení, otázka 12. Nakresli: VA charakteristika tyristoru + značka.",
+      "leaked": true,
+      "leakOf": 12,
+      "answerImages": [
+        "../images/ap5ac/teorie/t_tyr.png"
+      ]
+    },
+    {
+      "id": "ac_10022",
+      "type": "open",
+      "category": "leaky",
+      "question": "Jaké znáte číselné soustavy.",
+      "answer": [
+        "BIN, OCT, DEC, HEX. DEC → jiná: dělení základem, zbytky odzadu. BIN ↔ HEX po 4 bitech. (1/1)",
+        "BIN, OCT, DEC, HEX. (0,5/1)"
+      ],
+      "explanation": "Padlo: 9. 1. 2024. Podrobně v Na naučení, otázka 19.",
+      "leaked": true,
+      "leakOf": 19
+    },
+    {
+      "id": "ac_10023",
+      "type": "open",
+      "category": "leaky",
+      "question": "Co je multiplexer a k čemu se používá.",
+      "answer": [
+        "MUX: adresa vybere jeden vstup na výstup. DEMUX: jeden vstup na vybraný výstup. MUX umí realizovat libovolnou funkci. Nakreslí: schéma MUX. (1/1)",
+        "MUX: adresa vybere jeden vstup na výstup. (0,5/1)",
+        "Jen vyjmenuje pojmy bez vysvětlení: MUX, DEMUX. (0,25/1)"
+      ],
+      "explanation": "Padlo: 9. 1. 2024. Podrobně v Na naučení, otázka 29. Nakresli: schéma MUX.",
+      "leaked": true,
+      "leakOf": 29,
+      "answerImages": [
+        "../images/ap5ac/teorie/l81.png"
+      ]
+    },
+    {
+      "type": "boolean",
+      "category": "ttlcmos",
+      "question": "TTL hradlo s otevřeným kolektorem potřebuje pull-up rezistor.",
+      "correct": true,
+      "explanation": "Otevřený kolektor: chybí horní výstupní tranzistor → jen L nebo Z, pro H je nutný pull-up rezistor na +U_cc. Výstupy jde spojovat, budí LED, relé. Třístavový výstup: L, H a Z (řídí vstup E) – sběrnice. CMOS: dvojice MOSFET P a N, v klidu téměř žádná spotřeba, široké napájení. Logický zisk (větvitelnost, fan-out): kolik vstupů jeden výstup udrží, u TTL typicky 10. TTL: 5 V, L = 0 až 0,8 V, H = 2 až 5 V.",
+      "id": "ac_20001"
+    },
+    {
+      "type": "boolean",
+      "category": "ttlcmos",
+      "question": "Výstupy s otevřeným kolektorem lze spojovat (montážní AND).",
+      "correct": true,
+      "explanation": "Otevřený kolektor: chybí horní výstupní tranzistor → jen L nebo Z, pro H je nutný pull-up rezistor na +U_cc. Výstupy jde spojovat, budí LED, relé. Třístavový výstup: L, H a Z (řídí vstup E) – sběrnice. CMOS: dvojice MOSFET P a N, v klidu téměř žádná spotřeba, široké napájení. Logický zisk (větvitelnost, fan-out): kolik vstupů jeden výstup udrží, u TTL typicky 10. TTL: 5 V, L = 0 až 0,8 V, H = 2 až 5 V.",
+      "id": "ac_20002"
+    },
+    {
+      "type": "boolean",
+      "category": "ttlcmos",
+      "question": "Výstup s otevřeným kolektorem umí sám úroveň H.",
+      "correct": false,
+      "explanation": "Otevřený kolektor: chybí horní výstupní tranzistor → jen L nebo Z, pro H je nutný pull-up rezistor na +U_cc. Výstupy jde spojovat, budí LED, relé. Třístavový výstup: L, H a Z (řídí vstup E) – sběrnice. CMOS: dvojice MOSFET P a N, v klidu téměř žádná spotřeba, široké napájení. Logický zisk (větvitelnost, fan-out): kolik vstupů jeden výstup udrží, u TTL typicky 10. TTL: 5 V, L = 0 až 0,8 V, H = 2 až 5 V.",
+      "id": "ac_20003"
+    },
+    {
+      "type": "boolean",
+      "category": "ttlcmos",
+      "question": "Třístavový výstup má stavy L, H a Z.",
+      "correct": true,
+      "explanation": "Otevřený kolektor: chybí horní výstupní tranzistor → jen L nebo Z, pro H je nutný pull-up rezistor na +U_cc. Výstupy jde spojovat, budí LED, relé. Třístavový výstup: L, H a Z (řídí vstup E) – sběrnice. CMOS: dvojice MOSFET P a N, v klidu téměř žádná spotřeba, široké napájení. Logický zisk (větvitelnost, fan-out): kolik vstupů jeden výstup udrží, u TTL typicky 10. TTL: 5 V, L = 0 až 0,8 V, H = 2 až 5 V.",
+      "id": "ac_20004"
+    },
+    {
+      "type": "boolean",
+      "category": "ttlcmos",
+      "question": "CMOS je postavené z unipolárních tranzistorů (MOSFET).",
+      "correct": true,
+      "explanation": "Otevřený kolektor: chybí horní výstupní tranzistor → jen L nebo Z, pro H je nutný pull-up rezistor na +U_cc. Výstupy jde spojovat, budí LED, relé. Třístavový výstup: L, H a Z (řídí vstup E) – sběrnice. CMOS: dvojice MOSFET P a N, v klidu téměř žádná spotřeba, široké napájení. Logický zisk (větvitelnost, fan-out): kolik vstupů jeden výstup udrží, u TTL typicky 10. TTL: 5 V, L = 0 až 0,8 V, H = 2 až 5 V.",
+      "id": "ac_20005"
+    },
+    {
+      "type": "boolean",
+      "category": "ttlcmos",
+      "question": "CMOS má v klidu velkou spotřebu.",
+      "correct": false,
+      "explanation": "Otevřený kolektor: chybí horní výstupní tranzistor → jen L nebo Z, pro H je nutný pull-up rezistor na +U_cc. Výstupy jde spojovat, budí LED, relé. Třístavový výstup: L, H a Z (řídí vstup E) – sběrnice. CMOS: dvojice MOSFET P a N, v klidu téměř žádná spotřeba, široké napájení. Logický zisk (větvitelnost, fan-out): kolik vstupů jeden výstup udrží, u TTL typicky 10. TTL: 5 V, L = 0 až 0,8 V, H = 2 až 5 V.",
+      "id": "ac_20006"
+    },
+    {
+      "type": "boolean",
+      "category": "ttlcmos",
+      "question": "Logický zisk (větvitelnost) = kolik vstupů může jeden výstup budit.",
+      "correct": true,
+      "explanation": "Otevřený kolektor: chybí horní výstupní tranzistor → jen L nebo Z, pro H je nutný pull-up rezistor na +U_cc. Výstupy jde spojovat, budí LED, relé. Třístavový výstup: L, H a Z (řídí vstup E) – sběrnice. CMOS: dvojice MOSFET P a N, v klidu téměř žádná spotřeba, široké napájení. Logický zisk (větvitelnost, fan-out): kolik vstupů jeden výstup udrží, u TTL typicky 10. TTL: 5 V, L = 0 až 0,8 V, H = 2 až 5 V.",
+      "id": "ac_20007"
+    },
+    {
+      "type": "boolean",
+      "category": "ttlcmos",
+      "question": "Napájení TTL je 5 V.",
+      "correct": true,
+      "explanation": "Otevřený kolektor: chybí horní výstupní tranzistor → jen L nebo Z, pro H je nutný pull-up rezistor na +U_cc. Výstupy jde spojovat, budí LED, relé. Třístavový výstup: L, H a Z (řídí vstup E) – sběrnice. CMOS: dvojice MOSFET P a N, v klidu téměř žádná spotřeba, široké napájení. Logický zisk (větvitelnost, fan-out): kolik vstupů jeden výstup udrží, u TTL typicky 10. TTL: 5 V, L = 0 až 0,8 V, H = 2 až 5 V.",
+      "id": "ac_20008"
+    },
+    {
+      "type": "boolean",
+      "category": "ttlcmos",
+      "question": "Úroveň L u TTL je 2 až 5 V.",
+      "correct": false,
+      "explanation": "Otevřený kolektor: chybí horní výstupní tranzistor → jen L nebo Z, pro H je nutný pull-up rezistor na +U_cc. Výstupy jde spojovat, budí LED, relé. Třístavový výstup: L, H a Z (řídí vstup E) – sběrnice. CMOS: dvojice MOSFET P a N, v klidu téměř žádná spotřeba, široké napájení. Logický zisk (větvitelnost, fan-out): kolik vstupů jeden výstup udrží, u TTL typicky 10. TTL: 5 V, L = 0 až 0,8 V, H = 2 až 5 V.",
+      "id": "ac_20009"
+    },
+    {
+      "type": "boolean",
+      "category": "opto",
+      "question": "Fotodioda je optoelektronický přijímač.",
+      "correct": true,
+      "explanation": "Přijímače (světlo → elektřina): fotorezistor (víc světla = menší odpor), fotodioda (v závěrném směru, proud roste se světlem), fototranzistor (citlivější, zesílí), fototyristor, solární článek. Vysílače: LED, laserová dioda. Optočlen: LED + fototranzistor v jednom pouzdře, galvanické oddělení obvodů.",
+      "id": "ac_20010"
+    },
+    {
+      "type": "boolean",
+      "category": "opto",
+      "question": "LED je optoelektronický přijímač.",
+      "correct": false,
+      "explanation": "Přijímače (světlo → elektřina): fotorezistor (víc světla = menší odpor), fotodioda (v závěrném směru, proud roste se světlem), fototranzistor (citlivější, zesílí), fototyristor, solární článek. Vysílače: LED, laserová dioda. Optočlen: LED + fototranzistor v jednom pouzdře, galvanické oddělení obvodů.",
+      "id": "ac_20011"
+    },
+    {
+      "type": "boolean",
+      "category": "opto",
+      "question": "Fototranzistor je citlivější než fotodioda.",
+      "correct": true,
+      "explanation": "Přijímače (světlo → elektřina): fotorezistor (víc světla = menší odpor), fotodioda (v závěrném směru, proud roste se světlem), fototranzistor (citlivější, zesílí), fototyristor, solární článek. Vysílače: LED, laserová dioda. Optočlen: LED + fototranzistor v jednom pouzdře, galvanické oddělení obvodů.",
+      "id": "ac_20012"
+    },
+    {
+      "type": "boolean",
+      "category": "opto",
+      "question": "Fotorezistor s větším osvětlením zvětšuje odpor.",
+      "correct": false,
+      "explanation": "Přijímače (světlo → elektřina): fotorezistor (víc světla = menší odpor), fotodioda (v závěrném směru, proud roste se světlem), fototranzistor (citlivější, zesílí), fototyristor, solární článek. Vysílače: LED, laserová dioda. Optočlen: LED + fototranzistor v jednom pouzdře, galvanické oddělení obvodů.",
+      "id": "ac_20013"
+    },
+    {
+      "type": "boolean",
+      "category": "opto",
+      "question": "Fotodioda se zapojuje v závěrném směru.",
+      "correct": true,
+      "explanation": "Přijímače (světlo → elektřina): fotorezistor (víc světla = menší odpor), fotodioda (v závěrném směru, proud roste se světlem), fototranzistor (citlivější, zesílí), fototyristor, solární článek. Vysílače: LED, laserová dioda. Optočlen: LED + fototranzistor v jednom pouzdře, galvanické oddělení obvodů.",
+      "id": "ac_20014"
+    },
+    {
+      "type": "boolean",
+      "category": "opto",
+      "question": "Optočlen = vysílač (LED) + přijímač v jednom pouzdře, galvanicky oddělené.",
+      "correct": true,
+      "explanation": "Přijímače (světlo → elektřina): fotorezistor (víc světla = menší odpor), fotodioda (v závěrném směru, proud roste se světlem), fototranzistor (citlivější, zesílí), fototyristor, solární článek. Vysílače: LED, laserová dioda. Optočlen: LED + fototranzistor v jednom pouzdře, galvanické oddělení obvodů.",
+      "id": "ac_20015"
+    },
+    {
+      "type": "boolean",
+      "category": "opto",
+      "question": "Solární článek mění světlo na elektrickou energii.",
+      "correct": true,
+      "explanation": "Přijímače (světlo → elektřina): fotorezistor (víc světla = menší odpor), fotodioda (v závěrném směru, proud roste se světlem), fototranzistor (citlivější, zesílí), fototyristor, solární článek. Vysílače: LED, laserová dioda. Optočlen: LED + fototranzistor v jednom pouzdře, galvanické oddělení obvodů.",
+      "id": "ac_20016"
+    },
+    {
+      "type": "image",
+      "category": "polovodice",
+      "image": "../images/ap5ac/graetz.svg",
+      "question": "Graetzův můstek dle obrázku (číslování jako na přednášce). Které diody vedou v kladné půlvlně (horní uzel +)?",
+      "answers": [
+        {
+          "text": "D1 a D3",
+          "correct": false
+        },
+        {
+          "text": "D2 a D4",
+          "correct": true
+        },
+        {
+          "text": "D1 a D2",
+          "correct": false
+        },
+        {
+          "text": "D3 a D4",
+          "correct": false
+        }
+      ],
+      "explanation": "+ výstupu je tam, kam míří čárky diod (vpravo), − kde jsou trojúhelníky (vlevo). Kladná půlvlna: horní uzel → D2 → + → zátěž → − → D4 → dolní uzel. Záporná: dolní uzel → D3 → + → zátěž → − → D1 → horní uzel. Vždy vedou 2 diody (1,4 V).",
+      "id": "ac_20017"
+    },
+    {
+      "type": "image",
+      "category": "polovodice",
+      "image": "../images/ap5ac/graetz.svg",
+      "question": "Graetzův můstek dle obrázku (číslování jako na přednášce). Které diody vedou v záporné půlvlně (dolní uzel +)?",
+      "answers": [
+        {
+          "text": "D1 a D3",
+          "correct": true
+        },
+        {
+          "text": "D2 a D4",
+          "correct": false
+        },
+        {
+          "text": "D1 a D2",
+          "correct": false
+        },
+        {
+          "text": "D3 a D4",
+          "correct": false
+        }
+      ],
+      "explanation": "+ výstupu je tam, kam míří čárky diod (vpravo), − kde jsou trojúhelníky (vlevo). Kladná půlvlna: horní uzel → D2 → + → zátěž → − → D4 → dolní uzel. Záporná: dolní uzel → D3 → + → zátěž → − → D1 → horní uzel. Vždy vedou 2 diody (1,4 V).",
+      "id": "ac_20018"
+    },
+    {
+      "type": "number",
+      "category": "polovodice",
+      "correct": 100,
+      "tolerance": 0,
+      "question": "Síťové napětí má frekvenci 50 Hz. Jaká je frekvence zvlnění za Graetzovým můstkem (v Hz)?",
+      "explanation": "Obě půlvlny jdou nahoru, takže hrbolů je dvakrát víc: 2 · 50 = 100 Hz. Jednocestný usměrňovač má 50 Hz.",
+      "id": "ac_20019"
+    },
+    {
+      "type": "number",
+      "category": "polovodice",
+      "correct": 120,
+      "tolerance": 0,
+      "question": "Síťové napětí má frekvenci 60 Hz. Jaká je frekvence zvlnění za Graetzovým můstkem (v Hz)?",
+      "explanation": "Obě půlvlny jdou nahoru, takže hrbolů je dvakrát víc: 2 · 60 = 120 Hz. Jednocestný usměrňovač má 60 Hz.",
+      "id": "ac_20020"
+    },
+    {
+      "type": "number",
+      "category": "polovodice",
+      "correct": 1.4,
+      "tolerance": 0.05,
+      "question": "Jaký je úbytek napětí na diodách Graetzova můstku (Si diody), když vede proud zátěží (ve V)?",
+      "explanation": "Proud jde vždy přes 2 diody: 2 × 0,7 V = 1,4 V.",
+      "id": "ac_20021"
+    },
+    {
+      "type": "number",
+      "category": "polovodice",
+      "correct": 16.97,
+      "tolerance": 0.1,
+      "question": "Transformátor dává efektivní napětí U_2 = 12 V. Urči amplitudu U_m, ve V.",
+      "explanation": "U_m = √2 · U_ef; U_m = 1,414 · 12 = 16,97 V.",
+      "id": "ac_20022"
+    },
+    {
+      "type": "number",
+      "category": "polovodice",
+      "correct": 16.27,
+      "tolerance": 0.1,
+      "question": "Transformátor dává efektivní napětí U_2 = 12 V. Urči maximální výstupní napětí naprázdno za jednocestným usměrňovačem (s kondenzátorem, Si diody 0,7 V), ve V.",
+      "explanation": "U_m − 0,7 V (1 dioda); U_m = 1,414 · 12 = 16,97 V.",
+      "id": "ac_20023"
+    },
+    {
+      "type": "number",
+      "category": "polovodice",
+      "correct": 15.57,
+      "tolerance": 0.1,
+      "question": "Transformátor dává efektivní napětí U_2 = 12 V. Urči maximální výstupní napětí naprázdno za Graetzovým usměrňovačem (s kondenzátorem, Si diody 0,7 V), ve V.",
+      "explanation": "U_m − 1,4 V (2 diody); U_m = 1,414 · 12 = 16,97 V.",
+      "id": "ac_20024"
+    },
+    {
+      "type": "number",
+      "category": "polovodice",
+      "correct": 5.6,
+      "tolerance": 0.05,
+      "question": "Stabilizátor: U_1 = 12 V, předřadný rezistor R = 330 Ω, Zenerova dioda U_Z = 5,6 V, zátěž R_Z = 1 kΩ. Urči U_2 v V.",
+      "explanation": "ZD drží své napětí: U_2 = U_Z. Vyjde 5,6 V.",
+      "id": "ac_20025"
+    },
+    {
+      "type": "number",
+      "category": "polovodice",
+      "correct": 19.39,
+      "tolerance": 0.3,
+      "question": "Stabilizátor: U_1 = 12 V, předřadný rezistor R = 330 Ω, Zenerova dioda U_Z = 5,6 V, zátěž R_Z = 1 kΩ. Urči I_1 (rezistorem R) v mA.",
+      "explanation": "I_1 = (U_1 − U_Z)/R. Vyjde 19,39 mA.",
+      "id": "ac_20026"
+    },
+    {
+      "type": "number",
+      "category": "polovodice",
+      "correct": 5.6,
+      "tolerance": 0.1,
+      "question": "Stabilizátor: U_1 = 12 V, předřadný rezistor R = 330 Ω, Zenerova dioda U_Z = 5,6 V, zátěž R_Z = 1 kΩ. Urči I_2 (zátěží) v mA.",
+      "explanation": "I_2 = U_Z/R_Z. Vyjde 5,6 mA.",
+      "id": "ac_20027"
+    },
+    {
+      "type": "number",
+      "category": "polovodice",
+      "correct": 13.79,
+      "tolerance": 0.3,
+      "question": "Stabilizátor: U_1 = 12 V, předřadný rezistor R = 330 Ω, Zenerova dioda U_Z = 5,6 V, zátěž R_Z = 1 kΩ. Urči I_Z (diodou) v mA.",
+      "explanation": "I_Z = I_1 − I_2 (1. Kirchhoff). Vyjde 13,79 mA.",
+      "id": "ac_20028"
+    },
+    {
+      "type": "number",
+      "category": "prevodniky",
+      "correct": 10,
+      "tolerance": 0,
+      "question": "Signál má nejvyšší frekvenci 5 kHz. Převodník je 3bitový, U_ref = 8 V, vstup U_i = 5,3 V. Urči minimální vzorkovací frekvenci v kHz.",
+      "explanation": "Kotělnikův teorém: f_vz ≥ 2 · f_max = 10 kHz.",
+      "id": "ac_20029"
+    },
+    {
+      "type": "number",
+      "category": "prevodniky",
+      "correct": 1,
+      "tolerance": 0,
+      "question": "Signál má nejvyšší frekvenci 5 kHz. Převodník je 3bitový, U_ref = 8 V, vstup U_i = 5,3 V. Urči kvantovací krok q ve V.",
+      "explanation": "q = U_ref/2^n = 8/8 = 1 V.",
+      "id": "ac_20030"
+    },
+    {
+      "type": "number",
+      "category": "prevodniky",
+      "correct": 5,
+      "tolerance": 0,
+      "question": "Signál má nejvyšší frekvenci 5 kHz. Převodník je 3bitový, U_ref = 8 V, vstup U_i = 5,3 V. Urči kvantovací úroveň.",
+      "explanation": "U_i/q = 5,3 → zaokrouhlit dolů na 5.",
+      "id": "ac_20031"
+    },
+    {
+      "type": "text",
+      "category": "prevodniky",
+      "correct": [
+        "101"
+      ],
+      "question": "Signál má nejvyšší frekvenci 5 kHz. Převodník je 3bitový, U_ref = 8 V, vstup U_i = 5,3 V. Napiš výstupní kód (binárně na 3 bity, bez mezer).",
+      "explanation": "Úroveň 5 = 101.",
+      "id": "ac_20032"
+    },
+    {
+      "type": "number",
+      "category": "prevodniky",
+      "correct": 7,
+      "tolerance": 0,
+      "question": "Kolik komparátorů má paralelní (flash) A/D převodník se 3 bity?",
+      "explanation": "2^n − 1 = 7.",
+      "id": "ac_20033"
+    },
+    {
+      "type": "number",
+      "category": "oz",
+      "correct": -11.0,
+      "tolerance": 0.05,
+      "question": "Invertující zesilovač s OZ: R_1 = 2 kΩ, R_2 = 22 kΩ (zpětná vazba), U_in = 0,2 V. Urči zesílení A.",
+      "explanation": "A = −R_2/R_1 = -11.",
+      "id": "ac_20034"
+    },
+    {
+      "type": "number",
+      "category": "oz",
+      "correct": -2.2,
+      "tolerance": 0.05,
+      "question": "Invertující zesilovač s OZ: R_1 = 2 kΩ, R_2 = 22 kΩ (zpětná vazba), U_in = 0,2 V. Urči výstupní napětí U_out ve V.",
+      "explanation": "U_out = A · U_in = -2,2 V.",
+      "id": "ac_20035"
+    },
+    {
+      "type": "number",
+      "category": "oz",
+      "correct": 20.83,
+      "tolerance": 0.1,
+      "question": "Invertující zesilovač s OZ: R_1 = 2 kΩ, R_2 = 22 kΩ (zpětná vazba), U_in = 0,2 V. Urči zisk v dB.",
+      "explanation": "Zisk = 20 · log|A| = 20,83 dB.",
+      "id": "ac_20036"
+    },
+    {
+      "type": "number",
+      "category": "oz",
+      "correct": 11.0,
+      "tolerance": 0.05,
+      "question": "Neinvertující zesilovač s OZ: R_1 = 4,7 kΩ, R_2 = 47 kΩ (zpětná vazba), U_in = 0,1 V. Urči zesílení A.",
+      "explanation": "A = 1 + R_2/R_1 = 11.",
+      "id": "ac_20037"
+    },
+    {
+      "type": "number",
+      "category": "oz",
+      "correct": 1.1,
+      "tolerance": 0.05,
+      "question": "Neinvertující zesilovač s OZ: R_1 = 4,7 kΩ, R_2 = 47 kΩ (zpětná vazba), U_in = 0,1 V. Urči výstupní napětí U_out ve V.",
+      "explanation": "U_out = A · U_in = 1,1 V.",
+      "id": "ac_20038"
+    },
+    {
+      "type": "number",
+      "category": "oz",
+      "correct": 20.83,
+      "tolerance": 0.1,
+      "question": "Neinvertující zesilovač s OZ: R_1 = 4,7 kΩ, R_2 = 47 kΩ (zpětná vazba), U_in = 0,1 V. Urči zisk v dB.",
+      "explanation": "Zisk = 20 · log|A| = 20,83 dB.",
+      "id": "ac_20039"
+    }
+  ]
+}

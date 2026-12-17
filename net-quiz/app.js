@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     App.Views.Dashboard, App.Views.Subjects, App.Views.QuizSetup, App.Views.Quiz, App.Views.Results,
     App.Views.Adaptive, App.Views.Browse, App.Views.Settings, App.Views.Materials, App.Stats, App.Editor,
     App.LeakedFilter,
+    App.Features, App.Views.ACDrill, App.Views.ACGates, App.Views.ACLearn, App.Views.ACExam,
   ].forEach(view => view.init());
 
   App.Subjects.onChange(subject => {
