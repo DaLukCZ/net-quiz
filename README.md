@@ -84,9 +84,10 @@ Pozor na chytáky:
 
 **Zkouška:** papírová, 4 příklady po 3 bodech + 4 teoretické otázky po 2 bodech, celkem 20 bodů. Na E je potřeba aspoň 7 bodů a z toho aspoň 6 z příkladů. Hodnocení: A 20–18, B 17–16, C 15–14, D 13–11, E 10–7, F 6–0.
 
-- Povolené jsou vlastní 2× A4 a tlačítková kalkulačka (ne mobil)
 - Body jsou jen za postup, výsledek bez rovnic = 0. Proudy a napětí musí mít šipky
 - Na předtermínu se test nemusí odevzdat a pak se nepočítá jako pokus
+- Docházka se zapisovala na papír na 3. a 2. přednášce od konce. Nejlepší je chodit na poslední 4 přednášky, ať máš možnost jít na předtermín
+- Prý když někoho chytne při podvádění, bere mu všechny termíny
 
 U tohoto předmětu se nespouští klasický test, adaptivní učení ani procházení otázek. Místo nich jsou v menu (a v pravém panelu Procvičování) čtyři nástroje:
 
@@ -159,16 +160,6 @@ Povinné je jen `questions`. `order` je pořadí v seznamu, `exam` podoba zkouš
 | `text` | `"correct": ["dns", "domain name system"]` |
 | `open` | `"answer": ["bod 1", "bod 2"]`, hodnotíš se sám, nepovinně `"answerImages"` |
 | `fillcode` | `"code": "var x = ___1___;"`, `"blanks": ["5"]`, `"wordbank": ["5", "6"]` |
-
-## Kontrola po úpravách
-
-Potřebuješ [Node.js](https://nodejs.org). Zkontroluje otázky ve všech předmětech i logiku appky:
-
-```bash
-node --test
-```
-
----
 
 # Ukázky
 
