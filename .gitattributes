@@ -1,0 +1,2 @@
+# Dávkové soubory musí mít na Windows konce řádků CRLF, i ve staženém ZIPu.
+*.bat text eol=crlf

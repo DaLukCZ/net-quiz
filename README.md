@@ -17,15 +17,18 @@ Našel jsi chybu nebo máš nové otázky? Napiš mi nebo založ [issue](https:/
 
 # Spuštění
 
-1. Nainstaluj [Python](https://www.python.org/downloads/) a při instalaci zaškrtni `Add Python to PATH`
-2. Stáhni si projekt (**Code → Download ZIP**) a rozbal ho
-3. Spusť `start.py` (dvojklikem, nebo `python start.py`)
+1. Stáhni si projekt (**Code → Download ZIP**) a celý ho rozbal
+2. Spusť ho podle systému:
+   - **Windows** - dvojklik na `start.bat`, nic se neinstaluje. Když se ozve modré okno SmartScreen, dej **Další informace → Přesto spustit**
+   - **Linux a Mac** - v terminálu ve složce projektu `python3 start.py`. Když Python nemáš, stáhni ho [tady](https://www.python.org/downloads/)
+
+Na Windows s Pythonem funguje i `start.py`, je to to samé.
 
 Appka se otevře sama. Když ne, otevři http://localhost:8000/net-quiz/
 
 **Nefunguje to?**
 
-- Zkontroluj, že `start.py` běží a že ho nemáš spuštěný dvakrát
+- Zkontroluj, že okno se serverem je otevřené a že ho nemáš spuštěný dvakrát
 - Zkus http://127.0.0.1:8000/net-quiz/ místo `localhost`
 
 Výsledky, pokrok v učení a tvoje úpravy otázek jsou uložené v prohlížeči. Když smažeš data stránek, přijdeš o ně.
